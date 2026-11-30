@@ -1,0 +1,46 @@
+id: porphyry-categories-commentary
+type: work
+names:
+  en: Commentary on the Categories
+notability: 4
+claims:
+  - id: porphyry-categories-commentary.attributed-to.porphyry
+    predicate: attributed-to
+    object: porphyry
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: §3.4.1 says Porphyry wrote two commentaries on the Categories, the first the extant short commentary in question-and-answer form.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: §3.4.1 says Porphyry wrote the extant short question-and-answer commentary and the lost Ad Gedalium; nothing questions the attribution.
+    sources:
+      - key: sep-porphyry
+        locator: §3.4.1
+        stance: asserts
+        excerpt: 'He wrote two commentaries on the Categories: the extant short commentary in question-and-answer form'
+  - id: porphyry-categories-commentary.comments-on.categories
+    predicate: comments-on
+    object: categories
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: §3.4.1 states it is one of Porphyry’s two commentaries on the Categories, and §3.4.2 discusses it as a commentary on that treatise.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: §3.4.1 states that the extant short question-and-answer work is one of Porphyry’s two commentaries on Aristotle’s Categories.
+    sources:
+      - key: sep-porphyry
+        locator: §3.4.1
+        stance: asserts
+        excerpt: 'He wrote two commentaries on the Categories: the extant short commentary in question-and-answer form'

@@ -133,18 +133,31 @@ claims:
   - id: plotinus.died
     predicate: died
     when: 0270
-    # Note: He died on Zethus’s estate near Minturnae, in Campania; no place entity for it yet.
-    confidence: A
+    where: campania
+    # Note: He died on Zethus’s estate near Minturnae, in Campania.
+    confidence: B
     basis: primary
     origin: ai-extracted
     audits:
       - { on: 2026-11-19, by: claude-opus-5-5, verdict: confirmed }
       - { on: 2026-11-19, by: claude-sonnet-5-5, verdict: confirmed, source: sep-plotinus }
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded B primary: Porphyry gives the regnal year and the Campanian estate he withdrew to, so 270 CE is a conversion and the place of death is implied, not stated.'
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded B primary: Porphyry says he left Rome for Zethos’ estate in Campania and died at sixty-six at the end of Claudius’ second year; 270 CE is a conversion and the death site is implied.'
     sources:
       - key: porphyry-life-of-plotinus-mackenna
         locator: p. 2
         stance: asserts
         excerpt: 'This was at the end of the second year of the reign of Claudius, and, as Eustochius tells me, Plotinus was then sixty-six.'
+      - key: porphyry-life-of-plotinus-mackenna
+        locator: p. 2
+        stance: asserts
+        excerpt: 'he therefore left Rome for Campania, retiring to a property which had belonged to Zethos'
   - id: plotinus.founder-of.neoplatonists
     predicate: founder-of
     object: neoplatonists

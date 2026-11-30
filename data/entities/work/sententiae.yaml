@@ -24,3 +24,27 @@ claims:
         locator: §2
         stance: asserts
         excerpt: the Starting-points Leading to the Intelligibles, usually referred to as the Sententiae
+  - id: sententiae.comments-on.enneads
+    predicate: comments-on
+    object: enneads
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: §2 calls the Sententiae in effect a condensed digest of the Enneads, made of excerpts, paraphrases and clarifying arguments, so comments on fits loosely.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded A scholarly: §2 calls the Sententiae in effect a condensed digest of the Enneads (D’Ancona 2005); some sentences excerpt or paraphrase the Enneads.'
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded A scholarly: §2 states the Sententiae are in effect a condensed digest of the Enneads, made of excerpts, paraphrases and arguments clarifying Plotinus.'
+    sources:
+      - key: sep-porphyry
+        locator: §2
+        stance: asserts
+        excerpt: The Sententiae are, in effect, a condensed digest of the Enneads

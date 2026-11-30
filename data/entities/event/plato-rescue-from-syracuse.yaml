@@ -1,0 +1,30 @@
+id: plato-rescue-from-syracuse
+type: event
+names:
+  en: Plato's rescue from Syracuse
+claims:
+  - id: plato-rescue-from-syracuse.occurred
+    predicate: occurred
+    when: -0360
+    where: syracuse
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded A scholarly: the preamble and §1.4 both state that Archytas sent a ship in 361 to rescue Plato from Dionysius II of Syracuse, treating it as fact.'
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The opening and §1.4 date the rescue to 361 and set it at the court of the tyrant of Syracuse; the detailed account depends on the contested Seventh Letter.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded A scholarly: the opening summary and §1.4 both say flatly that Archytas sent a ship in 361 to rescue Plato from Dionysius II, without disputing the date.'
+    sources:
+      - key: sep-archytas
+        locator: preamble
+        stance: asserts
+        excerpt: He sent a ship to rescue Plato from the clutches of the tyrant of Syracuse, Dionysius II, in 361
