@@ -6,6 +6,8 @@ describe('parseEdtf', () => {
     expect(parseEdtf('0263')).toEqual({
       start: 263,
       end: 263,
+      openStart: false,
+      openEnd: false,
       approximate: false,
       uncertain: false,
     });
@@ -37,6 +39,18 @@ describe('parseEdtf', () => {
     expect(parseEdtf('-0569~/-0495')).toMatchObject({ start: -569, end: -495, approximate: true });
     expect(parseEdtf('0263/..')).toMatchObject({ start: 263, end: null });
     expect(parseEdtf('/0268')).toMatchObject({ start: null, end: 268 });
+  });
+
+  it('tells an open end apart from an unknown one', () => {
+    expect(parseEdtf('1282/..')).toMatchObject({ start: 1282, end: null, openEnd: true });
+    expect(parseEdtf('1282/')).toMatchObject({ start: 1282, end: null, openEnd: false });
+    expect(parseEdtf('../0943')).toMatchObject({
+      start: null,
+      end: 943,
+      openStart: true,
+      openEnd: false,
+    });
+    expect(parseEdtf('/0943')).toMatchObject({ openStart: false });
   });
 
   it('rejects what it cannot read', () => {

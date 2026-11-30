@@ -8,11 +8,21 @@
 //   -0569~  0263?  0263%    approximate, uncertain, or both
 //   0263/0268               an interval; either end may be open (..) or unknown (empty)
 
+/**
+ * The year an open-ended interval (`1282/..`) runs to when nothing closes it. A constant, not
+ * the clock, so the build is deterministic; it matches the map slider's last year.
+ */
+export const PRESENT_YEAR = 2000;
+
 export type YearBounds = {
   /** Earliest possible year, or null when the start is open or unknown. */
   start: number | null;
   /** Latest possible year, or null when the end is open or unknown. */
   end: number | null;
+  /** True only when the start is open (`..`), not when it is unknown (empty). */
+  openStart: boolean;
+  /** True only when the end is open (`..`), not when it is unknown (empty). */
+  openEnd: boolean;
   approximate: boolean;
   uncertain: boolean;
 };
@@ -67,6 +77,8 @@ export function parseEdtf(text: string): YearBounds | null {
     return {
       start: point.start,
       end: point.end,
+      openStart: false,
+      openEnd: false,
       approximate: point.approximate,
       uncertain: point.uncertain,
     };
@@ -86,6 +98,8 @@ export function parseEdtf(text: string): YearBounds | null {
   return {
     start: first?.start ?? null,
     end: last?.end ?? null,
+    openStart: from === '..',
+    openEnd: to === '..',
     approximate: (first?.approximate ?? false) || (last?.approximate ?? false),
     uncertain: (first?.uncertain ?? false) || (last?.uncertain ?? false),
   };

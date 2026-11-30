@@ -12,7 +12,12 @@ import { dirname, join, resolve } from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vite-plus/test';
 import { buildMapData, colorOf, type MapData } from './build/mapData.ts';
 import { writeOutputs, type VocabTerms } from './build/write.ts';
-import type { EntityRecord, ReadingEntry, RecordSearchEntry } from './index.ts';
+import {
+  PRESENT_YEAR,
+  type EntityRecord,
+  type ReadingEntry,
+  type RecordSearchEntry,
+} from './index.ts';
 import { loadGraph } from './load.ts';
 import { shardOf } from './shard.ts';
 import { validateGraph } from './validate.ts';
@@ -491,6 +496,54 @@ describe('buildMapData', () => {
       notability: 9,
       start: 204,
       end: 204,
+    });
+  });
+
+  it('runs an open-ended stay to the present when nothing closes it', () => {
+    write(
+      'entities/school/garden.yaml',
+      `id: garden\ntype: school\nnames: { en: Garden }\nclaims:\n${claim('garden.active-at.rome', 'predicate: active-at\nobject: rome\nwhen: 0300/..')}`,
+    );
+    const map = mapData();
+    expect(map.stays.find((s) => s.claim === 'garden.active-at.rome')).toMatchObject({
+      start: 300,
+      end: PRESENT_YEAR,
+    });
+    // The claim itself keeps its open end; only the drawn stay is resolved.
+    expect(map.claims.find((c) => c.id === 'garden.active-at.rome')).toMatchObject({
+      start: 300,
+      end: null,
+    });
+  });
+
+  it('ends an open-ended stay at the subject’s closing year', () => {
+    write(
+      'entities/school/garden.yaml',
+      `id: garden\ntype: school\nnames: { en: Garden }\nclaims:\n${claim('garden.active-at.rome', 'predicate: active-at\nobject: rome\nwhen: 0300/..')}${claim('garden.closed', 'predicate: closed\nwhen: "0529"')}`,
+    );
+    expect(mapData().stays.find((s) => s.claim === 'garden.active-at.rome')).toMatchObject({
+      start: 300,
+      end: 529,
+    });
+  });
+
+  it('collapses an unknown end, and an open start, to the known year', () => {
+    write(
+      'entities/school/garden.yaml',
+      `id: garden\ntype: school\nnames: { en: Garden }\nclaims:\n${claim('garden.active-at.rome', 'predicate: active-at\nobject: rome\nwhen: 0300/')}${claim('garden.closed', 'predicate: closed\nwhen: "0529"')}`,
+    );
+    write(
+      'entities/school/porch.yaml',
+      `id: porch\ntype: school\nnames: { en: Porch }\nclaims:\n${claim('porch.active-at.rome', 'predicate: active-at\nobject: rome\nwhen: ../0400')}`,
+    );
+    const stays = mapData().stays;
+    expect(stays.find((s) => s.claim === 'garden.active-at.rome')).toMatchObject({
+      start: 300,
+      end: 300,
+    });
+    expect(stays.find((s) => s.claim === 'porch.active-at.rome')).toMatchObject({
+      start: 400,
+      end: 400,
     });
   });
 
