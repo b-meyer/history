@@ -66,10 +66,13 @@ claims:
         locator: preamble
         stance: disputes
         excerpt: the authenticity of the dramatic event presented in the canon is highly questionable.
+  # Note: The sources give the Second Council at Vaiśālī only as "one hundred years after the Buddha's
+  # nirvāṇa" (two say 110) and "probably in the fourth century bce", so the date is the century. It was -0382~
+  # (100 years after the 483 BCE reckoning) until the Gate on history#38 found no cite gives that year.
   - id: early-buddhist-sangha.active-at.vaishali
     predicate: active-at
     object: vaishali
-    when: -0382~
+    when: -03XX
     confidence: B
     basis: scholarly
     origin: ai-extracted
@@ -92,6 +95,10 @@ claims:
         by: claude-opus-5-5
         verdict: confirmed
         note: The text says virtually all scholars treat the council of Vaisali as historical, held at the Valukarama Monastery one hundred years after the nirvana (two sources say 110), which with the 483 BCE reckoning gives about 383 BCE (-0382), and that the community stayed united afterwards.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: eor-councils-buddhist says virtually all scholars hold the Vaisali council to be historical, held 100 years after the nirvana at the Valukarama Monastery, which establishes the sangha at Vaisali; eor-buddhism-overview supplies the date only as 'probably in the fourth century bce', and its own discussion of a 486 bce versus c.386 bce death date for the Buddha leaves the century uncertain; eor-buddhism-india gives the 100-year placement only as 'tradition'.
     sources:
       - key: eor-councils-buddhist
         locator: preamble
