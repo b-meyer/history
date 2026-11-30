@@ -107,3 +107,32 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: The proclamation of the Umayyad caliphate in 929 consolidated Malikism as an "official" legal school
+  - id: maliki.active-at.kairouan-continuing
+    predicate: active-at
+    object: kairouan
+    when: 08XX/..
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: eor-madhhab says only that the Mālikī school is currently predominant in Tunisia and never mentions Kairouan or the 800s.
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: eor-islam-north-africa has the Mālikī school at Kairouan unifying the Maghreb in the 800s and later Maghrebi Mālikīs attached to the school of Kairouan.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: eor-islam-north-africa puts the school at Kairouan in the 800s (Saḥnūn’s Mudawwanah); continuity rests on the Kairouan tradition persisting, not on activity in the city after the 11th century.
+    sources:
+      - key: eor-islam-north-africa
+        locator: preamble
+        stance: asserts
+        excerpt: The Mālikī school in Kairouan took decisive steps toward the ideological unification of the Maghreb.
+      - key: eor-madhhab
+        locator: preamble
+        stance: asserts
+        excerpt: The Mālikī school is currently predominant in Morocco, Algeria, Tunisia

@@ -3,6 +3,7 @@ import type { Graph } from '../load.ts';
 import type { EntityType } from '../schema/common.ts';
 import type { Claim, Entity } from '../schema/entity.ts';
 import type { Basis, Confidence } from '../schema/vocab.ts';
+import { type Bounds, closed, closingsOf, type Closings, type Range, rangeOf } from './ranges.ts';
 import { spanOf } from './records.ts';
 
 export type MapEntity = {
@@ -78,15 +79,6 @@ export type MapData = {
   /** Draw-ready lines: one per claim between two entities that both have a stay. */
   links: MapLink[];
 };
-
-type Range = { start: number; end: number };
-type Bounds = { start: number | null; end: number | null };
-
-/** Fills a missing end from the other one; null when neither is known. */
-function closed({ start, end }: Bounds): Range | null {
-  if (start === null && end === null) return null;
-  return { start: start ?? end ?? 0, end: end ?? start ?? 0 };
-}
 
 /** Years between two ranges; 0 when they overlap. */
 function gap(a: Range, b: Range): number {
@@ -192,8 +184,9 @@ export function buildMapData(
     claims.push(...entityClaims(graph, id, entity));
   }
 
-  const stays = buildStays(graph, places, spans);
-  const links = buildLinks(graph, places, spans, stays);
+  const closings = closingsOf(graph);
+  const stays = buildStays(graph, places, spans, closings);
+  const links = buildLinks(graph, places, spans, closings, stays);
   return { places, entities, claims, stays, links };
 }
 
@@ -201,6 +194,7 @@ function buildStays(
   graph: Graph,
   places: MapData['places'],
   spans: Map<string, Bounds>,
+  closings: Closings,
 ): MapStay[] {
   const stays: MapStay[] = [];
   for (const [id, entity] of graph.entities) {
@@ -216,7 +210,7 @@ function buildStays(
         claim.predicate === 'buried-at' && entitySpan !== null
           ? { start: entitySpan.end, end: entitySpan.end }
           : entitySpan;
-      const range = (bounds === null ? null : closed(bounds)) ?? fallback;
+      const range = (bounds === null ? null : rangeOf(bounds, id, closings)) ?? fallback;
       if (range === null) continue;
       stays.push({
         entity: id,
@@ -242,6 +236,7 @@ function buildLinks(
   graph: Graph,
   places: MapData['places'],
   spans: Map<string, Bounds>,
+  closings: Closings,
   stays: MapStay[],
 ): MapLink[] {
   const staysOf = new Map<string, MapStay[]>();
@@ -260,7 +255,8 @@ function buildLinks(
       if (object === undefined || object.type === 'place') continue;
 
       const bounds = claim.when === undefined ? null : parseEdtf(claim.when);
-      const range = (bounds === null ? null : closed(bounds)) ?? laterSpan(spans, id, objectId);
+      const range =
+        (bounds === null ? null : rangeOf(bounds, id, closings)) ?? laterSpan(spans, id, objectId);
       if (range === null) continue;
 
       const from = nearest(staysOf.get(objectId) ?? [], range)?.coords;

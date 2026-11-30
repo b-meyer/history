@@ -10,7 +10,7 @@ export { buildRecords, shardRecords } from './build/records.ts';
 export { buildLeadMapData, leadId, leadNotability, readLeads } from './leads.ts';
 export { findLeadFiles } from './leadGuard.ts';
 export { writeOutputs, type VocabTerms } from './build/write.ts';
-export { formatEdtf, formatYear, parseEdtf, type YearBounds } from './dates.ts';
+export { formatEdtf, formatYear, parseEdtf, PRESENT_YEAR, type YearBounds } from './dates.ts';
 export {
   claimsByEntity,
   loadGraph,

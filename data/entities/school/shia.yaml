@@ -200,3 +200,28 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: Al-Kulaynī, born and educated near Qom, taught in Baghdad, where he lies buried
+  - id: shia.active-at.najaf-continuing
+    predicate: active-at
+    object: najaf
+    when: 10XX/..
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded B scholarly: al-Ṭūsī founded the Twelver university at Najaf, which survives to this day, but the founding is stated in one clause with no further detail.'
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Al-Ṭūsī (d. 1067/8) founded the Najaf university, which survives to this day as the leading Shīʿī centre of learning; the Safavid and pilgrimage sections also place Twelver scholars at Najaf later.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The Najaf university founded by al-Ṭūsī survives to this day, and the text has Twelver ʿulamāʾ retiring to Najaf after 1722 and Najaf as a long-standing shrine and university centre.
+    sources:
+      - key: eor-shiism-ithna-ashariyah
+        locator: preamble
+        stance: asserts
+        excerpt: also the founder of the Twelver university at Najaf, which survives to this day as the most important and ancient Shīʿī center of learning
