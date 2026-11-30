@@ -1,0 +1,25 @@
+id: commentary-on-nicomachus
+type: work
+names:
+  en: On Nicomachus' Introduction to Arithmetic
+claims:
+  - id: commentary-on-nicomachus.attributed-to.iamblichus
+    predicate: attributed-to
+    object: iamblichus
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: SEP lists an Introduction to Arithmetic based on Nicomachus of Gerasa among the four Iamblichus texts preserved in the manuscript tradition; only the summa's title is disputed.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: SEP lists the work as fact among Iamblichus' surviving On Pythagoreanism texts; the conflicting testimonies concern the summa's title, not his authorship.
+    sources:
+      - key: sep-iamblichus
+        locator: §1.2
+        stance: asserts
+        excerpt: an Introduction to Arithmetic based on Nicomachus of Gerasa’s treatise of the same name

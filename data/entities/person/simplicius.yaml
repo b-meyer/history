@@ -1,0 +1,55 @@
+id: simplicius
+type: person
+names:
+  en: Simplicius
+notability: 5
+claims:
+  - id: simplicius.died
+    predicate: died
+    when: 0560
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: MacTutor says flatly that Simplicius headed a very restricted Academy until his death in 560 AD, as a single unsourced modern account.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded A scholarly: MacTutor has Simplicius lead the Academy until his death in 560 AD, and nothing in the article disputes the date.'
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: MacTutor gives the 560 death as fact but cites no ancient source, and no other catalogued source mentions it.
+    sources:
+      - key: mactutor-academy
+        locator: preamble
+        stance: asserts
+        excerpt: was Head of a very restricted Academy until his death in 560 AD
+  - id: simplicius.head-of.academy
+    predicate: head-of
+    object: academy
+    when: ../0560
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: MacTutor says Simplicius returned to Athens after 529 and headed a very restricted Academy until his death in 560, with no start date.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded A scholarly: After leaving Athens with Damascius in 529, Simplicius returned and was Head of a very restricted Academy until his death in 560.'
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: This is MacTutor's own view that the Academy outlived the edict of 529; it cites no ancient source and no other catalogued source confirms it.
+    sources:
+      - key: mactutor-academy
+        locator: preamble
+        stance: asserts
+        excerpt: Simplicius returned to Athens where he certainly wrote, undertook research and was Head of a very restricted Academy until his death in 560 AD

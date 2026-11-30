@@ -1,0 +1,25 @@
+id: life-of-alypius
+type: work
+names:
+  en: Life of Alypius
+claims:
+  - id: life-of-alypius.attributed-to.iamblichus
+    predicate: attributed-to
+    object: iamblichus
+    confidence: A
+    basis: primary
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded A primary: Eunapius says Iamblichus, impressed by Alypius, wrote his biography after Alypius died, and that he once saw the book himself.'
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded A primary: Eunapius says Iamblichus wrote Alypius' biography after his death, and criticises the book's obscure style from his own reading of it."
+    sources:
+      - key: eunapius-lives-wright
+        locator: p. 375
+        stance: asserts
+        excerpt: he was so profoundly impressed by the subtlety and sagacity of the man, that when he died he wrote his biography

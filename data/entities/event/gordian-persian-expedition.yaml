@@ -1,0 +1,25 @@
+id: gordian-persian-expedition
+type: event
+names:
+  en: Gordian III's Persian expedition
+claims:
+  - id: gordian-persian-expedition.occurred
+    predicate: occurred
+    when: 0243
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded A scholarly: SEP states as fact that Gordian III launched an expedition against Persia in 243, aborted when he was murdered by his troops.'
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded A scholarly: SEP dates the launch to 243 as plain fact; it dates only the launch, so 243 is the start year of the campaign.'
+    sources:
+      - key: sep-plotinus
+        locator: §1
+        stance: asserts
+        excerpt: the infelicitous expedition emperor Gordian III launched against Persia in 243
