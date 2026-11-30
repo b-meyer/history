@@ -1,0 +1,122 @@
+id: early-buddhist-sangha
+type: school
+names:
+  en: Early Buddhist Saṃgha
+claims:
+  - id: early-buddhist-sangha.branch-of.buddhism
+    predicate: branch-of
+    object: buddhism
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says the Buddha established a religious order (saṃgha), perhaps only a mendicant order at first, so the saṃgha is part of Buddhism.
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-buddhism-overview
+        note: The text describes Buddhism as beginning around the fifth or fourth century bce as a small community (the early sectarian Buddhist community), so that community is Buddhism itself.
+    sources:
+      - key: eor-buddhism-india
+        locator: preamble
+        stance: asserts
+        excerpt: he established a religious order—perhaps only a mendicant order in its beginnings
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: Buddhism began around the fifth or fourth century bce as a small community
+  - id: early-buddhist-sangha.active-at.rajgir
+    predicate: active-at
+    object: rajgir
+    when: -0482~
+    confidence: C
+    basis: tradition
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-buddhism-india
+        note: 'Graded B scholarly: The text says the First Council at Rājagṛha, if historical, served to establish the saṃgha and its doctrine for the community of the Magadhan capital; it gives no date and hedges the council itself.'
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says the first council was allegedly held at Rajagriha in 483 bce by the most popular reckoning, but scholarship calls the canonical account exaggerated or fiction, allowing only a small gathering of the Buddha's intimates.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says the first council was allegedly held at Rajagrha in the rainy season after the Buddha's death, by the most popular reckoning 483 BCE (-0482), but scholarly consensus calls the canonical account greatly exaggerated or fiction, allowing only that some intimates likely gathered after his death.
+    sources:
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: reports
+        excerpt: The first Indian Buddhist council was allegedly held during the rainy season immediately following the Buddha's death in, according to the most popular reckoning, 483 bce.
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: reports
+        excerpt: With food and shelter provided, Rājagṛha proved to be an ideal site for the Buddhists' deliberations.
+      - key: eor-buddhism-india
+        locator: preamble
+        stance: reports
+        excerpt: The First Council, or Council of Rājagṛha, if a historical fact, must have served to establish the Buddhist saṃgha and its doctrine for the community of the Magadhan capital.
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: disputes
+        excerpt: the authenticity of the dramatic event presented in the canon is highly questionable.
+  # Note: The sources give the Second Council at Vaiśālī only as "one hundred years after the Buddha's
+  # nirvāṇa" (two say 110) and "probably in the fourth century bce", so the date is the century. It was -0382~
+  # (100 years after the 483 BCE reckoning) until the Gate on history#38 found no cite gives that year.
+  - id: early-buddhist-sangha.active-at.vaishali
+    predicate: active-at
+    object: vaishali
+    when: -03XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-buddhism-india
+        note: "Graded C tradition: The text reports that tradition places the Second Council at Vaiśālī 100 years after the founder's death, with a schism there; it calls this a legend, and the date is only implied by the 100-year interval."
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-buddhism-overview
+        note: The text places the Second Council at Vaishali probably in the fourth century bce, with the Buddhist community already split into two assemblies, which fits an approximate date of -0382.
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Virtually all scholars hold the Vaishali council was historical, placed almost uniformly 100 years after the nirvana (483 bce gives about 383 bce), with the community still united afterward.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says virtually all scholars treat the council of Vaisali as historical, held at the Valukarama Monastery one hundred years after the nirvana (two sources say 110), which with the 483 BCE reckoning gives about 383 BCE (-0382), and that the community stayed united afterwards.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: eor-councils-buddhist says virtually all scholars hold the Vaisali council to be historical, held 100 years after the nirvana at the Valukarama Monastery, which establishes the sangha at Vaisali; eor-buddhism-overview supplies the date only as 'probably in the fourth century bce', and its own discussion of a 486 bce versus c.386 bce death date for the Buddha leaves the century uncertain; eor-buddhism-india gives the 100-year placement only as 'tradition'.
+    sources:
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: asserts
+        excerpt: Virtually all scholars conclude that the council of Vaiśālī was a historical event.
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: reports
+        excerpt: Almost all sources place the event one hundred years after the Buddha's nirvāṇa (although two sources cite 110 years) at the Vālukārāma Monastery in Vaiśālī.
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: asserts
+        excerpt: at the conclusion of the council of Vaiśālī, the Buddhist community remained bound together
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: By the time of the Second Buddhist Council, held in the city of Vaiśālī probably in the fourth century bce, the Buddhist community already encompassed two competing assemblies
+      - key: eor-buddhism-india
+        locator: preamble
+        stance: reports
+        excerpt: Tradition speaks of a first, but major, schism occurring at (or shortly after) the Second Council in Vaiśālī, one hundred years after the death of the founder.

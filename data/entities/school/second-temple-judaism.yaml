@@ -1,0 +1,92 @@
+id: second-temple-judaism
+type: school
+names:
+  en: Second Temple Judaism
+ids:
+  wikidata: Q4205363
+claims:
+  - id: second-temple-judaism.branch-of.judaism
+    predicate: branch-of
+    object: judaism
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-essenes
+        note: The text refers to 'the various sects of Second Temple Judaism', treating it as a period of Judaism with multiple sects, and says rabbinic Judaism emerged from it.
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text speaks of 'forms of Judaism that flourished in the Second Temple period', treating it as a form of Judaism.
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-sadducees
+        note: The text speaks of 'political and religious developments in Judaism of the Second Temple period', treating the Second Temple period as a phase of Judaism.
+    sources:
+      - key: eor-judaism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: forms of Judaism that flourished in the Second Temple period
+      - key: eor-sadducees
+        locator: preamble
+        stance: asserts
+        excerpt: political and religious developments in Judaism of the Second Temple period
+      - key: eor-essenes
+        locator: preamble
+        stance: asserts
+        excerpt: the various sects of Second Temple Judaism
+  - id: second-temple-judaism.active-at.jerusalem
+    predicate: active-at
+    object: jerusalem
+    when: -0515/0070
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says the Second Temple was built in 516 BCE and destroyed by the Romans in 70 CE, and that pilgrimage and support of its cult were mainstays of Jewish religious life in that period.
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-ezra
+        note: 'Graded B scholarly: The text says Ezra, under Artaxerxes, brought the Law to the restored Jewish community in Jerusalem, which had a sanctuary and cult; this shows Second Temple Judaism active there in the Persian period, though the text gives no dates and says nothing about the 70 CE end.'
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-judaism-overview
+        note: 'Graded B scholarly: The text dates the Second Temple period from the return under Persian rule (538 BCE) to the destruction of Jerusalem and its Temple in 70 CE; the claimed 515 BCE start is not stated but falls inside that span.'
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text states the Second Temple was built in Jerusalem on the site of the First in 516 (BCE, = -0515) and destroyed by the Romans in 70 CE, and that during this period pilgrimage and support of Jerusalem's priesthood and cult were mainstays of Jewish religious life.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: eor-biblical-temple says the Second Temple was built on the site of the First in Jerusalem in 516 (= -0515) and destroyed by the Romans in 70 ce, and that during its period pilgrimage and support of Jerusalem's priesthood and cult were mainstays of Jewish religious life; eor-judaism-overview confirms the Second Temple period ending with the destruction of Jerusalem and its Temple in 70 ce; eor-ezra places Ezra's Law-giving in the restored community in Jerusalem, which fits the period but gives no dates.
+    sources:
+      - key: eor-biblical-temple
+        locator: preamble
+        stance: asserts
+        excerpt: Foremost among these temples were the First and Second Temples built in Jerusalem.
+      - key: eor-biblical-temple
+        locator: preamble
+        stance: asserts
+        excerpt: The Second Temple was built on the site of the First in 516, and was destroyed by the Romans in 70 ce.
+      - key: eor-biblical-temple
+        locator: preamble
+        stance: asserts
+        excerpt: During the period of the Second Temple, the religious pilgrimage and support of the priesthood and cult of Jerusalem became mainstays of Jewish religious life
+      - key: eor-judaism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: The civil strife that beset the commonwealth in the first century culminated in the destruction of Jerusalem and its Temple in 70 ce.
+      - key: eor-ezra
+        locator: preamble
+        stance: reports
+        excerpt: the scribe who brought the Law to the restored community in Jerusalem

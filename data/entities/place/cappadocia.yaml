@@ -1,0 +1,5 @@
+id: cappadocia
+type: place
+names: { en: Cappadocia }
+ids: { wikidata: 'Q217265', pleiades: '628949' }
+coords: [34.84, 38.67]

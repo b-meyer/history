@@ -127,3 +127,24 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: he conquered neighboring Media in alliance with the Babylonian king Nabonidus in 550
+  - id: magi.active-at.cappadocia
+    predicate: active-at
+    object: cappadocia
+    when: -03XX/-00XX
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded A scholarly: The text says that under the Achaemenians and Seleucids (fourth to first century bce) some magi moved to Ionia and Cappadocia and staffed fire temples into the first century bce, citing Strabo.'
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded A scholarly: The section states that under the Achaemenians and then the Seleucids (fourth century to first century BCE) some magi moved to Ionia and Cappadocia and staffed fire temples there into the first century BCE, citing Strabo, Geography 15.3.14-15.'
+    sources:
+      - key: eor-zoroastrianism
+        locator: preamble
+        stance: asserts
+        excerpt: Under the Achaemenians and, subsequently, with the Seleucids (fourth century–first century bce), some magi moved to Ionia and Cappadocia (now in Turkey) where they staffed fire temples into the first century bce
