@@ -293,3 +293,23 @@ claims:
         locator: DL 3.6
         stance: asserts
         excerpt: thence to Egypt to see those who interpreted the will of the gods
+  - id: plato.took-part-in.plato-rescue-from-syracuse
+    predicate: took-part-in
+    object: plato-rescue-from-syracuse
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Plato was the person rescued; §1.4 says he appealed to Archytas and the rescue is described as devised by Plato, a detail resting on the contested Seventh Letter.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: §1.4 says Archytas sent a ship to rescue Plato from Dionysius II in 361, so Plato took part as the man rescued; the Seventh Letter’s account is contested.
+    sources:
+      - key: sep-archytas
+        locator: §1.4
+        stance: asserts
+        excerpt: for having sent a ship to rescue Plato from the tyrant of Syracuse, Dionysius II, in 361

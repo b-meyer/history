@@ -95,3 +95,33 @@ claims:
         locator: §1.1
         stance: reports
         excerpt: reports that Archytas was the pupil of Philolaus, and this is not improbable
+  - id: archytas.took-part-in.plato-rescue-from-syracuse
+    predicate: took-part-in
+    object: plato-rescue-from-syracuse
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded A scholarly: §1.4 says Archytas was most famous for having sent a ship to rescue Plato from Dionysius II in 361; the Seventh Letter is contested but the rescue is not.'
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: diogenes-laertius-lives-hicks
+        note: 'Graded B primary: DL 8.79 says his letter saved Plato from death at the hands of Dionysius; the Plato life tells it with Some say.'
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: changed
+        source: diogenes-laertius-lives-hicks
+        note: 'Graded A scholarly: §1.4 states the 361 rescue as fact and both ancient lives mention it first; SEP disputes the Seventh Letter and the men’s closeness, not the rescue.'
+    sources:
+      - key: sep-archytas
+        locator: §1.4
+        stance: asserts
+        excerpt: for having sent a ship to rescue Plato from the tyrant of Syracuse, Dionysius II, in 361
+      - key: diogenes-laertius-lives-hicks
+        locator: DL 8.79
+        stance: asserts
+        excerpt: He it was whose letter saved Plato when he was about to be put to death by Dionysius.

@@ -1,0 +1,26 @@
+id: categories
+type: work
+names:
+  en: Categories
+notability: 6
+claims:
+  - id: categories.attributed-to.aristotle
+    predicate: attributed-to
+    object: aristotle
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The article consistently refers to Aristotle’s Categories, and §2 lists commentaries on Aristotle’s Categories among Porphyry’s extant works.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: §2 lists Porphyry’s extant commentaries on Ptolemy’s Harmonics and Aristotle’s Categories, and the article treats the Categories as Aristotle’s throughout without questioning it.
+    sources:
+      - key: sep-porphyry
+        locator: §2
+        stance: asserts
+        excerpt: commentaries on Ptolemy’s Harmonics and Aristotle’s Categories

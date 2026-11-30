@@ -25,3 +25,33 @@ claims:
         locator: §3.5
         stance: asserts
         excerpt: When Aristoxenus left Tarentum, as a young man, and eventually came to Athens (ca. 350)
+  - id: aristoxenus.born
+    predicate: born
+    when: -0374~
+    where: tarentum
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text gives Aristoxenus’s dates as ca. 375 to ca. 300 BCE and says he was born in Tarentum while Archytas led the city.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded A scholarly: §3.5 gives his dates as ca. 375– ca. 300 BCE and states as fact that he was born in Tarentum; nothing disputes either.'
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: changed
+        source: sep-archytas
+        note: 'Graded A scholarly: §3.5 dates him ca. 375– ca. 300 BCE and says he was born in Tarentum while Archytas led the city; nothing questions the date or the birthplace.'
+    sources:
+      - key: sep-pythagoreanism
+        locator: §3.5
+        stance: asserts
+        excerpt: Aristoxenus (ca. 375– ca. 300 BCE)
+      - key: sep-pythagoreanism
+        locator: §3.5
+        stance: asserts
+        excerpt: He was born in Tarentum
