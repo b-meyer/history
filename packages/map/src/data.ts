@@ -2,6 +2,7 @@
 // CPU only when they change; time is filtered on the GPU.
 
 import type { EntityType, MapEntity, MapLink, MapStay } from 'graph';
+import { DEFAULT_WINDOW } from './timeFilter.ts';
 import type { LayerId } from './url.ts';
 
 export type Selection =
@@ -65,15 +66,20 @@ export type MapLabel = {
   start: number;
   end: number;
   notability: number;
-  /** Stacks labels that share a place: 0 sits just above the dot, 1 above that, and so on. */
+  /**
+   * Stacks labels that share a place and can show at once: 0 sits just above the dot, 1 above
+   * that, and so on.
+   */
   row: number;
 };
 
 /**
  * One label per entity and place, spanning every stay it has there. Labels at one place get
- * rows in order of their start, so two schools at one centre don't print over each other.
+ * rows in order of their start, so two schools at one centre don't print over each other. A
+ * label holds its row from its start until the window has passed its end; after that the row is
+ * free again, so a label never sits above a gap left by one the slider can't show with it.
  */
-export function labelData(stays: readonly MapStay[]): MapLabel[] {
+export function labelData(stays: readonly MapStay[], window = DEFAULT_WINDOW): MapLabel[] {
   const labels = new Map<string, MapLabel>();
   for (const stay of stays) {
     const key = `${stay.entity}|${stay.place}`;
@@ -93,12 +99,16 @@ export function labelData(stays: readonly MapStay[]): MapLabel[] {
       label.end = Math.max(label.end, stay.end);
     }
   }
-  const rows = new Map<string, number>();
+  // Per place, the year until which each row is taken.
+  const taken = new Map<string, number[]>();
   const result = [...labels.values()];
   for (const label of result.toSorted((a, b) => a.start - b.start)) {
     const place = label.coords.join(',');
-    label.row = rows.get(place) ?? 0;
-    rows.set(place, label.row + 1);
+    const rows = taken.get(place) ?? [];
+    const free = rows.findIndex((until) => until < label.start);
+    label.row = free === -1 ? rows.length : free;
+    rows[label.row] = label.end + window;
+    taken.set(place, rows);
   }
   return result;
 }
