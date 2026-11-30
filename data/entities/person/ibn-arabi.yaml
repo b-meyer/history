@@ -208,7 +208,7 @@ claims:
     predicate: active-at
     object: baghdad
     when: 1202/1223
-    confidence: B
+    confidence: C
     basis: scholarly
     origin: ai-extracted
     audits:
@@ -220,15 +220,33 @@ claims:
         by: claude-opus-5-5
         verdict: confirmed
         note: Between Mecca (1202) and settling in Damascus (c. 1223) he advised kings and princes 'from Konya to Baghdad, Aleppo, and Damascus', a regional sweep with no date for Baghdad itself.
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text has him advise rulers from Konya to Baghdad, Aleppo and Damascus after reaching Mecca in 1202, with no date for Baghdad, so 1202/1223 is not backed.
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: ewb-ibn-al-arabi
+        note: 'Graded B scholarly: His works make passing references to sojourns in Baghdad, but the text gives no date for it.'
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: changed
+        source: ewb-ibn-al-arabi
+        note: 'Graded B scholarly: Both texts place him in Baghdad during his eastern travels, but neither dates it, and only the 1202 start of the span is anchored.'
     sources:
       - key: eor-ibn-al-arabi
         locator: preamble
         stance: asserts
         excerpt: serving as adviser to kings and princes throughout the region, from Konya to Baghdad, Aleppo, and Damascus
+      - key: ewb-ibn-al-arabi
+        locator: preamble
+        stance: asserts
+        excerpt: passing references in his works to sojourns in Baghdad, Aleppo, Damascus, Jerusalem, Cairo, and again Mecca
   - id: ibn-arabi.buried-at.damascus
     predicate: buried-at
     object: damascus
-    confidence: B
+    confidence: A
     basis: scholarly
     origin: ai-extracted
     audits:
@@ -240,6 +258,20 @@ claims:
         by: claude-opus-5-5
         verdict: confirmed
         note: The article says Ibn Arabi settled in Damascus in 1223 and stayed until his death in 1240, and that his mausoleum is still a pilgrimage center, but it does not explicitly place the mausoleum in Damascus.
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: He settled in Damascus in 1223 and stayed until his death in 1240, and his mausoleum is a pilgrimage center, but the text never names its city.
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: ewb-ibn-al-arabi
+        note: 'Graded A scholarly: The text says his tomb still exists in Damascus, where he died.'
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: changed
+        source: ewb-ibn-al-arabi
+        note: "Graded A scholarly: eor-sufism does not name the mausoleum's city, but ewb-ibn-al-arabi states plainly that his tomb is in Damascus, where he died."
     sources:
       - key: eor-sufism
         locator: preamble
@@ -249,6 +281,10 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: His mausoleum continues to be an important pilgrimage center.
+      - key: ewb-ibn-al-arabi
+        locator: preamble
+        stance: asserts
+        excerpt: Ibn al-Arabi's tomb still exists in Damascus, where he died.
   - id: ibn-arabi.member-of.sufism
     predicate: member-of
     object: sufism
