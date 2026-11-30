@@ -77,31 +77,23 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: the Shādhilīyah, founded by Abū al-Ḥasan al-Shādhilī of Tunis (1196–1258)
-  - id: shadhiliyya.active-at.alexandria
+  - id: shadhiliyya.active-at.egypt
     predicate: active-at
-    object: alexandria
+    object: egypt
     when: 12XX
     confidence: B
     basis: scholarly
     origin: ai-extracted
     audits:
-      - on: 2026-11-24
-        by: claude-sonnet-5-5
-        verdict: flagged
-        note: The text says only that the order settled and flourished in Egypt; Alexandria appears only as the birthplace of the third leader Ibn 'Ata' Allah, not as a seat of the order.
-      - on: 2026-11-24
+      - on: 2026-11-30
         by: claude-sonnet-5-5
         verdict: confirmed
-        note: The text says al-Shadhili (1196-1258) finally settled in Alexandria, where he died.
-      - on: 2026-11-24
+        note: Al-Shadhili founded the order at Tunis in 1227, then travelled east and settled in Egypt, where the order came to flourish; no date is given for the Egyptian phase beyond his death in 1258.
+      - on: 2026-11-30
         by: claude-opus-5-5
         verdict: confirmed
-        note: The founder Abu al-Hasan al-Shadhili (1196-1258) finally settled in Alexandria, where he died, and his successor is Ibn Ata Allah al-Iskandari; the order's activity there is implied rather than stated.
+        note: After founding the order at Tunis in 1227, al-Shadhili settled in Egypt, where it came to flourish, and his successors al-Mursi (d. 1287) and the Alexandria-born Ibn Ata Allah carried it on there.
     sources:
-      - key: eor-tariqah
-        locator: preamble
-        stance: asserts
-        excerpt: finally settling in Alexandria, where he died
       - key: eor-sufism
         locator: preamble
         stance: asserts

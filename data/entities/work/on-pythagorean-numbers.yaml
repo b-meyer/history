@@ -1,0 +1,25 @@
+id: on-pythagorean-numbers
+type: work
+names:
+  en: On Pythagorean Numbers
+claims:
+  - id: on-pythagorean-numbers.attributed-to.speusippus
+    predicate: attributed-to
+    object: speusippus
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: SEP says Speusippus wrote a book On Pythagorean Numbers (Fr. 28 Tarán), but adds that we cannot be sure the title goes back to him.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: SEP gives the book to Speusippus while noting that neither the title nor the Pythagorean attribution of its ideas is certain.
+    sources:
+      - key: sep-pythagoreanism
+        locator: §4.1
+        stance: asserts
+        excerpt: Speusippus also wrote a book On Pythagorean Numbers

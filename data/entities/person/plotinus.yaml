@@ -259,3 +259,33 @@ claims:
         locator: p. 2
         stance: asserts
         excerpt: he therefore left Rome for Campania, retiring to a property which had belonged to Zethos
+  - id: plotinus.took-part-in.gordian-persian-expedition
+    predicate: took-part-in
+    object: gordian-persian-expedition
+    confidence: A
+    basis: primary
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: sep-plotinus
+        note: "Graded B primary: SEP relays from Porphyry alone that Plotinus followed Gordian's 243 expedition to learn the wisdom of the Persians and Indians."
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Porphyry says Plotinus, aged 39, joined Gordian's army for the Persian campaign and barely escaped to Antioch after Gordian was killed.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        source: sep-plotinus
+        note: Porphyry, passing on what Plotinus told his students, says he joined the army and went on the expedition, and SEP agrees.
+    sources:
+      - key: porphyry-life-of-plotinus-mackenna
+        locator: p. 3
+        stance: asserts
+        excerpt: Plotinus joined the army and went on the expedition
+      - key: sep-plotinus
+        locator: §1
+        stance: asserts
+        excerpt: he decided to follow the infelicitous expedition emperor Gordian III launched against Persia in 243

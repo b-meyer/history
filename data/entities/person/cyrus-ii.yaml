@@ -249,3 +249,27 @@ claims:
         locator: Ant 11.1.2
         stance: asserts
         excerpt: he gave them leave to go back to their own country, and to rebuild their city Jerusalem
+  - id: cyrus-ii.buried-at.pasargadae
+    predicate: buried-at
+    object: pasargadae
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded B primary: Whiston's note says Alexander's historians agree he found Cyrus's sepulcher at Pasargadae, though Josephus himself follows Herodotus' Scythian death."
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The burial rests on Whiston's 18th-century note citing the historians of Alexander, not on Josephus' own text, which follows Herodotus.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Whiston states the tomb's place as agreed by Alexander's historians, second-hand, inside a passage on the disputed manner of Cyrus' death; no other catalogued text places a tomb there.
+    sources:
+      - key: josephus-antiquities-whiston
+        locator: Ant 11 notes
+        stance: reports
+        excerpt: they agree that he found Cyrus's sepulcher at Pasargadae, near Persepolis
