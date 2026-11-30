@@ -13,7 +13,8 @@
     "test": "vp run -r test",
     "ready": "vp check && vp run -r typecheck && vp run -r test && vp run -r build",
     "typecheck": "vp run -r typecheck",
-    "verify": "vp run verify#verify"
+    "verify": "vp run verify#verify",
+    "e2e": "vp run e2e#e2e"
   },
   "devDependencies": {
     "vite": "catalog:",
