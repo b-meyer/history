@@ -101,7 +101,37 @@ export const CHECKS: Check[] = [
       { entity: 'naqshbandiyya', places: ['delhi'] },
     ],
   },
-  { year: 1900, view: PUNJAB, traditions: ['sikhi', 'islam'] },
+  {
+    year: 1900,
+    view: PUNJAB,
+    traditions: ['sikhi', 'islam'],
+    stays: [
+      { entity: 'qadiriyya', places: ['baghdad'] },
+      { entity: 'shia', places: ['najaf'] },
+      { entity: 'hanafi', places: ['constantinople'] },
+      { entity: 'maliki', places: ['kairouan'] },
+    ],
+  },
+  // Presence after the founding: open-ended stays run to the present.
+  {
+    year: 1800,
+    view: NEAR_EAST,
+    traditions: ['islam'],
+    stays: [
+      { entity: 'qadiriyya', places: ['baghdad'] },
+      { entity: 'shia', places: ['najaf'] },
+      { entity: 'hanafi', places: ['constantinople'] },
+    ],
+  },
+  {
+    year: 1600,
+    view: ASIA,
+    traditions: ['buddhism'],
+    stays: [
+      { entity: 'chan-zen', places: ['kyoto', 'kamakura'], all: true },
+      { entity: 'pure-land', places: ['kyoto'] },
+    ],
+  },
 ];
 
 /**
