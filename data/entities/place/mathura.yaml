@@ -1,0 +1,5 @@
+id: mathura
+type: place
+names: { en: Mathura }
+ids: { wikidata: 'Q200311' }
+coords: [77.67, 27.49]

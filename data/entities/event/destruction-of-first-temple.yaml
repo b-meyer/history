@@ -1,0 +1,53 @@
+id: destruction-of-first-temple
+type: event
+names:
+  en: Destruction of the First Temple
+claims:
+  - id: destruction-of-first-temple.occurred
+    predicate: occurred
+    when: -0586/-0585
+    where: jerusalem
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded A scholarly: The text says the Babylonians conquered Judah and destroyed the Jerusalem Temple in 587/6 BCE, which is -0586/-0585.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: josephus-antiquities-whiston
+        note: "Graded A primary: Nebuzaradan pillaged and burned the temple at Jerusalem in Zedekiah's 11th year and Nebuchadnezzar's 18th; no BCE date is given in the text."
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-israelite-religion
+        note: 'Graded A scholarly: The text states the Babylonian army destroyed the Jerusalem Temple in 586 bce, which is -0585 and falls inside the claimed span.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-cyrus-ii
+        note: 'Graded A scholarly: The text says the Temple, which stood in Jerusalem, was destroyed by Babylonia in 587/6 bce, which is -0586/-0585.'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded A scholarly: The text states that in 587/6 BCE the Babylonians conquered Judah and destroyed the Temple of Jerusalem.'
+    sources:
+      - key: eor-biblical-temple
+        locator: preamble
+        stance: asserts
+        excerpt: In 587/6 bce the Babylonians conquered all of Judah and destroyed the Temple of Jerusalem.
+      - key: josephus-antiquities-whiston
+        locator: Ant 10.8.5
+        stance: asserts
+        excerpt: the king of Babylon sent Nebuzaradan, the general of his army, to Jerusalem, to pillage the temple, who had it also in command to burn it
+      - key: eor-israelite-religion
+        locator: preamble
+        stance: asserts
+        excerpt: the Temple was the divinely sanctioned cosmic center, its destruction by the Babylonian army in 586 bce
+      - key: eor-cyrus-ii
+        locator: preamble
+        stance: asserts
+        excerpt: the Temple, which had been destroyed by Babylonia in 587/6

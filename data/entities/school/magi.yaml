@@ -1,0 +1,129 @@
+id: magi
+type: school
+names:
+  en: Magi
+claims:
+  - id: magi.branch-of.zoroastrianism
+    predicate: branch-of
+    object: zoroastrianism
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says Herodotos's described magi traits strongly suggest he was reporting on Zoroastrian priests, and later calls the magi Zoroastrian priests, but notes the word was not used by the eastern Zoroastrians and the earliest relationship is uncertain.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-zoroastrianism
+        note: The text says the magi appropriated Zarathushtra's ideas and were the sole clerics of the early Zoroastrians, modifying his message.
+    sources:
+      - key: eor-magi
+        locator: preamble
+        stance: reports
+        excerpt: strongly suggest that the information Herodotos had assembled on the magi concerned Zoroastrian priests
+      - key: eor-zoroastrianism
+        locator: preamble
+        stance: reports
+        excerpt: they were the sole clerics of the early Zoroastrians by the time the Medes had settled permanently in Iran (ninth century bce)
+      - key: eor-zoroastrianism
+        locator: preamble
+        stance: reports
+        excerpt: It appears that they appropriated the ideas of Zarathushtra after those concepts had begun to spread among the Proto-Iranians
+  - id: magi.active-at.persepolis
+    predicate: active-at
+    object: persepolis
+    when: -0549/-0329
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded A primary: The text says magu- priests are attested in Achaemenid (550-330 bce) Elamite administrative documents from Persepolis, where the magi occur numerous times as ritual specialists.'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says magu- is attested from the Achaemenid period (550-330 BCE) and that magi occur numerous times in the Elamite Persepolis administrative tablets as ritual specialists, but the 550-330 span is the dynasty's period, not a stated range for magi at Persepolis itself, and the tablets are not dated in the text.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The article says magu- is attested in western Iran from the Achaemenid period (550-330 BCE) onward and that magi occur numerous times in the Elamite Persepolis administrative tablets as ritual specialists and in other functions; it does not date the tablets, so the full -0549/-0329 span is the Achaemenid period as a whole rather than the attested Persepolis activity itself.
+    sources:
+      - key: eor-magi
+        locator: preamble
+        stance: asserts
+        excerpt: is well attested in western Iran from the Achaemenid period (550–330 bce) onward. It is found in the royal Old Persian inscriptions and in administrative documents (in Elamite) found in Persepolis.
+      - key: eor-magi
+        locator: preamble
+        stance: asserts
+        excerpt: The magi occur numerous times in these texts as specialists in ritual
+  - id: magi.active-at.pasargadae
+    predicate: active-at
+    object: pasargadae
+    when: -0549/-0529
+    confidence: C
+    basis: primary
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded C primary: Classical writers report magi at Cyrus's royal court, and Pasargadae is the royal capital with a fire-plinth precinct used by the king or a magus, though the text does not state magi at Pasargadae outright."
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded C primary: Only classical writers report magi at Cyrus II's court; the text links that court to Pasargadae only by implication, and the king-or-magus plinth rite is reconstructed from reliefs on later Achaemenian tombs."
+    sources:
+      - key: eor-zoroastrianism
+        locator: preamble
+        stance: reports
+        excerpt: Cyrus II (r. 550–530 bce), who founded the dynasty, had magi at his royal court, according to classical writers.
+      - key: eor-zoroastrianism
+        locator: preamble
+        stance: reports
+        excerpt: An open-air ritual precinct with stone fire plinths has been excavated at Parsarga (Pasargadae), the royal capital.
+      - key: eor-zoroastrianism
+        locator: preamble
+        stance: reports
+        excerpt: The king or a magus climbed to the top of the southern plinth
+  - id: magi.active-at.hamadan
+    predicate: active-at
+    object: hamadan
+    when: ../-0549
+    confidence: B
+    basis: primary
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded B primary: Hdt 1.101 lists the Magians as a Median tribe and 1.120 shows them as Astyages's court interpreters, with Agbatana the Median royal city (1.98), though 1.120 does not name the place."
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text says nothing about the Magi; it only mentions Cyrus conquering Media in 550.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded B primary: Hdt 1.101 lists the Magians as a Median tribe and 1.120 has Astyages summon Magian dream-interpreters to his court, which by 1.98 is Agbatana, though 1.120 does not name the city itself.'
+    sources:
+      - key: herodotus-histories-macaulay
+        locator: Hdt 1.120
+        stance: reports
+        excerpt: summoned the same men of the Magians who had given judgment about his dream
+      - key: herodotus-histories-macaulay
+        locator: Hdt 1.98
+        stance: reports
+        excerpt: he built large and strong walls, those which are now called Agbatana
+      - key: herodotus-histories-macaulay
+        locator: Hdt 1.101
+        stance: reports
+        excerpt: of the Medes there are the tribes which here follow, namely, Busai, Paretakenians, Struchates, Arizantians, Budians, Magians
+      - key: eor-cyrus-ii
+        locator: preamble
+        stance: asserts
+        excerpt: he conquered neighboring Media in alliance with the Babylonian king Nabonidus in 550

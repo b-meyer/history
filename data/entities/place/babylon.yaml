@@ -1,0 +1,5 @@
+id: babylon
+type: place
+names: { en: Babylon }
+ids: { wikidata: 'Q5684' }
+coords: [44.42, 32.54]

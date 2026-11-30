@@ -1,0 +1,55 @@
+id: nirgranthas
+type: school
+names:
+  en: Nirgranthas
+claims:
+  - id: nirgranthas.branch-of.jainism
+    predicate: branch-of
+    object: jainism
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded B scholarly: The text says nirgrantha (bondless) was the earliest term for the Jain monk, so Nirgranthas are the early Jain ascetic order rather than a separate branch.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-mahavira
+        note: "Graded B scholarly: The text refers to 'Jain nirgranthas (religious mendicants)', which makes them the Jain monastic order; it does not call them a branch or sect."
+    sources:
+      - key: eor-jainism
+        locator: preamble
+        stance: asserts
+        excerpt: Historically, the monk (most commonly, muni, sādhu; in the earliest period, nirgrantha [bondless]) has been the main representative of Jain values.
+      - key: eor-mahavira
+        locator: preamble
+        stance: asserts
+        excerpt: Jain nirgrantha s (religious mendicants)
+  - id: nirgranthas.active-at.mathura
+    predicate: active-at
+    object: mathura
+    when: -0299~/-0100~
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says Jainism reached Mathura by around the third to second centuries bce (-0299 to -0100) with ascetic lineages attested there, though it does not use the name Nirgrantha in that passage.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The article says the Jain community could be found in Mathura by around the third to second centuries BCE, with archaeological and inscriptional evidence of ascetic lineages there.
+    sources:
+      - key: eor-jainism
+        locator: preamble
+        stance: asserts
+        excerpt: by around the third to second centuries bce it could be found in the northwestern city of Mathurā
+      - key: eor-jainism
+        locator: preamble
+        stance: asserts
+        excerpt: Archaeological and inscriptional evidence from Mathurā bears witness to the existence there of ascetic lineages

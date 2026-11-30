@@ -1,0 +1,109 @@
+id: mahavira
+type: person
+names:
+  en: Mahāvīra
+claims:
+  - id: mahavira.born
+    predicate: born
+    when: -0489~
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded B scholarly: The text revises Mahavira's dates to about 490 to 410 bce, so a birth near 490 bce (-0489) fits."
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded B scholarly: The article revises Mahavira's dates from the traditional 599-527 BCE to about 490-410 BCE (-0489), derived from the Buddha's scholarly dating."
+    sources:
+      - key: eor-jainism
+        locator: preamble
+        stance: asserts
+        excerpt: Mahāvīra's dates must of necessity be changed from the traditional 599 to 527 bce to about 490 to 410 bce.
+  - id: mahavira.died
+    predicate: died
+    when: -0476~/-0409~
+    confidence: C
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text gives tradition's 527 bce but says Western scholars place his death in 467 or 477-476 bce, or even later, so the claimed span of 477 to 410 bce covers the scholarly dates and is contested.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-buddhism-india
+        note: "Graded B scholarly: The text gives Mahāvīra's death as around 468 bce (-0467), which falls inside the claimed span."
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-jainism
+        note: "Graded B scholarly: The text gives about 410 bce (-0409) as his death; the claim's span starts earlier at -0476, which the text does not state, but its end matches and it is compatible."
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Jain tradition dates the death to 527 BCE, while Western scholars place it in 467 or 477-476 BCE 'or even later'; this supports a start of 477 BCE, but the text does not state the claim's 410 BCE end, which is only implied by the open-ended 'or even later'.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        source: eor-buddhism-india
+        note: eor-mahavira says tradition puts the death in 527 BCE but Western scholars place it in 467 or 477-476 BCE or even later; eor-buddhism-india gives about 468 BCE and eor-jainism revises Mahavira's dates to about 490-410 BCE, so every scholarly estimate falls within the 477-410 BCE span, though the date is disputed and the traditional 527 BCE lies outside it.
+    sources:
+      - key: eor-mahavira
+        locator: preamble
+        stance: reports
+        excerpt: Western scholars tend to place Mahāvīra's death in 467 or 477–476 bce, or even later.
+      - key: eor-buddhism-india
+        locator: preamble
+        stance: asserts
+        excerpt: Vardhamāṇa Mahāvīra (d. around 468 bce)
+      - key: eor-jainism
+        locator: preamble
+        stance: asserts
+        excerpt: Mahāvīra's dates must of necessity be changed from the traditional 599 to 527 bce to about 490 to 410 bce.
+  - id: mahavira.founder-of.jainism
+    predicate: founder-of
+    object: jainism
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded B scholarly: The text calls him 'considered to be the founder and systematizer of Jainism' and says he organized the fourfold community, but also calls him the 24th tirthankara and a reformer who completed Parshva's teaching."
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-jainism
+        note: "Graded B scholarly: The text locates Jainism's historical origins in the teachings of Parsva and Mahavira and says Mahavira founded a community, while noting Parsva may be a hypothetical predecessor."
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text says Jainism was an ancient teaching predating the Buddha by at least one or two generations and that Mahāvīra reformed a mendicant community, not that he founded it.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The opening calls him 'considered to be the founder and systematizer of Jainism' but in the same paragraph calls him the twenty-fourth tirthankara and 'the reformer of Jainism', and the Hagiography says his family followed Parsva's doctrine, which he completed; the text supports him as organizer of the fourfold community rather than as an unqualified founder.
+    sources:
+      - key: eor-mahavira
+        locator: preamble
+        stance: reports
+        excerpt: considered to be the founder and systematizer of Jainism
+      - key: eor-mahavira
+        locator: preamble
+        stance: asserts
+        excerpt: successfully organized the fourfold Jain community of monks, nuns, male laity, and female laity
+      - key: eor-jainism
+        locator: preamble
+        stance: asserts
+        excerpt: The historical origins of Jainism can be located in the teachings of Pārśva and Mahāvīra
+      - key: eor-buddhism-india
+        locator: preamble
+        stance: disputes
+        excerpt: Jainism, representing an ancient teaching whose origin dated to at least one or two generations before the Buddha. A community of mendicants reformed by Vardhamāṇa Mahāvīra

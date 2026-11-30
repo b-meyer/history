@@ -1,0 +1,5 @@
+id: samaria
+type: place
+names: { en: Samaria }
+ids: { wikidata: 'Q1757438' }
+coords: [35.2, 32.28]

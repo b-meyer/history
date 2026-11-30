@@ -1,0 +1,103 @@
+id: zarathushtra
+type: person
+names:
+  en: Zarathushtra
+ids:
+  wikidata: Q35811
+claims:
+  - id: zarathushtra.founder-of.zoroastrianism
+    predicate: founder-of
+    object: zoroastrianism
+    confidence: B
+    basis: tradition
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded B tradition: The text says Zarathushtra eventually came to be regarded as the founder and prophet of the faith named after him.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The cited sentence only says Greek and Latin sources present the magi as followers of Zoroaster; it does not state that Zarathushtra founded Zoroastrianism, though a nearby passage refers to the prophet Zarathushtra.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded B tradition: The text says Zarathushtra 'eventually came to be regarded as the founder and prophet' of the faith, and the same article notes that some scholars see him as a legendary figure."
+    sources:
+      - key: eor-zoroastrianism
+        locator: preamble
+        stance: reports
+        excerpt: Zarathushtra eventually came to be regarded as the founder and prophet of the devotionally monotheistic, doctrinally dualistic faith named after him.
+      - key: eor-magi
+        locator: preamble
+        stance: reports
+        excerpt: As Persian priests the magi appear chiefly as the followers of Zoroaster
+  - id: zarathushtra.floruit
+    predicate: floruit
+    when: -1799/-1400
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded B scholarly: The text says he probably lived and preached in Central Asia between the eighteenth and fifteenth centuries bce.'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded B scholarly: On linguistic and archaeological grounds the text concludes that Zarathushtra 'probably' lived in Central Asia between the eighteenth and fifteenth centuries BCE, which matches -1799/-1400."
+    sources:
+      - key: eor-zoroastrianism
+        locator: preamble
+        stance: asserts
+        excerpt: So, Zarathushtra probably lived and preached in Central Asia between the eighteenth and fifteenth centuries bce.
+  - id: zarathushtra.floruit.traditional
+    predicate: floruit
+    when: -0587
+    confidence: C
+    basis: tradition
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The traditional date is 258 years before 330 bce, i.e. 588 bce, though the text says it is probably of Greek or Babylonian origin and too late for the Gathas.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text reports 588 BCE (-0587) as the traditional date, then rejects it as probably Babylonian in origin and too late for the Gathic dialect; the second citation is part of that rejection.
+    sources:
+      - key: eor-zoroastrianism
+        locator: preamble
+        stance: reports
+        excerpt: two hundred and fifty-eight years before Alexander the Great's conquest of Iran and the death of the last Achaemenian king, Dārayavaush or Darius III (in 330 bce)—that is, 588 bce
+      - key: eor-zoroastrianism
+        locator: preamble
+        stance: disputes
+        excerpt: So composition of the Gāthās must have predated the seventh century bce.
+  - id: zarathushtra.floruit.classical
+    predicate: floruit
+    when: -6999/-6000
+    confidence: C
+    basis: primary
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Classical writers' dates fall in the seventh millennium bce, but the text rejects them as impossible given the Indo-Iranian split.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text reports classical writers (Xanthus, Hermodorus and Eudoxus, via Diogenes Laertius and Pliny) placing Zarathushtra in the seventh millennium BCE, then rejects those dates; the second citation is part of that rejection.
+    sources:
+      - key: eor-zoroastrianism
+        locator: preamble
+        stance: reports
+        excerpt: All those dates fall within the seventh millennium bce.
+      - key: eor-zoroastrianism
+        locator: preamble
+        stance: disputes
+        excerpt: Zarathushtra's life cannot date to before that division.

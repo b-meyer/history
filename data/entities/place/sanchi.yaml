@@ -1,0 +1,5 @@
+id: sanchi
+type: place
+names: { en: Sanchi }
+ids: { wikidata: 'Q181123' }
+coords: [77.74, 23.48]

@@ -1,0 +1,251 @@
+id: cyrus-ii
+type: person
+names:
+  en: Cyrus II
+claims:
+  - id: cyrus-ii.born
+    predicate: born
+    when: -0584~
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The heading gives c. 585 bce for Cyrus II's birth, which is -0584 approximate.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: Hdt 1.108 says only that Astyages acted when Cyrus was born; it gives no date or year.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The article gives Cyrus II's dates as c. 585–c. 529 BCE, so birth c. 585 BCE (-0584~), marked approximate.
+    sources:
+      - key: eor-cyrus-ii
+        locator: preamble
+        stance: asserts
+        excerpt: CYRUS II (c. 585–c. 529 bce)
+      - key: herodotus-histories-macaulay
+        locator: Hdt 1.108
+        stance: reports
+        excerpt: Astyages then desiring to guard against this, when Cyrus was born, called Harpagos
+  - id: cyrus-ii.died
+    predicate: died
+    when: -0528~
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The heading gives c. 529 bce for his death, which is -0528 approximate.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-zoroastrianism
+        note: The text gives Cyrus II's reign as 550-530 bce, so death about 530 bce, consistent with an approximate -0528 within a couple of years.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: Hdt 1.214 says Cyrus died fighting the Massagetai after reigning thirty years wanting one, but gives no calendar year for his death.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The article gives his death as c. 529 BCE (-0528~), marked approximate.
+    sources:
+      - key: eor-cyrus-ii
+        locator: preamble
+        stance: asserts
+        excerpt: CYRUS II (c. 585–c. 529 bce)
+      - key: eor-zoroastrianism
+        locator: preamble
+        stance: asserts
+        excerpt: Kūrush or Cyrus II (r. 550–530 bce)
+      - key: herodotus-histories-macaulay
+        locator: Hdt 1.214
+        stance: asserts
+        excerpt: Cyrus himself brought his life to an end there, after he had reigned in all thirty years wanting one
+  - id: cyrus-ii.floruit
+    predicate: floruit
+    when: -0558/-0528~
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded A scholarly: The text says he ruled the Persian empire from 559 bce until his death (c. 529), which is -0558 to -0528.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text dates the reign 550-530 bce (-0549/-0529); it gives nothing for a -0558 start.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: herodotus-histories-macaulay
+        note: 'Graded B primary: Hdt 1.214 gives a reign of twenty-nine years ending in his death, which fits a roughly thirty-year span, though the text states no absolute start or end year.'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded A scholarly: The article says he ruled the Persian empire from 559 BCE until his death c. 529 BCE, matching -0558/-0528~.'
+    sources:
+      - key: eor-cyrus-ii
+        locator: preamble
+        stance: asserts
+        excerpt: builder and ruler of the Persian empire from 559 bce until his death
+      - key: eor-zoroastrianism
+        locator: preamble
+        stance: asserts
+        excerpt: Kūrush or Cyrus II (r. 550–530 bce), who founded the dynasty
+      - key: herodotus-histories-macaulay
+        locator: Hdt 1.214
+        stance: asserts
+        excerpt: after he had reigned in all thirty years wanting one
+  - id: cyrus-ii.active-at.hamadan
+    predicate: active-at
+    object: hamadan
+    when: -0549/-0546
+    confidence: B
+    basis: primary
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Hdt 1.153 has Cyrus march to Agbatana with Croesus after Sardis, and 1.98 identifies the Median fortified city Agbatana; the text gives no years.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text dates the conquest of Media to 550 and of Lydia to 547, but never mentions Hamadan, and the Lydia date has no bearing on Hamadan.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text mentions Hagmatana (Hamadan) only as a Median capital with a fire building and says nothing of Cyrus there or of the dates 549-546.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Hdt 1.153 says Cyrus, after taking Sardis, marched away to Agbatana with Croesus, and 1.98 identifies Agbatana as the Median walled capital; the text gives no dates, so the -0549/-0546 span is inferred rather than stated.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        source: eor-zoroastrianism
+        note: Hdt 1.153 says Cyrus left Sardis and marched to Agbatana with Croesus, and Hdt 1.98 identifies Agbatana as the Median walled capital; eor-zoroastrianism equates Ecbatana with Hamadan and eor-cyrus-ii dates Media 550 and Lydia 547, which fixes the window, though Herodotus gives no year and eor-cyrus-ii says Cyrus 'returned to Persia' after Lydia, not to Ecbatana.
+    sources:
+      - key: herodotus-histories-macaulay
+        locator: Hdt 1.153
+        stance: asserts
+        excerpt: himself marched away to Agbatana, taking with him Croesus
+      - key: herodotus-histories-macaulay
+        locator: Hdt 1.98
+        stance: asserts
+        excerpt: he built large and strong walls, those which are now called Agbatana
+      - key: eor-cyrus-ii
+        locator: preamble
+        stance: asserts
+        excerpt: he conquered neighboring Media in alliance with the Babylonian king Nabonidus in 550, overtook Lydia in Asia Minor in 547
+      - key: eor-zoroastrianism
+        locator: preamble
+        stance: asserts
+        excerpt: the capital city of Hagmatāna (Ecbatana, now Hamadan)
+  - id: cyrus-ii.active-at.babylon
+    predicate: active-at
+    object: babylon
+    when: -0538
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says he conquered Babylonia in 539 bce (-0538) and won favour in Babylon by restoring Marduk's cult.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: herodotus-histories-macaulay
+        note: "Graded B primary: Hdt 1.191 describes Cyrus's army entering Babylon by the Euphrates bed and taking the city; the text gives no year."
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: josephus-antiquities-whiston
+        note: 'Graded A primary: Babylon and Baltasar were taken by Cyrus, and Cyrus later summoned the Jews in Babylon.'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The article states he conquered Babylonia and proclaimed himself king of Mesopotamia in 539 BCE (-0538) and won popularity in Babylon by restoring Marduk's cult.
+    sources:
+      - key: eor-cyrus-ii
+        locator: preamble
+        stance: asserts
+        excerpt: he conquered Babylonia and proclaimed himself king of all Mesopotamia—indeed, of the world—in 539
+      - key: eor-cyrus-ii
+        locator: preamble
+        stance: asserts
+        excerpt: Cyrus achieved popularity in Babylon by restoring the cult of its chief god, Marduk
+      - key: herodotus-histories-macaulay
+        locator: Hdt 1.191
+        stance: asserts
+        excerpt: the Persians who had been posted for this very purpose entered by the bed of the river Euphrates into Babylon
+      - key: josephus-antiquities-whiston
+        locator: Ant 10.11.4
+        stance: asserts
+        excerpt: both himself and the city were taken by Cyrus, the king of Persia
+      - key: josephus-antiquities-whiston
+        locator: Ant 11.1.2
+        stance: asserts
+        excerpt: he called for the most eminent Jews that were in Babylon
+  - id: cyrus-ii.took-part-in.cyrus-decree
+    predicate: took-part-in
+    object: cyrus-decree
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded A scholarly: The text says Cyrus issued the edict permitting the Judeans to return and rebuild the Temple.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-biblical-temple
+        note: 'Graded A scholarly: The text attributes the edict to Cyrus II (the Great), issued in 538.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-ezra
+        note: "Graded A scholarly: The text names the edict of Cyrus as the starting point of Ezra's history, so Cyrus issued it."
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: josephus-antiquities-whiston
+        note: 'Graded A primary: God stirred Cyrus to write the proclamation, and Cyrus himself gave the Jews leave to return and rebuild.'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The article states Cyrus permitted the Judean exiles in 538 BCE to return and rebuild the Temple, and notes the Hebrew scriptures preserve two versions of his edict (Ezr. 1:1-3, 6:3-5).
+    sources:
+      - key: eor-cyrus-ii
+        locator: preamble
+        stance: asserts
+        excerpt: he permitted them in 538 to return to their homeland in Judaea and to rebuild the Temple
+      - key: eor-biblical-temple
+        locator: preamble
+        stance: asserts
+        excerpt: pursuant to the edict of Cyrus II (the Great), issued in 538
+      - key: eor-ezra
+        locator: preamble
+        stance: asserts
+        excerpt: It begins with the edict of Cyrus (538 bce), which permitted the return of exiles from Babylonia to their homeland and the chance to rebuild the Temple.
+      - key: josephus-antiquities-whiston
+        locator: Ant 11.1.1
+        stance: asserts
+        excerpt: he stirred up the mind of Cyrus, and made him write this throughout all Asia
+      - key: josephus-antiquities-whiston
+        locator: Ant 11.1.2
+        stance: asserts
+        excerpt: he gave them leave to go back to their own country, and to rebuild their city Jerusalem

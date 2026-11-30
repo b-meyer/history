@@ -1,0 +1,210 @@
+id: israelite-religion
+type: school
+names:
+  en: Israelite religion
+claims:
+  - id: israelite-religion.active-at.jerusalem
+    predicate: active-at
+    object: jerusalem
+    when: -0959~/-0585
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded B scholarly: The text says the First Temple was built between 960 and 950 BCE and destroyed in 587/6, so cult at Jerusalem from about -0959 to -0585.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-israelite-religion
+        note: "Graded B scholarly: Jerusalem was the royal capital and center of state religion for Judah until the Temple's destruction in 586 bce; the text gives no explicit start date near 960 bce."
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: josephus-antiquities-whiston
+        note: 'Graded A primary: Solomon began building the temple at Jerusalem in his fourth year and the temple stood until burned by Babylon.'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says the First Temple was built between 960 and 950 BCE under Solomon and destroyed in 587/6, which matches an approximate span from -0959 to -0585.
+    sources:
+      - key: eor-biblical-temple
+        locator: preamble
+        stance: asserts
+        excerpt: The First Temple was built between 960 and 950 bce during the reign of Solomon; it was destroyed in 587/6 with the Babylonian conquest of Judah.
+      - key: eor-israelite-religion
+        locator: preamble
+        stance: asserts
+        excerpt: Jerusalem became the royal capital and the center of the state religion for the southern kingdom of Judah
+      - key: eor-israelite-religion
+        locator: preamble
+        stance: asserts
+        excerpt: its destruction by the Babylonian army in 586 bce was a major religious crisis
+      - key: josephus-antiquities-whiston
+        locator: Ant 8.3.1
+        stance: asserts
+        excerpt: Solomon began to build the temple in the fourth year of his reign
+  - id: israelite-religion.active-at.bethel
+    predicate: active-at
+    object: bethel
+    when: -0799/-0700
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded B scholarly: The text calls Bethel the most important cult center of the northern kingdom in the eighth century BCE, which is -0799/-0700.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-israelite-religion
+        note: 'Graded B scholarly: Dan and Bethel were the official state shrines of the northern kingdom of Israel; the text does not date this to the eighth century specifically.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: josephus-antiquities-whiston
+        note: 'Graded B primary: Jeroboam built a little temple with a golden heifer at Bethel; the text does not date the 800-700 BCE span.'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text calls Bethel the most important cult center of the northern kingdom in the eighth century, which is 800-701 BCE (-0799/-0700).
+    sources:
+      - key: eor-biblical-temple
+        locator: preamble
+        stance: asserts
+        excerpt: Bethel was the most important cult center of the northern kingdom in the eighth century
+      - key: eor-israelite-religion
+        locator: preamble
+        stance: asserts
+        excerpt: Dan and Bethel were the official state shrines for the northern kingdom of Israel
+      - key: josephus-antiquities-whiston
+        locator: Ant 8.8.4
+        stance: asserts
+        excerpt: He made two golden heifers, and built two little temples for them, the one in the city Bethel, and the other in Dan
+  - id: israelite-religion.active-at.samaria
+    predicate: active-at
+    object: samaria
+    when: -0799/-0700
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Eighth-century Kuntillet Ajrud inscriptions invoke 'Yahweh of Samaria', which shows Yahweh worship tied to Samaria in that century.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded B primary: The text says eighth-century inscriptions from Kuntillet Ajrud (found in the Sinai, not at Samaria) invoke "Yahweh of Samaria" as a local manifestation of Yahweh, which implies a Yahweh cult at Samaria in the eighth century without stating it outright.'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The section cites eighth-century Kuntillet Ajrud inscriptions (found in the south, not at Samaria) invoking "Yahweh of Samaria" as evidence that Yahweh was worshiped in local manifestations, which implies an eighth-century Samaria cult without stating it outright.
+    sources:
+      - key: eor-israelite-religion
+        locator: preamble
+        stance: asserts
+        excerpt: He was invoked in blessings as "Yahweh of Samaria" and "Yahweh of Teman" in eighth-century inscriptions from Kuntillet ʿAjrud
+  - id: israelite-religion.active-at.babylon
+    predicate: active-at
+    object: babylon
+    when: -0585/-0537
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text dates the Babylonian exile to 586-538 bce and describes new religious and theodicy developments during and after it, though it does not name Babylon as a site of worship.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: josephus-antiquities-whiston
+        note: 'Graded B primary: The people were transplanted to Babylon, and many stayed there rather than return under Cyrus.'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text dates the Babylonian exile to 586-538 BCE and describes new theodicy developing then in Second Isaiah and Ezekiel, which implies Israelite religion practised in Babylonia without naming the city of Babylon.
+    sources:
+      - key: eor-israelite-religion
+        locator: preamble
+        stance: asserts
+        excerpt: During and after the Babylonian exile (586–538 bce)
+      - key: josephus-antiquities-whiston
+        locator: Ant 10.8.5
+        stance: asserts
+        excerpt: to transplant the people into Babylon
+      - key: josephus-antiquities-whiston
+        locator: Ant 11.1.3
+        stance: asserts
+        excerpt: yet did many of them stay at Babylon, as not willing to leave their possessions
+  - id: israelite-religion.active-at.jerusalem.second-temple
+    predicate: active-at
+    object: jerusalem
+    when: -0537/-0329~
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text places the rebuilt Temple under the 538 edict (dedicated 516) and describes the Persian period as 538 to around 330 BCE, matching -0537/-0329~.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-judaism-overview
+        note: Exiles returned in 538 bce under Cyrus to rebuild the Temple, and the formative Persian-era period is said to run to 333 bce.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: josephus-antiquities-whiston
+        note: "Graded B primary: Returnees at Jerusalem offered the accustomed sacrifices and revived the ancient worship practices under Cyrus's grant."
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text dates the rebuilding to Cyrus's edict of 538 (dedication in 516) and the Persian period to 538-c.330; the cult went on to 70 CE, so the c.330 end is a period boundary, not the end of activity.
+    sources:
+      - key: eor-biblical-temple
+        locator: preamble
+        stance: asserts
+        excerpt: Returning Judahite exiles, under their Davidic king Zerubbabel, rebuilt the Temple of Jerusalem on its original site pursuant to the edict of Cyrus II (the Great), issued in 538.
+      - key: eor-biblical-temple
+        locator: preamble
+        stance: asserts
+        excerpt: Records from the Persian period (538 to around 330 bce) are sparse
+      - key: eor-judaism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: They returned in 538 bce under the Persian emperor Cyrus, who allowed them to rebuild the Temple and install a local government.
+      - key: josephus-antiquities-whiston
+        locator: Ant 11.1.3
+        stance: asserts
+        excerpt: the rebuilding of their city, and the revival of the ancient practices relating to their worship
+  - id: israelite-religion.active-at.elephantine
+    predicate: active-at
+    object: elephantine
+    when: -0499/-0400
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded A scholarly: The text says the Jewish military colony of Elephantine, active in the fifth century BCE, had its own temple, which is -0499/-0400.'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded A scholarly: The text says the Jewish military colony at Elephantine, which had its own temple, was active in the fifth century BCE (-0499/-0400).'
+    sources:
+      - key: eor-biblical-temple
+        locator: preamble
+        stance: asserts
+        excerpt: The Jewish military colony of Elephantine, active in the fifth century bce, which had its own temple

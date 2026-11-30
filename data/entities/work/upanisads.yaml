@@ -1,0 +1,30 @@
+id: upanisads
+type: work
+names:
+  en: Upaniṣads
+claims:
+  - id: upanisads.composed
+    predicate: composed
+    when: -0799/-0300
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says the most important Vedic Upaniṣads date from the eighth to the fourth centuries bce, which is -0799/-0300 (they were composed orally, with later sectarian ones as late as the 16th century ce).
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-vedanta
+        note: The text says the 13 principal Upaniṣads are dated eighth to fourth century bce, which matches -0799/-0300.
+    sources:
+      - key: eor-upanisads
+        locator: preamble
+        stance: asserts
+        excerpt: the most important and influential Vedic Upaniṣads date from the eighth to the fourth centuries bce
+      - key: eor-vedanta
+        locator: preamble
+        stance: asserts
+        excerpt: are regarded as the principal Upaniṣads (eighth to fourth century bce)

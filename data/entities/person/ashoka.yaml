@@ -1,0 +1,235 @@
+id: ashoka
+type: person
+names:
+  en: Aśoka
+claims:
+  - id: ashoka.floruit
+    predicate: floruit
+    when: -0269~/-0229~
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded A scholarly: The text dates Aśoka's landmark reign to c. 270-230 bce."
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-buddhism-overview
+        note: The text gives Aśoka's reign as circa 270-232 bce, which the approximate span -0269~/-0229~ matches within tolerance.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-buddhism-central-asia
+        note: The text dates Aśoka c. 268–233 bce, which the approximate span -0269~/-0229~ (270 to 230 BCE) covers within a couple of years at each end.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-buddhism-china
+        note: 'Graded A scholarly: The text states Aśoka ruled the Mauryan Empire from circa 270 bce to 230 bce, matching the approximate -0269~/-0229~ span.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-councils-buddhist
+        note: The text dates Aśoka's consecration to c. 270 bce; the end of the span is not stated.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-buddhism-schools-early-doctrinal
+        note: The text gives Aśoka's consecration as c. 268 bce and places a Sarvāstivāda split in his reign; the approximate span fits, though no end date is given.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded A scholarly: The article dates Aśoka's reign to c. 270–230 BCE, which matches -0269~/-0229~."
+    sources:
+      - key: eor-asoka
+        locator: preamble
+        stance: asserts
+        excerpt: Aśoka's landmark reign (c. 270–230 bce)
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: Aśoka (r. circa 270–232 bce)
+      - key: eor-buddhism-central-asia
+        locator: preamble
+        stance: asserts
+        excerpt: Aśoka (c. 268–233 bce)
+      - key: eor-buddhism-china
+        locator: preamble
+        stance: asserts
+        excerpt: King Aśoka, who ruled the Mauryan Empire in India from circa 270 bce to 230 bce
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: asserts
+        excerpt: the consecration of King Aśoka (c. 270 bce)
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: asserts
+        excerpt: the reign of Aśoka (consecrated c. 268 bce)
+  - id: ashoka.active-at.patna
+    predicate: active-at
+    object: patna
+    when: -0269~/-0229~
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded A scholarly: The text says Aśoka ruled from his capital at modern Patna in northern Bihar.'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded A scholarly: The article says Aśoka ruled from his capital at modern Patna in northern Bihar, so he was active there during his reign.'
+    sources:
+      - key: eor-asoka
+        locator: preamble
+        stance: asserts
+        excerpt: ruling from his capital at modern Patna in northern Bihar, Aśoka
+  - id: ashoka.active-at.sanchi
+    predicate: active-at
+    object: sanchi
+    when: -0269~/-0229~
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text lists Sāñcī among key Buddhist sites Aśoka constructed or visited, without saying which, so presence there is only loosely stated.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Sāñcī is listed among key Buddhist sites Aśoka 'constructed or visited'; the article does not say which, so his personal presence there is probable rather than certain.
+    sources:
+      - key: eor-asoka
+        locator: preamble
+        stance: asserts
+        excerpt: key Buddhist sites Aśoka constructed or visited—such as Sāñcī, Sārnāth, Amarāvatī, Bhārhut, Lumbinī, Bodh Gayā, and Kusināra
+  - id: ashoka.active-at.sarnath
+    predicate: active-at
+    object: sarnath
+    when: -0269~/-0229~
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text lists Sārnāth among key Buddhist sites Aśoka constructed or visited, without saying which.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Sārnāth is listed among key Buddhist sites Aśoka 'constructed or visited', and the article notes his pilgrimages to sites of the Buddha's life, but it does not confirm a visit to this site specifically.
+    sources:
+      - key: eor-asoka
+        locator: preamble
+        stance: asserts
+        excerpt: key Buddhist sites Aśoka constructed or visited—such as Sāñcī, Sārnāth, Amarāvatī, Bhārhut, Lumbinī, Bodh Gayā, and Kusināra
+  - id: ashoka.active-at.bodh-gaya
+    predicate: active-at
+    object: bodh-gaya
+    when: -0269~/-0229~
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text lists Bodh Gayā among key Buddhist sites Aśoka constructed or visited, without saying which; it also says he made pilgrimages to sites in the Buddha's life.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Bodh Gayā is listed among key Buddhist sites Aśoka 'constructed or visited', and the article notes his pilgrimages to sites of the Buddha's life, but it does not confirm a visit to this site specifically.
+    sources:
+      - key: eor-asoka
+        locator: preamble
+        stance: asserts
+        excerpt: key Buddhist sites Aśoka constructed or visited—such as Sāñcī, Sārnāth, Amarāvatī, Bhārhut, Lumbinī, Bodh Gayā, and Kusināra
+  - id: ashoka.took-part-in.third-buddhist-council
+    predicate: took-part-in
+    object: third-buddhist-council
+    confidence: B
+    basis: tradition
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded B tradition: Aśoka chose Moggaliputtatissa to preside over the assembly, per the Pali chronicles, which are the only sources for the council.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-asoka
+        note: "Graded C tradition: The text mentions the Third Council only as convened by Aśoka's favorite patriarch Moggaliputtatissa in the southern legendary recension, and says the legends disagree on which recitation he sponsored."
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-buddhism-india
+        note: 'Graded C tradition: The text says that as the legends have it, each of the three major councils was sponsored by a king, Aśoka being the third.'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded B tradition: Drawing on the Pali chronicles, the section says Aśoka chose Moggaliputtatissa to preside over the third council's assembly of a thousand monks, which makes Aśoka its convener; the council is mentioned only in Pali accounts."
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        source: eor-buddhism-india
+        note: "Graded B tradition: eor-councils-buddhist, drawing on the Pali chronicles, says Aśoka chose Moggaliputtatissa to preside over the thousand-monk assembly; eor-buddhism-india agrees that Aśoka sponsored the third council but says this is how 'the legends have it', and eor-asoka credits the Third Council to Aśoka only in the southern recension, noting that the legends disagree over which recitation he sponsored."
+    sources:
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: asserts
+        excerpt: Aśoka chose a famous monk, Moggaliputtatissa, to preside over a huge assembly of a thousand monks
+      - key: eor-asoka
+        locator: preamble
+        stance: reports
+        excerpt: the Third Council convened by Aśoka's favorite patriarch, Moggaliputtatissa
+      - key: eor-buddhism-india
+        locator: preamble
+        stance: reports
+        excerpt: 'each of the three major councils were sponsored by a king: Ajātaśatru, Kālāśoka, and Aśoka, respectively'
+  - id: ashoka.influenced-by.buddhism
+    predicate: influenced-by
+    object: buddhism
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded A scholarly: The text says it is certain that after his eighth regnal year Aśoka strongly supported Buddhism, though how exclusively Buddhist he was is debated.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-buddhism-overview
+        note: 'Graded A primary: The text says his inscriptions give clear evidence that he became a Buddhist soon after his first commitment to the dharma, and that he sponsored Buddhist missions and pilgrimage.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-buddhism-central-asia
+        note: The text says his inscriptions suggest he supported various religions but especially Buddhism, to which he appears to have been personally inclined, and Buddhist scripture depicts him as a foremost supporter.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded A scholarly: The article calls it certain that after his eighth regnal year Aśoka strongly supported the Buddha's followers and became a lay devotee; it calls only the exclusivity of his Buddhism debated."
+    sources:
+      - key: eor-asoka
+        locator: preamble
+        stance: asserts
+        excerpt: it is certain that at least after the eighth year of his reign Aśoka strongly supported, and gained support from, the teachings and practices of the Buddha's followers
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: if Aśoka was not personally a Buddhist when he made his first commitment to the dharma, he became so soon thereafter
+      - key: eor-buddhism-central-asia
+        locator: preamble
+        stance: asserts
+        excerpt: especially Buddhism, to which he appears to have been personally inclined

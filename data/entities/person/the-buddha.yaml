@@ -71,3 +71,121 @@ claims:
         locator: preamble
         stance: reports
         excerpt: we can say that the history of the religion begins when Śākyamuni was thirty-five (therefore, in about 528), with his first sermon at Sārnāth
+  - id: the-buddha.born
+    predicate: born
+    when: -0562~
+    confidence: C
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded B scholarly: Scholars generally accept 563 to 483 bce as the most plausible dating, so birth about 563 bce (-0562), though other dating systems exist.'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says scholars generally accept 563-483 BCE as the least problematic, if not the most plausible, dating, and notes other systems place his life up to a century later.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says scholars generally accept 563-483 BCE (563 BCE = -0562) as the least problematic, though not necessarily the most plausible, dating, and notes other dating systems place his life up to a century later.
+    sources:
+      - key: eor-buddhism-india
+        locator: preamble
+        stance: reports
+        excerpt: Scholars generally tend to accept the years 563 to 483 bce as the least problematic, if not the most plausible, dating for the life of Gautama Buddha.
+  - id: the-buddha.died
+    predicate: died
+    when: -0482~
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded B scholarly: The text says he died at eighty, c. 483 bce (-0482), near Kuśināgara.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-councils-buddhist
+        note: "Graded B scholarly: 483 bce is called the most popular reckoning of the Buddha's death, which is -0482 in astronomical years."
+    sources:
+      - key: eor-buddhism-india
+        locator: preamble
+        stance: reports
+        excerpt: At the age of eighty (c. 483), Siddhārtha Gautama, the Buddha Śākyamuni, died near the city of Kuśināgara.
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: reports
+        excerpt: the Buddha's death in, according to the most popular reckoning, 483 bce
+  - id: the-buddha.died.c486-bce
+    predicate: died
+    when: -0485~
+    confidence: C
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text reports that some scholars date the Buddha's death around 486 bce while others date it about a century later, so the date is disputed.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says some scholars date the Buddha's death to around 486 BCE while others accept a date about a century later, so the date is disputed.
+    sources:
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: reports
+        excerpt: some scholars, dating the death of the Buddha around 486 bce, maintain
+  - id: the-buddha.born.c480-bce
+    predicate: born
+    when: -0479~
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded B scholarly: The text says Western scholarship has near unanimity on the Buddha living about 480 to 400 bce, so birth near 480 bce (-0479).'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded B scholarly: The article states Western scholarship has reached near unanimity that the Buddha lived from approximately 480 to 400 BCE (-0479).'
+    sources:
+      - key: eor-jainism
+        locator: preamble
+        stance: reports
+        excerpt: Western scholarship has reached near unanimity that the Buddha lived from approximately 480 to 400 bce
+  - id: the-buddha.died.c400-bce
+    predicate: died
+    when: -0399~
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded B scholarly: Same sentence gives about 400 bce as the Buddha's death (-0399)."
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: iep-buddha
+        note: The text lists ca. 400 B.C.E. (Hikata) among several competing scholarly parinirvana dates (404 Gombrich, 410-390 Norman, 397 Sarao, 383 Nakamura, 368 Hirakawa) and says there is no conclusive evidence for any specific date, so approximately -0399 is within the contested range.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded B scholarly: The article states Western scholarship has reached near unanimity that the Buddha lived from approximately 480 to 400 BCE (-0399).'
+    sources:
+      - key: eor-jainism
+        locator: preamble
+        stance: reports
+        excerpt: Western scholarship has reached near unanimity that the Buddha lived from approximately 480 to 400 bce
+      - key: iep-buddha
+        locator: §1
+        stance: reports
+        excerpt: 'Some of the new dates for the Buddha’s “death” or more accurately, for his parinirvāṇa are: ca. 404 B.C.E. (R. Gombrich), between 410-390 B.C.E. (K.R. Norman), ca. 400 B.C.E. (R. Hikata)'

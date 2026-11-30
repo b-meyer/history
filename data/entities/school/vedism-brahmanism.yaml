@@ -1,0 +1,61 @@
+id: vedism-brahmanism
+type: school
+names:
+  en: Vedism and Brahmanism
+ids:
+  wikidata: Q194497
+claims:
+  - id: vedism-brahmanism.branch-of.hinduism
+    predicate: branch-of
+    object: hinduism
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded A scholarly: The text defines Vedism and Brahmanism as those forms of Hinduism centered on the Vedas.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-hinduism
+        note: The text treats the Veda as the early sacred literature of Hinduism and Vedic and Brahmanic religion as its early phase, though it never states the branch relation in so many words.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded A scholarly: The article defines Vedism and Brahmanism as those forms of Hinduism that center on the mythic vision and ritual ideologies of the Vedas, while calling the terms somewhat imprecise typological classifications.'
+    sources:
+      - key: eor-vedism-brahmanism
+        locator: preamble
+        stance: reports
+        excerpt: The somewhat imprecise terms Vedism and Brahmanism refer to those forms of Hinduism that revolve primarily around the mythic vision and ritual ideologies presented by the Vedas.
+      - key: eor-hinduism
+        locator: preamble
+        stance: reports
+        excerpt: The early sacred literature of Hinduism has the retrospective title of Veda
+  - id: vedism-brahmanism.active-at.videha
+    predicate: active-at
+    object: videha
+    when: -0999~/-0500~
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded B scholarly: The Veda was formed over the first half of the first millennium bce, moving east, and the Satapatha Brahmana story has the sacrificial fire reaching Videha's boundary river Sadanira and going beyond, though the text gives no precise dates for the arrival."
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded B scholarly: The article says the Veda took shape over the first half of the last millennium BCE as Vedic culture moved east into the Ganges plain, illustrated by the legendary Satapatha Brahmana story of the sacrificial fire rolling to the Sadanira, Videha's boundary river, and beyond; it gives no exact date for reaching Videha."
+    sources:
+      - key: eor-vedism-brahmanism
+        locator: preamble
+        stance: reports
+        excerpt: The formation of the Veda as currently known extended over the first half of the last millennium bce
+      - key: eor-vedism-brahmanism
+        locator: preamble
+        stance: reports
+        excerpt: to the Sadanira, the boundary river of Videha, in the east, and finally was established even beyond that boundary

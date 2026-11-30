@@ -1,0 +1,5 @@
+id: elephantine
+type: place
+names: { en: Elephantine }
+ids: { wikidata: 'Q284009' }
+coords: [32.89, 24.09]

@@ -1,0 +1,57 @@
+id: third-buddhist-council
+type: event
+names:
+  en: Council of Pāṭaliputra
+claims:
+  - id: third-buddhist-council.occurred
+    predicate: occurred
+    when: -0246
+    confidence: C
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded B tradition: The Dīpavaṃsa dates it to 247 bce and the Mahāvaṃsa to Aśoka's 17th year; the text calls it historical, though only the Pali accounts mention it."
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text gives no date for the Third Council and says the legends disagree about when Aśoka lived and which recitation he sponsored.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text mentions the Third Council only in the Pali tradition (adding the Kathāvatthu, third century bce) and gives no year of 246 bce or a Pāṭaliputra location.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded B tradition: The Dīpavaṃsa dates the council to 236 AN (247 BCE) and the Mahāvaṃsa puts its close in Aśoka's seventeenth year; the article calls it unquestionably historical, though it is attested only in Pali accounts."
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded C tradition: eor-councils-buddhist reports the Dīpavaṃsa date of 236 AN, or 247 BCE (-0246), and the Mahāvaṃsa's placing of the council's close in Aśoka's seventeenth regnal year; it calls the council historical but notes that only the Pali accounts mention it, and eor-asoka's reign dates (c. 270–230 BCE) would put a seventeenth year nearer c. 254 BCE, so the exact year rests on the chronicle alone."
+    sources:
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: reports
+        excerpt: The Dīpavaṃsa notes the date as 236 an, or 247 bce.
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: reports
+        excerpt: The Mahāvaṃsa (v. 280) indicates that the close of the council was in the seventeenth year of Aśoka's reign.
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: asserts
+        excerpt: There is no question that this council was a historical event.
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: asserts
+        excerpt: It is curious, however, that it is mentioned only in the Pali accounts
+      - key: eor-asoka
+        locator: preamble
+        stance: reports
+        excerpt: the Third Council convened by Aśoka's favorite patriarch, Moggaliputtatissa
+      - key: eor-buddhism-india
+        locator: preamble
+        stance: reports
+        excerpt: the Third Council added Moggaliputtatissa's Kathāvatthu

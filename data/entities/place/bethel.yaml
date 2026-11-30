@@ -1,0 +1,5 @@
+id: bethel
+type: place
+names: { en: Bethel }
+ids: { wikidata: 'Q3876767' }
+coords: [35.24, 31.92]

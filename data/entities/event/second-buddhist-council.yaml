@@ -1,0 +1,64 @@
+id: second-buddhist-council
+type: event
+names:
+  en: Council of Vaiśālī
+claims:
+  - id: second-buddhist-council.occurred
+    predicate: occurred
+    when: -0399/-0300
+    where: vaishali
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says the Second Council was held in Vaiśālī probably in the fourth century bce.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-councils-buddhist
+        note: Virtually all scholars hold Vaiśālī was historical, dated 100 years after the 483 bce nirvāṇa (about 383 bce), which falls inside the span.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-buddhism-india
+        note: "Graded C tradition: The legend places the Second Council 100 years after the Buddha's death (c. 483 bce), which falls in the claimed span; Vaiśālī is named in the early-sects section."
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text only says the council of Vaiśālī came before the mid-fourth-century division; it gives no date range and no location for the council.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says the Second Buddhist Council was held in the city of Vaiśālī, probably in the fourth century BCE.
+    sources:
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: held in the city of Vaiśālī probably in the fourth century bce
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: asserts
+        excerpt: Virtually all scholars conclude that the council of Vaiśālī was a historical event.
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: reports
+        excerpt: Almost all sources place the event one hundred years after the Buddha's nirvāṇa (although two sources cite 110 years) at the Vālukārāma Monastery in Vaiśālī.
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: reports
+        excerpt: the Buddha's death in, according to the most popular reckoning, 483 bce.
+      - key: eor-buddhism-india
+        locator: preamble
+        stance: reports
+        excerpt: the legend of the Second Council, one hundred years after the Buddha's death.
+      - key: eor-buddhism-india
+        locator: preamble
+        stance: asserts
+        excerpt: At the age of eighty (c. 483), Siddhārtha Gautama, the Buddha Śākyamuni, died
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: asserts
+        excerpt: The first division of the community probably occurred toward the middle of the fourth century bce, some time after the council of Vaiśālī
