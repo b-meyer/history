@@ -30,3 +30,49 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: The main division of sects in Hinduism as a whole consists of the worshipers of Viṣṇu (Vaiṣṇavas)
+  - id: vaisnavism.active-at.mathura
+    predicate: active-at
+    object: mathura
+    when: -0399/-0300
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says Megasthenes (fourth century bce) must be referring to the Vasudeva religion when he speaks of the Sourasenoi of the Surasena/Mathura region and their veneration of Herakles, an inference rather than a direct statement.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded B primary: The text says Megasthenes (fourth century BCE) 'must be referring' to the Vāsudeva religion (identified as the earliest phase of Vaiṣṇavism) when describing the Sourasenoi of the Śūrasena or Mathura region and their veneration of Herakles; the identification is an inference, so it is probable rather than certain."
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The article says Megasthenes (fourth century BCE) 'must be referring' to the Vāsudeva religion, which it calls the earliest known phase of Vaiṣṇavism, when he describes the Sourasenoi of the Śūrasena or Mathura region venerating Herakles; this is a scholarly inference from a foreign report, not a direct statement.
+    sources:
+      - key: eor-vaisnavism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: Megasthenes (fourth century bce) must be referring to this religion when he speaks of the Sourasenoi (people of the Śūrasena or Mathura region)
+  - id: vaisnavism.active-at.besnagar
+    predicate: active-at
+    object: besnagar
+    when: -0124~/-0100~
+    confidence: A
+    basis: primary
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded A primary: The text says the Besnagar inscription (last quarter of the second century bce) records the Garuda column of Vasudeva, god of gods, erected by Heliodoros the Bhagavata of Taksasila.'
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded A primary: The text states that the Besnagar inscription, dated to the last quarter of the second century BCE, records the Garuḍa column of Vāsudeva, 'god of gods', erected by Heliodoros the Bhāgavata of Takṣaśilā, which is evidence of Vāsudeva (early Vaiṣṇava) worship at Besnagar in that period."
+    sources:
+      - key: eor-vaisnavism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: According to the Besnagar inscription (last quarter of the second century bce), the Garuḍa column of Vāsudeva, the "god of gods," was erected by Heliodoros, the Bhāgavata, of Takṣaśilā.
