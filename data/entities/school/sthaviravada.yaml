@@ -159,36 +159,3 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: By the time of the consecration of King Aśoka (c. 270 bce), the Buddhist sectarian movement was already well advanced.
-  - id: sthaviravada.active-at.patna.third-council
-    predicate: active-at
-    object: patna
-    when: -0246
-    confidence: C
-    basis: scholarly
-    origin: ai-extracted
-    audits:
-      - on: 2026-11-28
-        by: claude-sonnet-5-5
-        verdict: confirmed
-        note: 'The council date is 247 bce, but the link to the Sthaviras is only a speculative interpretation: the council may have been a Vibhajyavāda party meeting or a separation of the Sarvāstivādins from the Sthavira proper.'
-      - on: 2026-11-28
-        by: claude-sonnet-5-5
-        verdict: flagged
-        note: The text only says the Sarvāstivādins split off during Aśoka's reign; it names no Patna, no third council and no year 246.
-      - on: 2026-11-28
-        by: claude-opus-5-5
-        verdict: confirmed
-        note: The section dates the Pāṭaliputra council to 247 BCE (Dīpavaṃsa) and offers, only as one possible function, the separation of the Sarvāstivādins from the Sthavira proper, so Sthavira presence there is a hypothesis, not a stated fact.
-    sources:
-      - key: eor-councils-buddhist
-        locator: preamble
-        stance: reports
-        excerpt: Other possibilities for the function of the council include the separation of the Sarvāstivādin group (the heretical faction under this interpretation) from the Sthavira proper.
-      - key: eor-councils-buddhist
-        locator: preamble
-        stance: reports
-        excerpt: The Dīpavaṃsa notes the date as 236 an, or 247 bce.
-      - key: eor-buddhism-schools-early-doctrinal
-        locator: preamble
-        stance: asserts
-        excerpt: probably during the reign of Aśoka (consecrated c. 268 bce), the Sarvāstivādins also separated from the non-Vātsīputrīya Sthaviravādins

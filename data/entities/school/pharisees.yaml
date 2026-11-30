@@ -48,6 +48,8 @@ claims:
         locator: Ant 13.5.9
         stance: asserts
         excerpt: there were three sects among the Jews, who had different opinions concerning human actions; the one was called the sect of the Pharisees
+  # Note: -01XX is the first attestation (Josephus under Jonathan, r. 161-143/2 BCE; the sects "flourished from
+  # the second century bce"), not a stated founding. Re-audited after the Gate (history#37) and held at B.
   - id: pharisees.opened
     predicate: opened
     when: -01XX
@@ -73,6 +75,15 @@ claims:
         by: claude-opus-5-5
         verdict: confirmed
         note: The text says the sects including the Pharisees flourished from the second century BCE, which implies a second-century BCE origin without stating a founding date.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        source: josephus-antiquities-whiston
+        note: 'The Encyclopedia of Religion overview counts the Pharisees among the communities that formed in the wake of Hasmonaean rule and flourished from the second century bce, and Josephus first describes them in his account of Jonathan (r. 161-143/2 bce), so the sources fix their emergence in the second century bce without naming a founding date.'
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: 'The sources show the Pharisees already existing as a sect under Jonathan (161-143 BCE) and place the sects in the second century BCE, but none states a founding date, so -01XX rests on inference from first attestation.'
     sources:
       - key: eor-judaism-overview
         locator: preamble
