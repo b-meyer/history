@@ -4,3 +4,5 @@ node_modules
 .env*
 .playwright*
 apps/site/public/data
+test-results
+playwright-report

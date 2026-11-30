@@ -37,22 +37,24 @@ The site is one app over one knowledge graph. Pages live in `apps/site/src/pages
 2. `vp check` — verify no remaining format, lint, or type errors
 3. `vp run test` — run all tests
 4. If the task touched a build artifact or routing: `vp run build`
+5. If the task changed `data/` or the map: `vp run e2e` against the preview of that build
 
 Always run `vp run fix` before `vp check` — `vp check` will fail on formatting issues that `vp run fix` would have caught automatically. Do not hand back with lint errors, type errors, or failing tests.
 
 ## Toolchain — `vp` is the sole entry point
 
-| Command            | Does                                                                                                           |
-| ------------------ | -------------------------------------------------------------------------------------------------------------- |
-| `vp install`       | Install/refresh all deps                                                                                       |
-| `vp check`         | Format + lint + type-check (whole workspace)                                                                   |
-| `vp run fix`       | Autofix format/lint issues                                                                                     |
-| `vp run build`     | Build the site (`qdocs-ssg` → static HTML/route)                                                               |
-| `vp run test`      | Run all tests (Vitest)                                                                                         |
-| `vp run ready`     | Check, test and build — pre-push gate                                                                          |
-| `vp run dev`       | Dev server for the site (HMR on `.md` changes)                                                                 |
-| `vp run dev:leads` | Dev server with the library's leads on `/map` (set `LIBRARY_DIR`)                                              |
-| `vp run verify`    | Quote check and overlap flag against `LIBRARY_DIR`; `-- --write` fills `passage`, `--only citations` scopes it |
+| Command            | Does                                                                                                                  |
+| ------------------ | --------------------------------------------------------------------------------------------------------------------- |
+| `vp install`       | Install/refresh all deps                                                                                              |
+| `vp check`         | Format + lint + type-check (whole workspace)                                                                          |
+| `vp run fix`       | Autofix format/lint issues                                                                                            |
+| `vp run build`     | Build the site (`qdocs-ssg` → static HTML/route)                                                                      |
+| `vp run test`      | Run all tests (Vitest)                                                                                                |
+| `vp run ready`     | Check, test and build — pre-push gate                                                                                 |
+| `vp run dev`       | Dev server for the site (HMR on `.md` changes)                                                                        |
+| `vp run dev:leads` | Dev server with the library's leads on `/map` (set `LIBRARY_DIR`)                                                     |
+| `vp run verify`    | Quote check and overlap flag against `LIBRARY_DIR`; `-- --write` fills `passage`, `--only citations` scopes it        |
+| `vp run e2e`       | Playwright checks of the map, the legend and the /e/ pages: against `vp preview` of the last build, or `E2E_BASE_URL` |
 
 **`vp build` ≠ `vp run build`** — `vp build` invokes Vite's SPA path, skipping qdocs-ssg. Always use `vp run build`.
 **`vp test` ≠ `vp run test`** — `vp test` runs current package only. Always use `vp run test`.

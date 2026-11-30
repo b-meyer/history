@@ -10,6 +10,7 @@ catalog:
   '@deck.gl/extensions': ^9.4.1
   '@deck.gl/layers': ^9.4.1
   '@heroicons/vue': ^2.2.0
+  '@playwright/test': 1.65.0
   '@tailwindcss/typography': ^0.5.16
   '@tailwindcss/vite': ^4.2.2
   '@types/jsdom': ^21
