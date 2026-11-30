@@ -46,7 +46,7 @@ let observer: MutationObserver | undefined;
 
 // Layer toggles filter on the CPU, only when they change; time filters on the GPU.
 const stays = computed(() => visibleStays(data.value?.stays ?? [], state.layers));
-const labels = computed(() => labelData(stays.value));
+const labels = computed(() => labelData(stays.value, span.value));
 const links = computed<LinkPath[]>(() =>
   visibleLinks(data.value?.links ?? [], state.layers).map((link) => ({
     link,
@@ -58,7 +58,7 @@ const leadLayers = computed(() => {
   const leadStays = visibleStays(leadData.value.stays, state.layers);
   return {
     stays: leadStays,
-    labels: labelData(leadStays),
+    labels: labelData(leadStays, span.value),
     links: visibleLinks(leadData.value.links, state.layers).map((link) => ({
       link,
       path: arcPath(link.from, link.to),

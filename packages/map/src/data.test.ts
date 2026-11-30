@@ -116,4 +116,33 @@ describe('labelData', () => {
       ['plato', 0],
     ]);
   });
+
+  it('reuses a row once the window has passed the label above it', () => {
+    const labels = labelData(
+      [
+        stay({ claim: 'a', entity: 'chishtiyya', start: 1200, end: 1399 }),
+        stay({ claim: 'b', entity: 'sufism', start: 1200, end: 1299 }),
+        stay({ claim: 'c', entity: 'naqshbandiyya', start: 1600, end: 1699 }),
+        stay({ claim: 'd', entity: 'tegh-bahadur', start: 1675, end: 1675 }),
+      ],
+      150,
+    );
+    expect(labels.map((label) => [label.entity, label.row])).toEqual([
+      ['chishtiyya', 0],
+      ['sufism', 1],
+      ['naqshbandiyya', 0],
+      ['tegh-bahadur', 1],
+    ]);
+  });
+
+  it('keeps rows apart for a wider window', () => {
+    const labels = labelData(
+      [
+        stay({ claim: 'a', entity: 'chishtiyya', start: 1200, end: 1399 }),
+        stay({ claim: 'c', entity: 'naqshbandiyya', start: 1600, end: 1699 }),
+      ],
+      500,
+    );
+    expect(labels.map((label) => label.row)).toEqual([0, 1]);
+  });
 });
