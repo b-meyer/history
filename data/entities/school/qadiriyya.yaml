@@ -119,3 +119,24 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: the Qādirīyah and Shaṭṭārīyah accepted land grants in seventeenth-century Bijapur
+  - id: qadiriyya.active-at.baghdad-continuing
+    predicate: active-at
+    object: baghdad
+    when: 11XX/..
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The order began in Baghdad, is still operating in the early twenty-first century, and the founder’s Baghdad tomb has remained a pilgrimage place for members to the twenty-first century.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Under Qādirīyah the text says the founder’s tomb in Baghdad has remained a place of pilgrimage for members of the brotherhood to the twenty-first century, stating continuity at Baghdad outright.
+    sources:
+      - key: eor-tariqah
+        locator: preamble
+        stance: asserts
+        excerpt: His tomb in Baghdad has remained a place of pilgrimage for members of the brotherhood to the twenty-first century

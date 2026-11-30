@@ -86,3 +86,24 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: At first Ifrīqiyā followed the example of Baghdad and adopted the legal tradition of Abū Ḥanīfah (d. 768)
+  - id: hanafi.active-at.constantinople
+    predicate: active-at
+    object: constantinople
+    when: 15XX/..
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-30
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The Ottoman Turks officially adopted the school in the early sixteenth century and it is now predominant in Turkey; the text never names Constantinople, so the city is inferred.
+      - on: 2026-11-30
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Official Ottoman adoption in the early sixteenth century and present predominance in Turkey support continuity from the 1500s; Constantinople is inferred as the Ottoman capital.
+    sources:
+      - key: eor-madhhab
+        locator: preamble
+        stance: asserts
+        excerpt: owing to its official adoption by the Ottoman Turks in the early sixteenth century. It is now predominant in Turkey
