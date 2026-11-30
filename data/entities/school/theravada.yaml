@@ -111,3 +111,46 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: Sumana Mahāthera brought the Sinhala Buddhism he had learned from his preceptor in Martaban to Chiangmai in 1369
+  - id: theravada.active-at.anuradhapura
+    predicate: active-at
+    object: anuradhapura
+    when: -0249~/-0024
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Vibhajyavādins settled in Lanka in the mid-third century bce and became Theravādins, whose three great monasteries stood on the outskirts of Anuradhapura; the text gives no -0024 end date.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-councils-buddhist
+        note: "Graded C tradition: The Mahāvihāra was founded at Anurādhapura after Mahinda's mission and was the site of the Theravādin text-writing council in 25 bce (-0024); the start date of about 249 bce is not stated in the text."
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: flagged
+        note: The text places the three Theravāda monasteries (Mahāvihāra, Abhayagiri, Jetavana) on the outskirts of Anuradhapura and has Vibhajyavādins settling in Lanka in the mid-third century BCE, but it gives no end to that activity near 25 BCE; it says the Jetavanīyas appeared in the fourth century CE and that the Theravādins 'always dominated' Sri Lanka, so the closed span -0249~/-0024 isn't supported (the place link is, the end date isn't).
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        source: eor-councils-buddhist
+        note: Vibhajyavadins (later Theravadins) settled in Lanka in the mid-third century BCE, Devanampiyatissa founded the Mahavihara in his capital Anuradhapura after Mahinda's mission, and in 25 BCE a council at the Mahavihara wrote down the Theravadin scriptures; the dates come partly from the Sinhala chronicle tradition.
+    sources:
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: asserts
+        excerpt: the three great monasteries that became the centers of the three subsects of the Theravāda, the Mahāvihāra, the Abhaya-giri, and the Jetavana, were located on the outskirts of the island's ancient capital, Anuradhapura.
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: asserts
+        excerpt: Some of the Vibhajyavādins settled in southern India and Lanka in the mid-third century bce
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: reports
+        excerpt: established a Buddhist monastery, called the Mahāvihāra, in his capital city of Anurādhapura
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: asserts
+        excerpt: convene a conference in the capital city (in 25 bce), in the by then old and famous Mahāvihāra. The prime function of the proceedings was to write down the scriptural texts of the Theravādin school

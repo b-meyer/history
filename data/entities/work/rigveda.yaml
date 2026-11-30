@@ -1,0 +1,30 @@
+id: rigveda
+type: work
+names:
+  en: Ṛgveda
+claims:
+  - id: rigveda.composed
+    predicate: composed
+    when: -1199~
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text dates the hymns of the Ṛgveda to c. 1200 bce, which is about -1199; it says nothing about writing, but the claim concerns composition.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-upanisads
+        note: The text says the four Vedas were composed and codified around 1200 bce (some earlier, some later), which is -1199~.
+    sources:
+      - key: eor-saivism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: the hymns of the Ṛgveda (c. 1200 bce)
+      - key: eor-upanisads
+        locator: preamble
+        stance: asserts
+        excerpt: Ṛgveda, Sāmaveda, Yajurveda, and Atharvaveda, which were composed by the visionaries and priests of the various Vedic traditions and codified around 1200 bce

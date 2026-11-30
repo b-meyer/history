@@ -1,0 +1,34 @@
+id: first-buddhist-council
+type: event
+names:
+  en: Council of Rājagṛha
+claims:
+  - id: first-buddhist-council.occurred
+    predicate: occurred
+    when: -0482~
+    where: rajgir
+    confidence: C
+    basis: tradition
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded C tradition: The council was 'allegedly' held after the Buddha's death in the most popular reckoning of 483 bce, and scholarship calls the canonical accounts exaggerated or fiction."
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text names the Council of Rājagṛha only conditionally ('if a historical fact') and gives no date or Rajgir location for it beyond the Magadhan capital.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded C tradition: The first council was 'allegedly' held at Rājagṛha in the rainy season after the Buddha's death, by the most popular reckoning 483 BCE, but scholarly consensus calls the canonical accounts greatly exaggerated or pure fiction."
+    sources:
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: reports
+        excerpt: The first Indian Buddhist council was allegedly held during the rainy season immediately following the Buddha's death in, according to the most popular reckoning, 483 bce.
+      - key: eor-buddhism-india
+        locator: preamble
+        stance: reports
+        excerpt: The First Council, or Council of Rājagṛha, if a historical fact

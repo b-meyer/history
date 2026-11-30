@@ -1,0 +1,60 @@
+id: cyrus-decree
+type: event
+names:
+  en: Edict of Cyrus
+claims:
+  - id: cyrus-decree.occurred
+    predicate: occurred
+    when: -0537
+    where: babylon
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says the edict of Cyrus II was issued in 538 (BCE, so -0537); it does not name Babylon as the place.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text dates the edict of Cyrus to 538 BCE (-0537) but never says it was issued at Babylon; it only says it let exiles return from Babylonia.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-cyrus-ii
+        note: The text says Cyrus permitted the Judeans to return in 538 (BCE, so -0537); it does not name the place of issue, though Babylonia is implied.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: josephus-antiquities-whiston
+        note: "Graded B primary: Cyrus in his first year summoned the Jews in Babylon and gave them leave to return and rebuild Jerusalem and the temple; the text gives no calendar year beyond 'first year of Cyrus'."
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says the edict of Cyrus II was issued in 538 (matching -0537), but it gives no place of issue, so the Babylon location is not supported by this source.
+    sources:
+      - key: eor-biblical-temple
+        locator: preamble
+        stance: asserts
+        excerpt: pursuant to the edict of Cyrus II (the Great), issued in 538
+      - key: eor-ezra
+        locator: preamble
+        stance: asserts
+        excerpt: It begins with the edict of Cyrus (538 bce), which permitted the return of exiles from Babylonia to their homeland and the chance to rebuild the Temple.
+      - key: eor-cyrus-ii
+        locator: preamble
+        stance: asserts
+        excerpt: he permitted them in 538 to return to their homeland in Judaea and to rebuild the Temple
+      - key: josephus-antiquities-whiston
+        locator: Ant 11.1.1
+        stance: asserts
+        excerpt: In the first year of the reign of Cyrus
+      - key: josephus-antiquities-whiston
+        locator: Ant 11.1.2
+        stance: asserts
+        excerpt: he called for the most eminent Jews that were in Babylon, and said to them, that he gave them leave to go back to their own country
+      - key: josephus-antiquities-whiston
+        locator: Ant 11.4.6
+        stance: asserts
+        excerpt: '"Cyrus the king, in the first year of his reign, commanded that the temple should be built in Jerusalem'

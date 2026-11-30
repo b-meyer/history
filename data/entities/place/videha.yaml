@@ -1,0 +1,7 @@
+# Note: Videha is a region with no coordinates on Wikidata; the point is Janakpur (Q378649),
+# held by tradition to be Mithila, the Videha capital.
+id: videha
+type: place
+names: { en: Videha }
+ids: { wikidata: 'Q3359147' }
+coords: [85.92, 26.71]

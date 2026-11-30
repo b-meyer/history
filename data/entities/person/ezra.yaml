@@ -1,0 +1,223 @@
+id: ezra
+type: person
+names:
+  en: Ezra
+claims:
+  - id: ezra.floruit
+    predicate: floruit
+    when: -0432~/-0366~
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text dates Ezra to the late fifth and early fourth centuries BCE, which the approximate span covers.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The article heads the entry 'EZRA (late fifth and early fourth centuries bce)', which roughly matches the span, though the Historical Problems section says the exact date of his activity is disputed.
+    sources:
+      - key: eor-ezra
+        locator: preamble
+        stance: asserts
+        excerpt: EZRA (late fifth and early fourth centuries bce)
+  - id: ezra.founder-of.judaism
+    predicate: founder-of
+    object: judaism
+    confidence: C
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says he is generally regarded as the founder of Judaism, but it then rejects any radical discontinuity with earlier religion.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says Ezra 'is generally regarded as the founder of Judaism' but then qualifies this, calling any notion of a radical discontinuity with earlier Jewish religion 'quite unwarranted', so the title is a common view rather than one the article endorses.
+    sources:
+      - key: eor-ezra
+        locator: preamble
+        stance: reports
+        excerpt: is generally regarded as the founder of Judaism
+      - key: eor-ezra
+        locator: preamble
+        stance: disputes
+        excerpt: any notion of a radical discontinuity with the religion of the Jews in the late monarchy or exilic periods is quite unwarranted
+  - id: ezra.active-at.babylon
+    predicate: active-at
+    object: babylon
+    when: -0499/-0400
+    confidence: B
+    basis: primary
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded B primary: Esdras is described as a priest living in Babylon under Xerxes, who obtained the king's letter there."
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-ezra
+        note: 'Graded C tradition: The biblical account has Ezra set out from Babylon. The date is disputed (Artaxerxes I or II, about 397 BCE) and the author calls the portrait Hellenistic and to be used with caution.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text dates Ezra to the fifth century bce (citing Ez. 9) but never places him at Babylon.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded B primary: Ant 11.5.1 says Esdras, principal priest and skilled in the laws of Moses, was in Babylon and was well acquainted with king Xerxes, which puts him in the 5th century BCE; the text gives no absolute year, and Josephus's dating to Xerxes differs from the biblical Artaxerxes."
+    sources:
+      - key: josephus-antiquities-whiston
+        locator: Ant 11.5.1
+        stance: asserts
+        excerpt: there was now in Babylon a righteous man, and one that enjoyed a great reputation among the multitude. He was the principal priest of the people, and his name was Esdras.
+      - key: eor-ezra
+        locator: preamble
+        stance: reports
+        excerpt: Ezra set out from Babylon with five thousand companions and great treasure
+      - key: eor-judaism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: From the time of Ezra in the fifth century bce onward
+      - key: eor-ezra
+        locator: preamble
+        stance: disputes
+        excerpt: But there is reason to believe that Ezra should be dated to the reign of Artaxerxes II (404–359 bce) which would put him about 397 bce, well after Nehemiah.
+  - id: ezra.active-at.jerusalem
+    predicate: active-at
+    object: jerusalem
+    when: -0499/-0400
+    confidence: B
+    basis: primary
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded B primary: Esdras left the Euphrates and came to Jerusalem in the seventh year of Xerxes, then delivered the offerings and read the law.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-ezra
+        note: 'Graded C tradition: The biblical account has Ezra arrive in Jerusalem five months after setting out, with the date under the two Artaxerxes disputed among scholars.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text dates Ezra to the fifth century bce and cites Ez. 9 on intermarriage, but names no place for him.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded B primary: Ant 11.5.2 says Esdras's party left the Euphrates in the seventh year of Xerxes and reached Jerusalem in the fifth month, where he handed over the sacred money and offered sacrifices; this fits the -0499/-0400 span only through Josephus's Xerxes synchronism, which is itself disputed."
+    sources:
+      - key: josephus-antiquities-whiston
+        locator: Ant 11.5.2
+        stance: asserts
+        excerpt: they removed from Euphrates on the twelfth day of the first month of the seventh year of the reign of Xerxes, and they came to Jerusalem on the fifth month of the same year
+      - key: eor-ezra
+        locator: preamble
+        stance: reports
+        excerpt: The Book of Ezra dates the beginning of Ezra's activity to the seventh year, and Nehemiah to the twentieth year, of Artaxerxes.
+      - key: eor-ezra
+        locator: preamble
+        stance: reports
+        excerpt: arrived in Jerusalem safely five months later
+      - key: eor-judaism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: From the time of Ezra in the fifth century bce onward
+      - key: eor-ezra
+        locator: preamble
+        stance: disputes
+        excerpt: But there is reason to believe that Ezra should be dated to the reign of Artaxerxes II (404–359 bce) which would put him about 397 bce, well after Nehemiah.
+  - id: ezra.active-at.babylon.late
+    predicate: active-at
+    object: babylon
+    when: -0396~
+    confidence: C
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text offers a date under Artaxerxes II, about 397 BCE (-0396), as one possibility, and Ezra set out from Babylon.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text says only 'the fifth century bce' for Ezra; it gives no place and nothing about about 397 bce.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The biblical account has Ezra setting out from Babylon, and the article says there is 'reason to believe' he belongs under Artaxerxes II, about 397 BCE, but presents that as one side of a long scholarly disagreement.
+    sources:
+      - key: eor-ezra
+        locator: preamble
+        stance: asserts
+        excerpt: Ezra should be dated to the reign of Artaxerxes II (404–359 bce) which would put him about 397 bce
+      - key: eor-ezra
+        locator: preamble
+        stance: reports
+        excerpt: Ezra set out from Babylon with five thousand companions and great treasure
+      - key: eor-judaism-overview
+        locator: preamble
+        stance: disputes
+        excerpt: From the time of Ezra in the fifth century bce onward
+  - id: ezra.active-at.jerusalem.late
+    predicate: active-at
+    object: jerusalem
+    when: -0396~
+    confidence: C
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text offers a date of about 397 BCE (-0396) under Artaxerxes II as one possibility, and Ezra reached Jerusalem.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text says only 'the fifth century bce' for Ezra; it gives no place and nothing about about 397 bce.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Ezra arrived in Jerusalem five months after leaving Babylon, and the article's suggested late date of about 397 BCE is offered as argued and contested, not settled.
+    sources:
+      - key: eor-ezra
+        locator: preamble
+        stance: asserts
+        excerpt: Ezra should be dated to the reign of Artaxerxes II (404–359 bce) which would put him about 397 bce
+      - key: eor-ezra
+        locator: preamble
+        stance: reports
+        excerpt: arrived in Jerusalem safely five months later
+      - key: eor-judaism-overview
+        locator: preamble
+        stance: disputes
+        excerpt: From the time of Ezra in the fifth century bce onward
+  - id: ezra.buried-at.jerusalem
+    predicate: buried-at
+    object: jerusalem
+    confidence: B
+    basis: primary
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded B primary: Josephus says Esdras died an old man and was buried magnificently at Jerusalem; this is Josephus's report and other traditions place his tomb elsewhere."
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded B primary: Ant 11.5.5 says Esdras died an old man and was buried in a magnificent manner at Jerusalem; Josephus wrote centuries after Ezra, and other traditions put his tomb elsewhere.'
+    sources:
+      - key: josephus-antiquities-whiston
+        locator: Ant 11.5.5
+        stance: asserts
+        excerpt: he died an old man, and was buried in a magnificent manner at Jerusalem

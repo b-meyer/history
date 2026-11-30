@@ -1,0 +1,5 @@
+id: persepolis
+type: place
+names: { en: Persepolis }
+ids: { wikidata: 'Q129072' }
+coords: [52.89, 29.93]

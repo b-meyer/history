@@ -1,0 +1,194 @@
+id: sthaviravada
+type: school
+names:
+  en: Sthaviravāda
+claims:
+  - id: sthaviravada.branch-of.buddhism
+    predicate: branch-of
+    object: buddhism
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded B scholarly: The opponents of the Mahāsāṃghikas took the name Sthaviravādins, 'those who speak as the elders'."
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-buddhism-india
+        note: 'Graded B scholarly: The text treats the Sthavira as one of the two trunk schools that split from the Mahāsāṃghika, a prototype of the Hīnayāna division.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-buddhism-overview
+        note: The text says those holding the elite monastic position came to be known as Sthaviravādins (Pali Theravādins), one of the two groups of the Buddhist community.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text states that the opponents of the Mahāsāṃghikas in the first Buddhist schism took the name Sthaviravādins, 'those who speak as the elders'.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        source: eor-buddhism-india
+        note: The first division of the Buddhist community produced the Mahasamghikas and their opponents, who took the name Sthaviravadins; the Sthavira is described as one of the two trunk schools.
+    sources:
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: asserts
+        excerpt: took the name Sthaviravādins, "those who speak as the elders" or "those who teach the doctrine of the old ones."
+      - key: eor-buddhism-india
+        locator: preamble
+        stance: asserts
+        excerpt: the schism between the two trunk schools of the Sthavira and the Mahāsāṃghika
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: those who adhered to the former position came to be known in Sanskrit as Sthaviravādins
+  - id: sthaviravada.opened
+    predicate: opened
+    when: -0349~
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The Sthaviravādins formed in the same first division, probably toward the middle of the fourth century bce.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-buddhism-overview
+        note: 'Graded C scholarly: The text says the split occurred at or shortly after the Second Council, probably in the fourth century bce, so -0349~ is a rough placement inside that century.'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The Sthaviravādins formed in the same first division of the community, which the text says 'probably occurred toward the middle of the fourth century bce'.
+    sources:
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: asserts
+        excerpt: The first division of the community probably occurred toward the middle of the fourth century bce
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: held in the city of Vaiśālī probably in the fourth century bce
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: A split occurred at or shortly after the Second Council
+  - id: sthaviravada.active-at.vaishali
+    predicate: active-at
+    object: vaishali
+    when: -0399/-0300
+    confidence: C
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded B scholarly: The text places the Second Council at Vaiśālī probably in the fourth century bce (-0399/-0300), when the two assemblies, later the Mahāsāṃghikas and Sthaviravādins, already existed.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-buddhism-india
+        note: "Graded C tradition: Tradition has the Sthavira/Mahāsāṃghika schism at or shortly after the Second Council in Vaiśālī, about 100 years after the Buddha's death."
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text rejects the premise that the Sthavira/Mahāsāṃghika split occurred at Vaiśālī; the community stayed united after that council.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The cited passage says the division was unconnected to the Vaiśālī council and does not place the Sthaviravādins at Vaiśālī.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded B scholarly: The text says the elite-monastic assembly was present by the Second Council at Vaiśālī, probably in the fourth century BCE, and came to be known as the Sthaviravādins at or shortly after the split; the name itself is later than the council.'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        source: eor-buddhism-india
+        note: 'Graded C tradition: The overview says two competing assemblies existed by the time of the Second Council at Vaisali (probably fourth century BCE), and that the elite-monastic side became known as Sthaviravadins after a split at or shortly after the council; eor-buddhism-india gives the same Sthavira/Mahasamghika split as tradition, but eor-councils-buddhist rejects a split at Vaisali (the community stayed united) and eor-buddhism-schools-early-doctrinal dates the division to some time after the council with no direct connection to it, so the claim is contested.'
+    sources:
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: held in the city of Vaiśālī probably in the fourth century bce, the Buddhist community already encompassed two competing assemblies
+      - key: eor-buddhism-india
+        locator: preamble
+        stance: reports
+        excerpt: Tradition speaks of a first, but major, schism occurring at (or shortly after) the Second Council in Vaiśālī
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: disputes
+        excerpt: the point at which the saṃgha split into the Sthavira and Mahāsāṃghika schools. This premise, however, has been persuasively rejected
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: disputes
+        excerpt: some time after the council of Vaiśālī but having no direct connection with this event
+  - id: sthaviravada.active-at.patna
+    predicate: active-at
+    object: patna
+    when: ../-0269~
+    confidence: C
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded C scholarly: The minority party called itself the Sthaviras at the Pāṭaliputra council, per Bareau; the date and cause are contested.'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded C scholarly: In Bareau's reconstruction, the minority at the Pāṭaliputra assembly called itself the Sthaviras, and this happened before Aśoka's consecration (c. 270 BCE); the council's date and cause are contested."
+    sources:
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: reports
+        excerpt: The king assembled the two groups in his capital of Pāṭaliputra
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: reports
+        excerpt: The minority party referred to itself as the Sthaviras, or "Elders."
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: asserts
+        excerpt: By the time of the consecration of King Aśoka (c. 270 bce), the Buddhist sectarian movement was already well advanced.
+  - id: sthaviravada.active-at.patna.third-council
+    predicate: active-at
+    object: patna
+    when: -0246
+    confidence: C
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: 'The council date is 247 bce, but the link to the Sthaviras is only a speculative interpretation: the council may have been a Vibhajyavāda party meeting or a separation of the Sarvāstivādins from the Sthavira proper.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text only says the Sarvāstivādins split off during Aśoka's reign; it names no Patna, no third council and no year 246.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The section dates the Pāṭaliputra council to 247 BCE (Dīpavaṃsa) and offers, only as one possible function, the separation of the Sarvāstivādins from the Sthavira proper, so Sthavira presence there is a hypothesis, not a stated fact.
+    sources:
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: reports
+        excerpt: Other possibilities for the function of the council include the separation of the Sarvāstivādin group (the heretical faction under this interpretation) from the Sthavira proper.
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: reports
+        excerpt: The Dīpavaṃsa notes the date as 236 an, or 247 bce.
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: asserts
+        excerpt: probably during the reign of Aśoka (consecrated c. 268 bce), the Sarvāstivādins also separated from the non-Vātsīputrīya Sthaviravādins

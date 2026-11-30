@@ -1,0 +1,140 @@
+id: pharisees
+type: school
+names:
+  en: Pharisees
+ids:
+  wikidata: Q26403
+claims:
+  - id: pharisees.branch-of.judaism
+    predicate: branch-of
+    object: judaism
+    confidence: A
+    basis: primary
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The Pharisees are named as one of the most important sects and movements of Second Temple Judaism.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: josephus-war-whiston
+        note: 'Graded A primary: Josephus says there are three philosophical sects among the Jews, the first being the Pharisees.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: josephus-antiquities-whiston
+        note: 'Graded A primary: Josephus lists the Pharisees as one of three sects among the Jews, with their view on fate.'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text names the Pharisees as one of the most important Jewish sects and movements of the Second Temple period.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        source: josephus-antiquities-whiston
+        note: 'Graded A primary: Josephus names the Pharisees as the first of three philosophical sects among the Jews (War 2.8.2, Ant 13.5.9), and the encyclopedia calls them one of the most important sects and movements of Second Temple Judaism.'
+    sources:
+      - key: eor-judaism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: several of the sects and movements that flourished from the second century bce to the fall of the Temple in 70 ce. One of the most important was the Pharisees
+      - key: josephus-war-whiston
+        locator: War 2.8.2
+        stance: asserts
+        excerpt: For there are three philosophical sects among the Jews. The followers of the first of which are the Pharisees
+      - key: josephus-antiquities-whiston
+        locator: Ant 13.5.9
+        stance: asserts
+        excerpt: there were three sects among the Jews, who had different opinions concerning human actions; the one was called the sect of the Pharisees
+  - id: pharisees.opened
+    predicate: opened
+    when: -01XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Sects including the Pharisees are said to have flourished from the second century bce, with no more precise founding date.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-essenes
+        note: 'Graded B primary: Josephus (Ant. 13.171-173) describes the Pharisees, Sadducees and Essenes under Jonathan (r. 161-143/2 bce), so the Pharisees existed in the 2nd century bce, though the text does not say they were founded then.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: josephus-antiquities-whiston
+        note: "Graded C primary: The text only shows the Pharisees already existed as a sect 'at this time' (Jonathan's era); it does not describe a founding."
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says the sects including the Pharisees flourished from the second century BCE, which implies a second-century BCE origin without stating a founding date.
+    sources:
+      - key: eor-judaism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: several of the sects and movements that flourished from the second century bce to the fall of the Temple in 70 ce. One of the most important was the Pharisees
+      - key: eor-essenes
+        locator: preamble
+        stance: asserts
+        excerpt: Josephus (Antiquities 13.171–173) first mentions the Essenes in his account of the reign of Jonathan the Hasmonean (r. 161–143/2 bce). There he briefly describes the Pharisees, Sadducees, and Essenes.
+      - key: josephus-antiquities-whiston
+        locator: Ant 13.5.9
+        stance: reports
+        excerpt: At this time there were three sects among the Jews
+  - id: pharisees.active-at.jerusalem
+    predicate: active-at
+    object: jerusalem
+    when: -0134~/0070
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text has the Pharisees sitting in the Jerusalem gerousia under John Hyrcanus I (r. 135-104 bce) and backed by Salome Alexandra (76-67 bce), which supports the start of the span; it says nothing about the Pharisees in 70 ce, since the 70 ce end point is given only for the Sadducees.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: josephus-antiquities-whiston
+        note: 'Graded B primary: Alexander advises his queen to go to Jerusalem and give the Pharisees authority since they had great influence in the nation; the 134 BCE and 70 CE endpoints are not in this passage.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: josephus-war-whiston
+        note: 'Graded B primary: The Pharisees helped Alexandra govern and became the real administrators of public affairs, which places them at the center of power in her reign (76-67 BCE), but the text does not give the -0134~/0070 span.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-judaism-overview
+        note: Sects including the Pharisees flourished from the second century bce to 70 ce; Jerusalem is implied by the Temple context rather than stated for them.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text puts the Pharisees in the Jerusalem Hasmonean gerousia with the Sadducees during the reign of John Hyrcanus I (135-104 BCE) and says Salome Alexandra (r. 76-67 BCE) backed them; it does not say they were active up to 70 CE, so that end date is an inference.
+    sources:
+      - key: eor-sadducees
+        locator: preamble
+        stance: asserts
+        excerpt: joining, with the Pharisees, in the gerousia. After dominating this body for most of the reign of John Hyrcanus I
+      - key: eor-sadducees
+        locator: preamble
+        stance: asserts
+        excerpt: Queen Salome Alexandra (r. 76–67 bce) turned thoroughly to support the Pharisees
+      - key: josephus-antiquities-whiston
+        locator: Ant 13.15.5
+        stance: asserts
+        excerpt: go in triumph, as upon a victory, to Jerusalem, and put some of her authority into the hands of the Pharisees
+      - key: josephus-war-whiston
+        locator: War 1.5.2
+        stance: asserts
+        excerpt: And now the Pharisees joined themselves to her, to assist her in the government.
+      - key: eor-judaism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: flourished from the second century bce to the fall of the Temple in 70 ce

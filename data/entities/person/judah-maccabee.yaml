@@ -1,0 +1,86 @@
+id: judah-maccabee
+type: person
+names:
+  en: Judah Maccabee
+claims:
+  - id: judah-maccabee.floruit
+    predicate: floruit
+    when: -0166/-0163
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded A scholarly: The revolt followed Antiochus IV's actions in 167 bce and the Maccabees retook the Temple in 164 bce."
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: josephus-antiquities-whiston
+        note: 'Graded B primary: Judas took over public affairs in the 146th (Seleucid) year after Mattathias died and drove out enemies; the end of the span is not stated here.'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded A scholarly: The text says the 167 BCE desecration precipitated a revolt led by Judah Maccabee and that the Maccabees retook and dedicated the Temple in 164 BCE, matching -0166/-0163.'
+    sources:
+      - key: eor-judaism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: These struggles came to a head in 167 bce, when, after a period of unrest in the wake of political scandals in the Temple administration, the Ptolemaic emperor Antiochus IV imposed Seleucid rule on the Temple and turned it into a polytheistic shrine. This precipitated a revolt led by Judah Maccabee and his family.
+      - key: eor-judaism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: the dedication of the Temple after the Maccabees retook it in 164 bce
+      - key: josephus-antiquities-whiston
+        locator: Ant 12.6.4
+        stance: asserts
+        excerpt: his son Judas took upon him the administration of public affairs, in the hundred forty and sixth year
+  - id: judah-maccabee.active-at.jerusalem
+    predicate: active-at
+    object: jerusalem
+    when: -0163
+    confidence: B
+    basis: primary
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded B primary: Judas led the people to Jerusalem, purified the temple and rededicated it on 25 Casleu in the 148th year.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: josephus-war-whiston
+        note: 'Graded B primary: Judas took the temple and city at Jerusalem, cleansed it and restored sacrifices, but the section gives no date; -0163 (164 BCE) is not in the text.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-judaism-overview
+        note: 'Graded A scholarly: The Maccabees retook and dedicated the Temple in Jerusalem in 164 bce.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-biblical-temple
+        note: 'Graded B scholarly: The text dates the Maccabean liberation of the Temple to 164 BCE (-0163) but names the Maccabees generally, not Judah personally.'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Ant 12.7.6 says Judas led the people up to Jerusalem, purified the temple and rededicated it on 25 Casleu/Apeliens in the 148th (Seleucid) year, which is 164 BCE (-0163).
+    sources:
+      - key: josephus-antiquities-whiston
+        locator: Ant 12.7.6
+        stance: asserts
+        excerpt: Judas assembled the people together, and told them, that after these many victories which God had given them, they ought to go up to Jerusalem, and purify the temple
+      - key: josephus-war-whiston
+        locator: War 1.1.4
+        stance: asserts
+        excerpt: He then got the temple under his power, and cleansed the whole place
+      - key: eor-judaism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: the dedication of the Temple after the Maccabees retook it in 164 bce
+      - key: eor-biblical-temple
+        locator: preamble
+        stance: asserts
+        excerpt: the Maccabean liberation of the Temple in 164

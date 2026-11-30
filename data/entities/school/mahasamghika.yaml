@@ -54,3 +54,120 @@ claims:
         locator: preamble
         stance: reports
         excerpt: The Chinese traveler Yijing, who visited Shih-li-cha-to-lo (Śrīkṣetra, or Prome) in the seventh century, mentions the presence of not only Theravādins (Āryasthaviras) but also the Āryamahāsāṃghika
+  - id: mahasamghika.opened
+    predicate: opened
+    when: -0349~
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The first division, which produced the Mahāsāṃghikas, probably occurred toward the middle of the fourth century bce.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-buddhism-overview
+        note: 'Graded C scholarly: The text says the split occurred at or shortly after the Second Council, probably in the fourth century bce, so -0349~ is a rough placement inside that century.'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says the first division of the community, which produced the Mahāsāṃghikas, 'probably occurred toward the middle of the fourth century bce', so c. 350 BCE fits but is hedged.
+    sources:
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: asserts
+        excerpt: The first division of the community probably occurred toward the middle of the fourth century bce
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: asserts
+        excerpt: the supporters of these ideas formed a group called the Mahāsāṃghikas
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: held in the city of Vaiśālī probably in the fourth century bce
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: A split occurred at or shortly after the Second Council
+  - id: mahasamghika.active-at.vaishali
+    predicate: active-at
+    object: vaishali
+    when: -0399/-0300
+    confidence: C
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded B scholarly: The text places the Second Council at Vaiśālī probably in the fourth century bce (-0399/-0300), when the two assemblies, later the Mahāsāṃghikas and Sthaviravādins, already existed.'
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-buddhism-india
+        note: "Graded C tradition: Tradition places the first major schism, Sthavira versus Mahāsāṃghika, at or shortly after the Second Council in Vaiśālī about a century after the Buddha's death."
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text says the view that the Sthavira/Mahāsāṃghika split happened at Vaiśālī was persuasively rejected; the split is placed at Pāṭaliputra.
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text says the schism came some time after the council of Vaiśālī with no direct connection to it, and never places the Mahāsāṃghikas at Vaiśālī.
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded B scholarly: The text says that by the Second Council at Vaiśālī, probably in the fourth century BCE, two competing assemblies existed, and that the populist one came to be known as the Mahāsāṃghikas at or shortly after the split; the name itself is later than the council.'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        source: eor-buddhism-india
+        note: 'Graded C tradition: The overview says that by the time of the Second Council at Vaisali (probably fourth century BCE) there were two competing assemblies, and that the side which split off at or shortly after the council came to be known as the Mahasamghikas; eor-buddhism-india reports the same split as tradition, but eor-councils-buddhist says the idea that the sangha split at Vaisali has been persuasively rejected, and eor-buddhism-schools-early-doctrinal puts the first division later in the mid-fourth century with no direct connection to Vaisali, so a Mahasamghika presence at Vaisali is contested.'
+    sources:
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: held in the city of Vaiśālī probably in the fourth century bce, the Buddhist community already encompassed two competing assemblies
+      - key: eor-buddhism-india
+        locator: preamble
+        stance: reports
+        excerpt: Tradition speaks of a first, but major, schism occurring at (or shortly after) the Second Council in Vaiśālī
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: disputes
+        excerpt: the point at which the saṃgha split into the Sthavira and Mahāsāṃghika schools. This premise, however, has been persuasively rejected
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: disputes
+        excerpt: some time after the council of Vaiśālī but having no direct connection with this event
+  - id: mahasamghika.active-at.patna
+    predicate: active-at
+    object: patna
+    when: ../-0269~
+    confidence: C
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-28
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded C scholarly: Bareau reconstructs the Mahāsāṃghikas splitting off at Pāṭaliputra, with the sects well advanced by c. 270 bce, though the date is disputed (Nattier and Prebish).'
+      - on: 2026-11-28
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded C scholarly: In Bareau's reconstruction, the king assembled both factions at Pāṭaliputra, where the majority withdrew as the Mahāsāṃghikas before Aśoka's consecration (c. 270 BCE); the council's date and cause are disputed by Nattier and Prebish."
+    sources:
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: reports
+        excerpt: The king assembled the two groups in his capital of Pāṭaliputra
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: reports
+        excerpt: The "laxist" party was apparently in the majority and withdrew, calling itself the Mahāsāṃghikas, or "Great Assembly."
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: asserts
+        excerpt: By the time of the consecration of King Aśoka (c. 270 bce), the Buddhist sectarian movement was already well advanced.
