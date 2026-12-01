@@ -50,7 +50,8 @@ overrides:
   vite: 'catalog:'
   vitest: 'catalog:'
   mermaid: 'catalog:'
-  ws: '>=8.21.0'
+  ws: '>=8.23.0'
+  cross-spawn@^7: ^7.1.0
   linkify-it@^5: ^5.0.2
   '@vue/server-renderer': ^3.5.42
   brace-expansion@^2: ^2.1.6
