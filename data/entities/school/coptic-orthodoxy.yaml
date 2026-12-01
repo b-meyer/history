@@ -1,0 +1,105 @@
+id: coptic-orthodoxy
+type: school
+names:
+  en: Coptic Orthodox Church
+ids:
+  wikidata: Q198998
+claims:
+  - id: coptic-orthodoxy.branch-of.oriental-orthodoxy
+    predicate: branch-of
+    object: oriental-orthodoxy
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-eastern-christianity
+        note: The Patriarchate of Alexandria (Coptic Orthodox) is listed among the Oriental Orthodox Churches.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The Oriental Orthodox family includes the Coptic Orthodox Church.
+    sources:
+      - key: eor-christianity-middle-east
+        locator: preamble
+        stance: asserts
+        excerpt: It includes the Coptic Orthodox Church (at least 3,200,000 members), the Syrian Orthodox Church (177,000), and the Apostolic Armenian Church (540,000 in the Middle East).
+      - key: eor-eastern-christianity
+        locator: preamble
+        stance: asserts
+        excerpt: 'The Oriental Orthodox Churches include: the Patriarchate of Alexandria (Coptic Orthodox) (3,900,000)'
+  - id: coptic-orthodoxy.active-at.alexandria
+    predicate: active-at
+    object: alexandria
+    when: 0451/09XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-coptic-church
+        note: Anti-Chalcedonian patriarchs held Alexandria from 451, and the patriarchal residence moved to the Delta in the tenth century, so 09XX is a fair end.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text shows an anti-Chalcedonian majority at Alexandria from 451 and ties the Monophysite patriarch to the Copts, but it gives no end around the 900s (the Coptic church continues to the present).
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: After Chalcedon (451) the anti-Chalcedonian majority held the Alexandrian church and elected its own patriarchs, and in the tenth century the patriarchal residence moved from Alexandria to the Delta; the end date marks the seat leaving the city, not the end of Coptic Christianity there, which the text describes as a long decline.
+    sources:
+      - key: eor-monophysitism
+        locator: preamble
+        stance: asserts
+        excerpt: until 482 the Church of Alexandria was divided between an anti-Chalcedon majority and a Chalcedonian minority.
+      - key: eor-coptic-church
+        locator: preamble
+        stance: asserts
+        excerpt: after the fall of Alexandria, the conquerors offered the fugitive Coptic patriarch Benjamin honorable safe-conduct and possession of churches hitherto held by the Chalcedonians
+      - key: eor-coptic-church
+        locator: preamble
+        stance: asserts
+        excerpt: In the tenth century, the patriarchal residence was displaced from the city of Alexandria to the Delta.
+  - id: coptic-orthodoxy.active-at.egypt
+    predicate: active-at
+    object: egypt
+    when: 0451/..
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-christianity-middle-east
+        note: The Egyptian Coptic Church has existed for much of the country's history and is the largest Christian community there; the 0451 start follows from the Chalcedon split.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded A scholarly: Egyptian bishops stayed anti-Chalcedonian from 451, and the article follows the Coptic church through the Ottoman era to today's churches and monasteries of Egypt."
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-monophysitism
+        note: Egyptians supported one-nature Christology and rejected Chalcedon, the Coptic church followed Severus, and these churches survive to our day.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: After Chalcedon in 451 most Egyptian bishops stayed anti-Chalcedonian and elected their own patriarchs, Copts still remember Chalcedon 'to this day', and the modern Coptic Church is called Egypt's national church; eor-monophysitism dates the formal separate hierarchy to 529/30, so 451 marks the split's start rather than a founding.
+    sources:
+      - key: eor-coptic-church
+        locator: preamble
+        stance: asserts
+        excerpt: In opposition to this, the majority of Egyptian bishops remained faithful to the anti-Chalcedonian position of Dioscorus and elected patriarchs accordingly
+      - key: eor-monophysitism
+        locator: preamble
+        stance: asserts
+        excerpt: However, a large proportion of Eastern Christians, especially in Egypt, showed that they supported the one-nature Christology and rejected Chalcedon.
+      - key: eor-christianity-middle-east
+        locator: preamble
+        stance: asserts
+        excerpt: Egypt, for example, is home to the largest Christian community in the Middle East, and the Egyptian Coptic Church, which has existed for much of the country's history, has the appearance of a national church.

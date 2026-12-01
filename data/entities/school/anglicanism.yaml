@@ -80,3 +80,61 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: divided between Anglican, Lutheran, and Reformed or Calvinist forms of Christianity
+  - id: anglicanism.active-at.canterbury-elizabethan
+    predicate: active-at
+    object: canterbury
+    when: 1559/..
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded A scholarly: Parker was consecrated archbishop of Canterbury on 17 Dec 1559 under Elizabeth's settlement, and the Anglican Communion is still in intercommunion through the archbishop of Canterbury."
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded A scholarly: Elizabeth's Archbishop of Canterbury Matthew Parker was consecrated on December 17, 1559, Elizabeth's settlement remains the foundation of Anglicanism, and the Communion is still held in intercommunion through the archbishop of Canterbury today."
+    sources:
+      - key: eor-anglicanism
+        locator: preamble
+        stance: asserts
+        excerpt: Elizabeth chose Matthew Parker, a moderate reformer and a friend and admirer of Cranmer, to be archbishop of Canterbury
+      - key: eor-anglicanism
+        locator: preamble
+        stance: asserts
+        excerpt: He was consecrated on December 17, 1559
+      - key: eor-anglicanism
+        locator: preamble
+        stance: asserts
+        excerpt: in full intercommunion through the archbishop of Canterbury of the Church of England
+  - id: anglicanism.opened
+    predicate: opened
+    when: 1559
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-reformation
+        note: Parliament convened in 1559 and Elizabeth accepted a settlement restoring religion as at the end of Edward's reign, though the text does not use the word Anglicanism or say it was founded then.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text calls Elizabeth's settlement (Act of Supremacy 1559) the foundation of Anglicanism, though it also traces the tradition to the wider English Reformation and Henry VIII's 1534 supremacy, so 1559 is a defensible but not unique founding date.
+    sources:
+      - key: eor-anglicanism
+        locator: preamble
+        stance: asserts
+        excerpt: Elizabeth's settlement remains the foundation of Anglicanism.
+      - key: eor-anglicanism
+        locator: preamble
+        stance: asserts
+        excerpt: The Act of Supremacy of 1559
+      - key: eor-reformation
+        locator: preamble
+        stance: asserts
+        excerpt: Elizabeth yielded to a settlement that restored religion as it had existed at the end of Edward's reign.

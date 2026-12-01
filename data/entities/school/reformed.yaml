@@ -51,3 +51,58 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: Passing by chance through Geneva in 1536, the twenty-seven-year-old scholar was pressured into staying to take part in the reform there.
+  - id: reformed.active-at.geneva-calvin
+    predicate: active-at
+    object: geneva
+    when: 1541/1564
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded A scholarly: Calvin was expelled in 1538, invited back three years later (1541, the year of the Ecclesiastical Ordinances), and stayed until his death in 1564.'
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-calvin-john
+        note: "Graded A scholarly: Calvin (1509-1564) returned to Geneva in 1541 and was henceforth associated with the city until his death; the text does not state the 1564 death at Geneva outright but the life dates and 'henceforth' cover it."
+    sources:
+      - key: eor-reformation
+        locator: preamble
+        stance: asserts
+        excerpt: Three years later, however, he was invited to return and he remained there until his death in 1564.
+      - key: eor-reformation
+        locator: preamble
+        stance: asserts
+        excerpt: regarded his appearance in Geneva as part of a larger plot to undo Calvinist reforms in the city
+      - key: eor-calvin-john
+        locator: preamble
+        stance: asserts
+        excerpt: on his return to Geneva in 1541, his first major undertaking was to secure approval of his Ecclesiastical Ordinances, which set forth the organization of the church
+  - id: reformed.splits-from.roman-catholicism
+    predicate: splits-from
+    object: roman-catholicism
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-christianity-western-europe
+        note: 'Graded A scholarly: The one church of the Middle Ages became the several churches of the Reformation, and the Calvinist/Reformed tradition is described as one of them.'
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded A scholarly: The Reformation ended in a separate church, and Luther, Calvin and Zwingli repudiated all papal claims.'
+    sources:
+      - key: eor-papacy
+        locator: preamble
+        stance: asserts
+        excerpt: What began in the Reformation as a movement to restore genuine apostolic integrity to the church of Rome ended with the creation of a separate church. Luther, Calvin, and Zwingli eventually repudiated all papal claims.
+      - key: eor-christianity-western-europe
+        locator: preamble
+        stance: asserts
+        excerpt: The one church of the Middle Ages became the several churches of the Reformation.

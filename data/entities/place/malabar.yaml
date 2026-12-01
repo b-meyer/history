@@ -1,0 +1,5 @@
+id: malabar
+type: place
+names: { en: Malabar Coast }
+ids: { wikidata: 'Q473181' }
+coords: [76.25, 10.00]

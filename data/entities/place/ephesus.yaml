@@ -1,0 +1,5 @@
+id: ephesus
+type: place
+names: { en: Ephesus }
+ids: { wikidata: 'Q47611' }
+coords: [27.34, 37.94]

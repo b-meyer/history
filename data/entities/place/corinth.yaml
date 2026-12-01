@@ -1,0 +1,5 @@
+id: corinth
+type: place
+names: { en: Corinth }
+ids: { wikidata: 'Q1363688' }
+coords: [22.88, 37.91]

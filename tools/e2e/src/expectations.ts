@@ -1,5 +1,6 @@
 // What the map must show, by year. Coverage is read from map.json, not from pixels: a tradition is
 // coloured at a year when a stay drawn in its colour is inside the time window there.
+import { CHRISTIANITY_CHECKS, CHRISTIANITY_PLACES, CHRISTIANITY_RECORDS } from './christianity.ts';
 
 /** A view for the page check: "longitude,latitude,zoom", as the map's `v` parameter. */
 type View = string;
@@ -132,6 +133,7 @@ export const CHECKS: Check[] = [
       { entity: 'pure-land', places: ['kyoto'] },
     ],
   },
+  ...CHRISTIANITY_CHECKS,
 ];
 
 /**
@@ -195,20 +197,7 @@ export const RECORDS: string[] = [
   'maimonides',
   'baal-shem-tov',
   'saadia-gaon',
-  // Christianity
-  'christianity',
-  'eastern-orthodoxy',
-  'roman-catholicism',
-  'oriental-orthodoxy',
-  'church-of-the-east',
-  'lutheranism',
-  'reformed',
-  'anglicanism',
-  'paul',
-  'origen',
-  'augustine',
-  'martin-luther',
-  'john-calvin',
+  ...CHRISTIANITY_RECORDS,
   // Islam and Sufism
   'islam',
   'sunni',
@@ -244,6 +233,7 @@ export const RECORDS: string[] = [
 
 /** Places the corridors drew on; each must be in map.places and have an /e/ page. */
 export const PLACES: string[] = [
+  ...CHRISTIANITY_PLACES,
   'metapontum',
   'anuradhapura',
   'babylon',

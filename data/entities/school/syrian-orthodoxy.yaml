@@ -1,0 +1,98 @@
+id: syrian-orthodoxy
+type: school
+names:
+  en: Syrian Orthodox Church
+ids:
+  wikidata: Q210540
+claims:
+  - id: syrian-orthodoxy.branch-of.oriental-orthodoxy
+    predicate: branch-of
+    object: oriental-orthodoxy
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-eastern-christianity
+        note: The Patriarchate of Antioch (Syrian Orthodox) is listed among the Oriental Orthodox Churches.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The Oriental Orthodox family includes the Syrian Orthodox Church.
+    sources:
+      - key: eor-christianity-middle-east
+        locator: preamble
+        stance: asserts
+        excerpt: It includes the Coptic Orthodox Church (at least 3,200,000 members), the Syrian Orthodox Church (177,000), and the Apostolic Armenian Church (540,000 in the Middle East).
+      - key: eor-eastern-christianity
+        locator: preamble
+        stance: asserts
+        excerpt: the Patriarchate of Antioch (Syrian Orthodox) (250,000)
+  - id: syrian-orthodoxy.opened
+    predicate: opened
+    when: 0542
+    confidence: C
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded C scholarly: Baradai's missions from 542 established the Monophysite hierarchy and church on a permanent footing, though the text dates the schism itself to 529/30."
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Jacob Baradai's missions from 542 built a Monophysite hierarchy that set the church on a permanent footing and gave the Syrian Jacobites their name, though the same text dates the schism itself to the ordinations of 529/30.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded C scholarly: The article dates Jacob Baradai's hierarchy-building missions from 542, which put the Monophysite (Jacobite) church on a permanent footing, but it also says the schism dates from the 529/30 ordinations, and eor-christianity-middle-east dates the Oriental Orthodox separation to the fifth century, so 542 as a founding date is contested."
+    sources:
+      - key: eor-monophysitism
+        locator: preamble
+        stance: asserts
+        excerpt: Between 542 and his death in 578 he crossed and recrossed the whole area between the Bosporus and the Persian frontier, establishing congregations and a Monophysite hierarchy to govern them.
+      - key: eor-monophysitism
+        locator: preamble
+        stance: asserts
+        excerpt: Not for nothing did the Syrian Monophysites take the name Jacobites, which they have retained to this day.
+  - id: syrian-orthodoxy.active-at.antioch
+    predicate: active-at
+    object: antioch
+    when: 0512/..
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-eastern-christianity
+        note: The text lists the Syrian Orthodox Patriarchate of Antioch today but gives no 512 start, only 'decades following Chalcedon'.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded C scholarly: Severus became patriarch of Antioch in 512 and the Syrian Monophysites kept the name Jacobites to this day, but the text does not explicitly state continuous activity at Antioch.'
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Severus held Antioch as Monophysite patriarch from 512, and the Patriarchate of Antioch (Syrian Orthodox) is listed among today's Oriental Orthodox churches, though the formal schism came only in 529/30 and the text does not say where the see sits today.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Severus, the Monophysite spokesman, became patriarch of Antioch in November 512, and eor-eastern-christianity lists the Patriarchate of Antioch (Syrian Orthodox) as a living Oriental Orthodox church today, though Severus was exiled in 518 and the text does not trace an unbroken line.
+    sources:
+      - key: eor-monophysitism
+        locator: preamble
+        stance: asserts
+        excerpt: During this time Monophysite opinions hardened in Egypt and Syria
+      - key: eor-monophysitism
+        locator: preamble
+        stance: asserts
+        excerpt: Severus, a monk from a noble ecclesiastical family in Pisidia who in November 512 was promoted to be patriarch of Antioch
+      - key: eor-eastern-christianity
+        locator: preamble
+        stance: asserts
+        excerpt: the Patriarchate of Antioch (Syrian Orthodox) (250,000)

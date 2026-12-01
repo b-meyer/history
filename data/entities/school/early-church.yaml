@@ -1,0 +1,413 @@
+id: early-church
+type: school
+names:
+  en: Early Church
+ids:
+  wikidata: Q51644
+claims:
+  - id: early-church.branch-of.christianity
+    predicate: branch-of
+    object: christianity
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text treats the early church as the Christian church professing Christ as divine and human.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-christianity-overview
+        note: The text describes the early Christian movement from Constantine to Augustine stabilizing its internal life and structure, so the early church is a phase of Christianity.
+    sources:
+      - key: eor-eastern-christianity
+        locator: preamble
+        stance: asserts
+        excerpt: The early church professed that Jesus Christ was not only divine but also human.
+      - key: eor-christianity-overview
+        locator: preamble
+        stance: asserts
+        excerpt: The century that began with Constantine and ended with Augustine also saw the stabilization of the internal life and structure of the Christian movement.
+  - id: early-church.closed
+    predicate: closed
+    when: 0451
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text marks Chalcedon in 451 as the point of the second major division but does not say the early church ended then.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-christianity-middle-east
+        note: The Oriental Orthodox separated in the fifth century over the Council of Chalcedon of 451, though the text does not call 451 the end of the early church.
+    sources:
+      - key: eor-eastern-christianity
+        locator: preamble
+        stance: asserts
+        excerpt: The second notable church division in the Christian East followed the Council of Chalcedon in 451.
+      - key: eor-christianity-middle-east
+        locator: preamble
+        stance: asserts
+        excerpt: These churches separated from other churches of the Roman Empire in the fifth century
+  - id: early-church.active-at.jerusalem
+    predicate: active-at
+    object: jerusalem
+    when: 00XX/03XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-eastern-christianity
+        note: The text only says that by the early fourth century Jerusalem was one of five church centers; it supports neither a first-century start nor a 451 end.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Christian communities are rooted in the first development of Christianity in Jerusalem; the 0451 end rests on the Chalcedon split, not stated for Jerusalem itself.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-origen
+        note: The text only names Alexander of Jerusalem as a bishop who let Origen preach at Caesarea; it says nothing about a church at Jerusalem from the 00XX period to 451.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: flagged
+        note: The texts root Christianity's birth in Jerusalem, name a bishop Alexander of Jerusalem in Origen's time (c. 215-231) and list Jerusalem as a center by the early fourth century, but none of the cited sections gives or implies the 0451 end date.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded A scholarly: Christianity's birth and first development were in Jerusalem, Alexander of Jerusalem was a bishop in Origen's time (3rd c.), and Jerusalem is a church center by the early fourth century."
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded B scholarly: Christianity was born in Jerusalem, Alexander was bishop of Jerusalem in Origen's day (third century), and by the early fourth century Jerusalem was one of five patriarchal centers, which covers both ends of 00XX/03XX, though the second century is not directly attested."
+    sources:
+      - key: eor-christianity-middle-east
+        locator: preamble
+        stance: asserts
+        excerpt: The origins of the Christian communities in the Middle East are rooted in the birth and first development of Christianity in the old cities of Jerusalem, Antioch, and Damascus.
+      - key: eor-origen
+        locator: preamble
+        stance: asserts
+        excerpt: he was permitted by Bishop Theoctistus and his colleague Alexander of Jerusalem to preach
+      - key: eor-eastern-christianity
+        locator: preamble
+        stance: asserts
+        excerpt: By the early fourth century, the centers were associated with the cities of Rome, Constantinople, Alexandria, Antioch, and Jerusalem.
+  - id: early-church.active-at.rome
+    predicate: active-at
+    object: rome
+    when: 00XX/0451
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-eastern-christianity
+        note: The text only places Rome among the centers by the early fourth century; the 00XX start and 451 end are not stated.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says the most powerful Christian center was at Rome from the beginning and the Chalcedon bishops in 451 acclaimed Leo, though it does not state 0451 as an end.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-papacy
+        note: The text places a Roman church with Clement I (c. 90) and an established monepiscopate by the mid-second century, with Rome primacy running through Leo I and Chalcedon (451); the 0451 end is a period convention, not stated.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text calls Rome the most powerful Christian center in Europe 'from the beginning', with a church there by the time of Paul's letter and Nero's persecution and still prominent at Chalcedon in 451 under Pope Leo; the 0451 end is a period boundary rather than an end of activity the text states.
+    sources:
+      - key: eor-christianity-western-europe
+        locator: preamble
+        stance: asserts
+        excerpt: 'the most powerful Christian center in Europe was, from the beginning, at the most powerful city in Europe: Rome.'
+      - key: eor-papacy
+        locator: preamble
+        stance: asserts
+        excerpt: it seems that by the middle of the second century monepiscopacy (the rule of one bishop) was well established
+      - key: eor-eastern-christianity
+        locator: preamble
+        stance: asserts
+        excerpt: By the early fourth century, the centers were associated with the cities of Rome, Constantinople, Alexandria, Antioch, and Jerusalem.
+  - id: early-church.active-at.alexandria
+    predicate: active-at
+    object: alexandria
+    when: 01XX/0451
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-christianity-western-europe
+        note: Alexandria is named as home of leading Christian thinkers of the second to fourth centuries (Clement, Origen, Athanasius, Cyril), but the 0451 end is not stated.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The catechetical school took shape late in the second century, which fits the 01XX start; the 451 end comes from the Chalcedon split in another section, not from the cited text.
+    sources:
+      - key: eor-coptic-church
+        locator: preamble
+        stance: asserts
+        excerpt: The catechetical school of Alexandria, which appears to have taken shape late in the second century, became a center of Christian scholarship under the leadership of some of the greatest church fathers.
+      - key: eor-christianity-western-europe
+        locator: preamble
+        stance: asserts
+        excerpt: many of the most notable leaders of Christian thought during the second, third, and fourth centuries were not located in Europe but either in Alexandria (Clement, Origen, Alexander, Athanasius, Cyril)
+  - id: early-church.active-at.carthage
+    predicate: active-at
+    object: carthage
+    when: 02XX/0258
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-eastern-christianity
+        note: The text names North Africa (Tertullian, Cyprian, Augustine) but never Carthage and gives no 451 end.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Cyprian, bishop of Carthage (d. 258), and North African practice are cited for the third century; the text states no 0451 end.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: flagged
+        note: The text supports a Carthaginian church in the 200s through Cyprian, bishop of Carthage (d. 258), and names Augustine (354-430) only for North Africa generally; nothing in the cited sections supports 451 as the end date.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Tertullian (c.160-c.225) and Cyprian, bishop of Carthage (d. 258), show a North African church active there; the sources give 258 as Cyprian's death, not as the end of the church, and Tertullian is tied to North Africa rather than Carthage by name.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Cyprian was bishop of Carthage and objected to Stephen I's (254-257) decisions before his death in 258, which supports third-century activity up to 258; 0258 marks Cyprian's death, not the end of the Carthaginian church (the text sets Augustine's North African church later).
+    sources:
+      - key: eor-papacy
+        locator: preamble
+        stance: asserts
+        excerpt: Although Cyprian, bishop of Carthage (d. 258), objected to Stephen's decisions, he was able to call Rome the "principal church"
+      - key: eor-eastern-christianity
+        locator: preamble
+        stance: asserts
+        excerpt: The teachings of Tertullian (c.160–c. 225), Cyprian (d. 258), and Augustine (354–430) reflect the theological issues of the growing church in North Africa.
+  - id: early-church.active-at.hippo
+    predicate: active-at
+    object: hippo
+    when: 0391/0430
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded A scholarly: Ordained priest at Hippo Regius in 391, became bishop ca. 396, and his life ended (430) when the Vandals besieged Hippo.'
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-augustine-hippo
+        note: Augustine came to Hippo and was ordained there in 391, became bishop in 395 and sole bishop of Hippo after Valerius died, and the source gives his life as 354-430, though it does not say outright that he died at Hippo.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: changed
+        source: eor-augustine-hippo
+        note: "Graded A scholarly: SEP says Augustine was ordained priest at Hippo Regius in 391, became bishop ca. 396, and his life ended (28 August 430) while the Vandals besieged Hippo, so both ends of 0391/0430 are stated, though they date Augustine's ministry there rather than the first Christian presence (Bishop Valerius already led the see before 391)."
+    sources:
+      - key: sep-augustine
+        locator: §1
+        stance: asserts
+        excerpt: In 391 he was, apparently against his will, ordained a priest in the diocese of the maritime city of Hippo Regius (modern Annaba/Bône in Algeria).
+      - key: sep-augustine
+        locator: §1
+        stance: asserts
+        excerpt: Augustine’s life ended when the Vandals besieged Hippo
+      - key: eor-augustine-hippo
+        locator: preamble
+        stance: asserts
+        excerpt: Valerius died the following year, leaving Augustine to rule as sole bishop of Hippo.
+      - key: eor-augustine-hippo
+        locator: preamble
+        stance: asserts
+        excerpt: AUGUSTINE OF HIPPO (354–430), Christian theologian and bishop.
+  - id: early-church.active-at.milan
+    predicate: active-at
+    object: milan
+    when: 0387
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: sep-augustine
+        note: He was baptized by Ambrose at Easter 387 after a winter near Milan, and the text places his son's baptism together with his own in Milan.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The source states that Augustine was baptized by Ambrose in Milan at Easter of 387.
+    sources:
+      - key: eor-augustine-hippo
+        locator: preamble
+        stance: asserts
+        excerpt: In Milan at Easter of 387, along with Adeodatus and Alypius, Augustine was baptized by Ambrose.
+      - key: sep-augustine
+        locator: §1
+        stance: asserts
+        excerpt: Augustine was baptized by Ambrose at Easter 387
+  - id: early-church.active-at.constantinople
+    predicate: active-at
+    object: constantinople
+    when: 0330/0451
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-eastern-christianity
+        note: The text gives the capital transfer as 324 and the patriarch's position as established in the late fourth century, not 330, and says nothing of a 451 end.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Constantine moved the capital to Constantinople in 330 and councils met there; the 0451 end is not stated.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says Constantine moved the capital to Byzantium, renamed Constantinople, in 330, and that its patriarchate was established in the late fourth century; eor-eastern-christianity dates the transfer to 324, so the 0330 start is slightly inconsistent across sources, and 0451 is a period boundary.
+    sources:
+      - key: eor-christianity-western-europe
+        locator: preamble
+        stance: asserts
+        excerpt: Constantine in 330 transferred the capital of his newly christianized empire from Rome to Byzantium, renamed Constantinople, or "New Rome."
+      - key: eor-eastern-christianity
+        locator: preamble
+        stance: asserts
+        excerpt: The position of the patriarch of Constantinople was established in the late fourth century
+  - id: early-church.active-at.ephesus
+    predicate: active-at
+    object: ephesus
+    when: 0052/0054
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Ephesus was Paul's center from late 52 for several years, and he wrote 1 Corinthians from there in 54 (the ministry ran past 54, but both ends are attested).
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Ephesus was Paul's mission center from late 52 through the next several years, and he wrote the answer letter from there before Pentecost 54, so 52-54 falls inside the attested span.
+    sources:
+      - key: eor-paul-apostle
+        locator: preamble
+        stance: asserts
+        excerpt: From the latter part of 52 ce through the next several years, Paul's center of missionary activities was Ephesus, the administrative and commercial hub of the province of Asia.
+      - key: eor-paul-apostle
+        locator: preamble
+        stance: asserts
+        excerpt: Paul wrote the so-called answer letter from Ephesus just prior to Pentecost in 54 ce
+  - id: early-church.active-at.thessalonica
+    predicate: active-at
+    object: thessalonica
+    when: 0049/0050
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Paul reached Thessalonica after leaving Philippi in 49, stayed several months, and the letters to the congregation date to spring 50.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-christianity-eastern-europe
+        note: The text says only that Scriptures indicate first-century Christianity at Thessalonica, with no 49 to 50 dates.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: After leaving Philippi in spring or summer 49, Paul founded the Thessalonian congregation over several months, and his letters of spring 50 addressed its crisis.
+    sources:
+      - key: eor-paul-apostle
+        locator: preamble
+        stance: asserts
+        excerpt: The Philippian mission came to an end in the spring or summer of 49
+      - key: eor-paul-apostle
+        locator: preamble
+        stance: asserts
+        excerpt: Paul and his traveling companions arrived in Thessalonica, where a rapidly expanding ministry was cut short after several months by riotous opposition from the local synagogue
+      - key: eor-paul-apostle
+        locator: preamble
+        stance: asserts
+        excerpt: the crisis addressed by Paul's first congregational letters composed in the spring of 50 ce
+      - key: eor-christianity-eastern-europe
+        locator: preamble
+        stance: asserts
+        excerpt: The Christian Scriptures indicate the first-century establishment of Christianity in cities, such as Philippi in Macedonia; Thessalonica, Veroia, and Nicopolis on the western coast of the Greek Peninsula
+  - id: early-church.active-at.corinth
+    predicate: active-at
+    object: corinth
+    when: 0050/009X
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: Paul began an 18-month Corinth ministry in winter (about 49/50) and the Corinthian letters follow, but nothing in the text supports a 009X end.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-papacy
+        note: The text supports only a Corinthian church around Clement I's letter (c. 90-99); nothing here supports a 0050 start.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-christianity-eastern-europe
+        note: The text says only that Scriptures indicate first-century Christianity at Corinth, with no 50 start or 90s end given.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Paul began an eighteen-month Corinthian ministry in the winter, and the Thessalonian letters of spring 50 came at its start; Clement I (c. 90-c. 99) wrote from Rome to the Corinthian church, which supports the 009X end.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        source: eor-papacy
+        note: Paul reached Corinth in the winter after the fall-49 Beroean ministry and wrote the Thessalonian letters (spring 50) at the start of his eighteen-month Corinthian ministry, and eor-papacy has Clement I (c. 90-c. 99) writing to the church of Corinth, so both ends are supported, though the start rests on a reconstructed chronology and the end on circa dates.
+    sources:
+      - key: eor-paul-apostle
+        locator: preamble
+        stance: asserts
+        excerpt: Paul came in the winter to Corinth, where he began a ministry of eighteen months with the most formative and troubled congregation in his career.
+      - key: eor-paul-apostle
+        locator: preamble
+        stance: asserts
+        excerpt: the Thessalonian letters, written at the beginning of the Corinthian ministry
+      - key: eor-papacy
+        locator: preamble
+        stance: asserts
+        excerpt: Clement I (c. 90–c. 99), for example, sent a letter from the church of Rome to the church of Corinth to settle a dispute over the removal of several church officials.
+      - key: eor-christianity-eastern-europe
+        locator: preamble
+        stance: asserts
+        excerpt: Athens in Attica; Patras, Corinth, and Sparta in the Peloponnese
