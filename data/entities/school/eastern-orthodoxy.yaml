@@ -88,3 +88,208 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: The Church of Russia, led by the metropolitan of Moscow, became autocephalous and independent from Constantinople in 1448.
+  - id: eastern-orthodoxy.active-at.constantinople-ottoman
+    predicate: active-at
+    object: constantinople
+    when: 1453/..
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-christianity-middle-east
+        note: The Orthodox family still includes the Patriarchate of Constantinople in Turkey; the 1453 start is not stated.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded A scholarly: Constantinople fell in 1453, Orthodox Christians were governed through its patriarchate under the millet system, and the ecumenical patriarchate of Constantinople (Istanbul) is still named in the post-WWII section.'
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The Ottomans took Constantinople in 1453 and governed all Orthodox under them through its patriarchate; the Middle East article lists the Patriarchate of Constantinople in Turkey as a present member of the Orthodox family, which supports the open end.
+    sources:
+      - key: eor-christianity-eastern-europe
+        locator: preamble
+        stance: asserts
+        excerpt: it required that all Orthodox Christians under Ottoman domination be governed through the patriarchate of Constantinople.
+      - key: eor-christianity-eastern-europe
+        locator: preamble
+        stance: asserts
+        excerpt: captured Constantinople and destroyed the last vestige of the Byzantine Empire in 1453
+      - key: eor-christianity-middle-east
+        locator: preamble
+        stance: asserts
+        excerpt: The Middle Eastern Orthodox family also includes the Patriarchate of Constantinople in Turkey.
+  - id: eastern-orthodoxy.active-at.moscow-patriarchate
+    predicate: active-at
+    object: moscow
+    when: 1589/..
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Constantinople established the Patriarchate of Moscow in 1589 and it is listed today, though the text notes it was abolished in 1721 and restored in 1917.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-christianity-eastern-europe
+        note: 'Graded A scholarly: The metropolitan of Moscow received the rank of patriarch in 1589, and the Moscow patriarchate appears as a current body in the post-WWII section.'
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: changed
+        source: eor-christianity-eastern-europe
+        note: 'Graded A scholarly: Constantinople established the Patriarchate of Moscow and all Rus in 1589, and the Eastern Europe article refers to the Moscow patriarchate as still active in the post-communist period.'
+    sources:
+      - key: eor-eastern-christianity
+        locator: preamble
+        stance: asserts
+        excerpt: In 1589 Constantinople established the Patriarchate of Moscow and all Rus and ranked it after the ancient patriarchates.
+      - key: eor-christianity-eastern-europe
+        locator: preamble
+        stance: asserts
+        excerpt: the metropolitan of Moscow was honored with the rank of patriarch in 1589.
+      - key: eor-christianity-eastern-europe
+        locator: preamble
+        stance: asserts
+        excerpt: stressful relations between the ecumenical patriarchate of Constantinople (Istanbul) and the Moscow patriarchate.
+  - id: eastern-orthodoxy.active-at.alexandria
+    predicate: active-at
+    object: alexandria
+    when: 04XX/..
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-eastern-christianity
+        note: The Patriarchate of Alexandria is listed among today's Orthodox churches, and a post-Chalcedon start is implied but not dated.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The Orthodox Patriarchate of Alexandria was set up in the fifth century by Chalcedon acceptors and is listed as a present-day church.
+    sources:
+      - key: eor-christianity-middle-east
+        locator: preamble
+        stance: asserts
+        excerpt: The Orthodox Patriarchates of Antioch, Jerusalem, and Alexandria were set up in the fifth century by Christians and clergy who accepted the ruling of the Council of Chalcedon.
+      - key: eor-eastern-christianity
+        locator: preamble
+        stance: asserts
+        excerpt: The Orthodox Church today is a communion of fourteen autocephalous churches and two autonomous churches.
+      - key: eor-eastern-christianity
+        locator: preamble
+        stance: asserts
+        excerpt: the Patriarchate of Alexandria (250,000)
+  - id: eastern-orthodoxy.active-at.antioch
+    predicate: active-at
+    object: antioch
+    when: 04XX/..
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-eastern-christianity
+        note: The Patriarchate of Antioch is listed among today's Orthodox churches, and a post-Chalcedon start is implied but not dated.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The Orthodox Patriarchate of Antioch was set up in the fifth century by Chalcedon acceptors and is listed as a present-day church.
+    sources:
+      - key: eor-christianity-middle-east
+        locator: preamble
+        stance: asserts
+        excerpt: The Orthodox Patriarchates of Antioch, Jerusalem, and Alexandria were set up in the fifth century by Christians and clergy who accepted the ruling of the Council of Chalcedon.
+      - key: eor-eastern-christianity
+        locator: preamble
+        stance: asserts
+        excerpt: The Orthodox Church today is a communion of fourteen autocephalous churches and two autonomous churches.
+      - key: eor-eastern-christianity
+        locator: preamble
+        stance: asserts
+        excerpt: the Patriarchate of Antioch (750,000)
+  - id: eastern-orthodoxy.active-at.jerusalem
+    predicate: active-at
+    object: jerusalem
+    when: 04XX/..
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-eastern-christianity
+        note: The Patriarchate of Jerusalem is listed among today's Orthodox churches, and a post-Chalcedon start is implied but not dated.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The Orthodox Patriarchate of Jerusalem was set up in the fifth century by Chalcedon acceptors and is listed as a present-day church.
+    sources:
+      - key: eor-christianity-middle-east
+        locator: preamble
+        stance: asserts
+        excerpt: The Orthodox Patriarchates of Antioch, Jerusalem, and Alexandria were set up in the fifth century by Christians and clergy who accepted the ruling of the Council of Chalcedon.
+      - key: eor-eastern-christianity
+        locator: preamble
+        stance: asserts
+        excerpt: The Orthodox Church today is a communion of fourteen autocephalous churches and two autonomous churches.
+      - key: eor-eastern-christianity
+        locator: preamble
+        stance: asserts
+        excerpt: the Patriarchate of Jerusalem (130,000)
+  - id: eastern-orthodoxy.active-at.novgorod
+    predicate: active-at
+    object: novgorod
+    when: 1100
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Orthodox monks from Novgorod founded Valamo in 1100, and Novgorod is named as a centre of Orthodox missionary establishment.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Orthodox monks from Novgorod founded Valamo in 1100, after Kievan missionary establishments in Novgorod, so Orthodoxy was there by 1100; the Valamo date itself rests on a traditional founding date.
+    sources:
+      - key: eor-christianity-eastern-europe
+        locator: preamble
+        stance: asserts
+        excerpt: Eastern Orthodoxy by Orthodox monks from Novgorod, who established the famous Monastery of Valamo in 1100.
+  - id: eastern-orthodoxy.active-at.mount-athos
+    predicate: active-at
+    object: mount-athos
+    when: 13XX/..
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Active monasteries date from the late Byzantine period and Palamas (1296-1359) was a monk of Athos, consistent with a 13XX start.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Mount Athos is described as containing active monasteries dating from the late Byzantine period, and Gregory Palamas (1296-1359) was a monk there, which attests Orthodox monastic life in the 1300s that continues today; the 13XX start is the earliest date these sections attest, not when the monasteries were founded.
+    sources:
+      - key: eor-eastern-christianity
+        locator: preamble
+        stance: asserts
+        excerpt: Mount Athos, known as the Holy Mountain, contains a number of active monasteries dating from the late Byzantine period.
+      - key: eor-eastern-christianity
+        locator: preamble
+        stance: asserts
+        excerpt: Gregory Palamas (1296–1359) a monk from Mount Athos and later archbishop of Thessaloniki

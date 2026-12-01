@@ -76,3 +76,104 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: many students of the celebrated school of Edessa became Nestorian partisans. When the emperor Zeno, in retaliation, closed it in 489, many of these Nestorian students left for Persia
+  - id: church-of-the-east.active-at.seleucia-ctesiphon-catholicate
+    predicate: active-at
+    object: seleucia-ctesiphon
+    when: 0410/0762
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-eastern-christianity
+        note: The catholicos at Seleucia-Ctesiphon dates from the early fourth century in the text, which gives neither 410 nor a 762 end.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The 410 synod made the Seleucia-Ctesiphon metropolitan a catholicos, and in 762 the catholicoi moved their see to Baghdad.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded B scholarly: The 410 synod made the metropolitan of Seleucia-Ctesiphon a catholicos and the catholicoi moved the see to Baghdad in 762, though eor-eastern-christianity dates the catholicate to the early fourth century, so the start is disputed between the two articles.'
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded B scholarly: The text says the 410 synod under Marutha made the metropolitan of Seleucia-Ctesiphon a catholicos and that in 762 the catholicoi moved their see to Baghdad, which gives both ends; eor-eastern-christianity instead puts the catholicate in the early fourth century, so the 410 start is not undisputed.'
+    sources:
+      - key: eor-nestorian-church
+        locator: preamble
+        stance: asserts
+        excerpt: At a synod convened in 410 by Marutha of Miya-farqin, who was sent by the emperor and the patriarch, the metropolitan of Seleucia-Ctesiphon was made a catholicos
+      - key: eor-nestorian-church
+        locator: preamble
+        stance: asserts
+        excerpt: in 762 their catholicoi moved their see to Baghdad, the Abbasid capital
+      - key: eor-eastern-christianity
+        locator: preamble
+        stance: asserts
+        excerpt: the bishops of the region were organized into an ecclesiastical structure under the leadership of a catholicos, the bishop of the Persian royal capital at Seleucia-Ctesiphon
+  - id: church-of-the-east.active-at.baghdad
+    predicate: active-at
+    object: baghdad
+    when: 0762/1258
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded A scholarly: The catholicoi moved to Baghdad in 762 and left after the Mongols took it in 1258.'
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded A scholarly: The see moved to Baghdad in 762 and the catholicoi left Baghdad after its fall to the Mongols in 1258.'
+    sources:
+      - key: eor-nestorian-church
+        locator: preamble
+        stance: asserts
+        excerpt: in 762 their catholicoi moved their see to Baghdad, the Abbasid capital
+      - key: eor-nestorian-church
+        locator: preamble
+        stance: asserts
+        excerpt: The Nestorian church generally prospered until the fall of Baghdad to the Mongols in 1258, when the widespread disruption in the Middle East drained its vitality.
+      - key: eor-nestorian-church
+        locator: preamble
+        stance: asserts
+        excerpt: The Nestorian catholicoi left Baghdad and settled in northern Iraq (Kurdistan) in the vicinity of Mosul and Alq̣osh.
+  - id: church-of-the-east.active-at.malabar
+    predicate: active-at
+    object: malabar
+    when: /1599
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-eastern-christianity
+        note: The text mentions missions in India but not the Malabar Coast, and gives no 1599 end or start date.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Nestorianism reached Malabar and the converts were reconverted to Rome from 1599, though many later returned.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Nestorianism reached Malabar (undated) and the converts were reconverted to Roman Catholicism from 1599, though the text adds that many later returned to Nestorianism.
+    sources:
+      - key: eor-nestorian-church
+        locator: preamble
+        stance: asserts
+        excerpt: Nestorianism also reached the coast of Malabar in South India and made converts among the Christians there.
+      - key: eor-nestorian-church
+        locator: preamble
+        stance: asserts
+        excerpt: From 1599 to 1663 they were reconverted to Roman Catholicism through the efforts of Jesuit missionaries.
+      - key: eor-eastern-christianity
+        locator: preamble
+        stance: asserts
+        excerpt: Missions were established for a period in Ceylon, India, Burma, Thailand, Indochina, and China.

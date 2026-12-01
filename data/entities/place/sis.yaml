@@ -1,0 +1,5 @@
+id: sis
+type: place
+names: { en: Sis }
+ids: { wikidata: 'Q926426' }
+coords: [35.81, 37.45]

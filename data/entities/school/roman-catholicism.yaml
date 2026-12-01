@@ -71,3 +71,156 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: Gregory XI (1370–1378) returned to Rome in 1377
+  - id: roman-catholicism.active-at.rome-late-antique-medieval
+    predicate: active-at
+    object: rome
+    when: 0366/1308
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-christianity-overview
+        note: The text says the bishop of Rome and the papacy set the tone of Western Christianity after the capital moved, but it gives neither 366 nor 1308, so neither end of the interval is supported.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text dates the doctrinal systematization of Roman primacy from Damasus I (366) and has Clement V move the papal residence to Avignon in 1308.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text dates the doctrinal systematization of Roman primacy from Damasus I (366-384) and says Clement V moved the papal residence to Avignon in 1308, which bounds 366 to 1308 as a period of Roman papal activity, though the church at Rome existed before 366.
+    sources:
+      - key: eor-papacy
+        locator: preamble
+        stance: asserts
+        excerpt: The critical period in the doctrinal systematization of Roman primacy took place in the years between Damasus I (366–384) and Leo I (440–461).
+      - key: eor-papacy
+        locator: preamble
+        stance: asserts
+        excerpt: In 1308, Clement V (1305–1314) moved the papal residence to Avignon
+      - key: eor-christianity-overview
+        locator: preamble
+        stance: asserts
+        excerpt: it was not principally the Christian emperor and the Christian empire, but the bishop of Rome and the papacy, that was to set the tone of the historical development of Christianity
+  - id: roman-catholicism.active-at.rome-continuing
+    predicate: active-at
+    object: rome
+    when: 1377/..
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-christianity-overview
+        note: The text says the see of Rome 'had, and has, preeminence', which supports the open end, but it says nothing about 1377 as a start.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Gregory XI returned to Rome in 1377, and the papacy is described in the present tense as the central governing institution of the Roman Catholic church.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says Gregory XI returned to Rome in 1377 and describes the papacy, led by the bishop of Rome, as the Catholic church's present governing institution, with Rome's see still preeminent.
+    sources:
+      - key: eor-papacy
+        locator: preamble
+        stance: asserts
+        excerpt: No sooner had Gregory XI (1370–1378) returned to Rome in 1377
+      - key: eor-papacy
+        locator: preamble
+        stance: asserts
+        excerpt: The papacy is the central governing institution of the Roman Catholic church under the leadership of the pope, the bishop of Rome.
+      - key: eor-christianity-overview
+        locator: preamble
+        stance: asserts
+        excerpt: Among these, the see of Rome had, and has, preeminence.
+  - id: roman-catholicism.active-at.avignon-schism
+    predicate: active-at
+    object: avignon
+    when: 1378/1417
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-christianity-western-europe
+        note: The text mentions a schism between two popes at Rome and Avignon and councils of 1409 and 1414-1417 but gives neither 1378 nor 1417 as the interval's ends.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Clement VII (1378-1394) went back to Avignon in 1378 and unity was restored under Martin V (1417), though the Avignon line's Benedict XIII persisted to 1423.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says the dissident cardinals elected Clement VII (1378-1394), who went back to Avignon, and that unity was restored with Martin V's election in 1417, though it also gives Benedict XIII of Avignon a reign to 1423.
+    sources:
+      - key: eor-papacy
+        locator: preamble
+        stance: asserts
+        excerpt: they rejected him and elected Clement VII (1378–1394), who went back to Avignon
+      - key: eor-papacy
+        locator: preamble
+        stance: asserts
+        excerpt: Unity was restored with the election of Martin V (1417–1431).
+      - key: eor-christianity-western-europe
+        locator: preamble
+        stance: asserts
+        excerpt: The spectacle of a schism between two popes, one at Rome and the other at Avignon
+  - id: roman-catholicism.active-at.constantinople-latin
+    predicate: active-at
+    object: constantinople
+    when: 1204/1261
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-eastern-christianity
+        note: The Fourth Crusade diverted to Constantinople in 1204 and installed a Latin patriarch, and the Byzantines recaptured the city in 1261.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The Fourth Crusade took Constantinople in 1204 and set up a Latin empire with a Latin patriarch, and the Byzantines returned in 1261.
+    sources:
+      - key: eor-christianity-eastern-europe
+        locator: preamble
+        stance: asserts
+        excerpt: The Venetians, at the head of the Fourth Crusade, established a Latin empire with a Latin patriarch in Constantinople.
+      - key: eor-christianity-eastern-europe
+        locator: preamble
+        stance: asserts
+        excerpt: The Byzantines set up their capital in Nicaea and were unable to return to Constantinople until 1261.
+      - key: eor-eastern-christianity
+        locator: preamble
+        stance: asserts
+        excerpt: While the Byzantines eventually recaptured the city in 1261 and the Latin patriarch of Constantinople was removed to Rome
+  - id: roman-catholicism.active-at.canterbury
+    predicate: active-at
+    object: canterbury
+    when: 1170
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded A scholarly: Thomas Becket, archbishop of Canterbury, defended papal claims against Henry II and was murdered in 1170.'
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded A scholarly: The text states that Thomas Becket, archbishop of Canterbury, defended papal universal claims against Henry II and was murdered in 1170.'
+    sources:
+      - key: eor-christianity-western-europe
+        locator: preamble
+        stance: asserts
+        excerpt: Thomas Becket, archbishop of Canterbury, defended those universal claims against the king of England, Henry II, and was murdered in 1170.

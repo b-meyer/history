@@ -1,0 +1,160 @@
+id: armenian-apostolic
+type: school
+names:
+  en: Armenian Apostolic Church
+ids:
+  wikidata: Q683724
+claims:
+  - id: armenian-apostolic.branch-of.oriental-orthodoxy
+    predicate: branch-of
+    object: oriental-orthodoxy
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The Church of Armenia (Armenian Apostolic) is listed among the Oriental Orthodox Churches.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-christianity-middle-east
+        note: The Oriental Orthodox family includes the Apostolic Armenian Church.
+    sources:
+      - key: eor-eastern-christianity
+        locator: preamble
+        stance: asserts
+        excerpt: 'The Oriental Orthodox Churches include: the Patriarchate of Alexandria (Coptic Orthodox) (3,900,000), the Patriarchate of Antioch (Syrian Orthodox) (250,000), the Church of Armenia (Armenian Apostolic; 6,000,000)'
+      - key: eor-christianity-middle-east
+        locator: preamble
+        stance: asserts
+        excerpt: It includes the Coptic Orthodox Church (at least 3,200,000 members), the Syrian Orthodox Church (177,000), and the Apostolic Armenian Church (540,000 in the Middle East).
+  - id: armenian-apostolic.opened
+    predicate: opened
+    when: 0314
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says Gregory was consecrated first catholicos in fall 314 and Armenia became a Christian state in 314.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded A scholarly: The text states that Armenia made Christianity its state religion in 314 and that Gregory was consecrated first catholicos of the Armenian church in the fall of 314.'
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The article states Armenia became the first Christian state in 314 and Gregory was consecrated first catholicos of the Armenian church at Caesarea in the fall of 314; 'founded' is an interpretation of these events, and the conversion date differs from the traditional 301.
+    sources:
+      - key: eor-armenian-church
+        locator: preamble
+        stance: asserts
+        excerpt: Gregory traveled to Caesarea (Cappadocia) in the fall of 314 and was consecrated by Metropolitan Leontius as the first catholicos, or chief bishop, of the Armenian church.
+      - key: eor-armenian-church
+        locator: preamble
+        stance: asserts
+        excerpt: Armenia became in 314 the first nation with Christianity as its established state religion.
+  - id: armenian-apostolic.active-at.cappadocia
+    predicate: active-at
+    object: cappadocia
+    when: 0314
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says Gregory was consecrated at Caesarea in Cappadocia in 314 and the church began as a province tied to the see of Caesarea; the church's own seat was in Armenia, so the presence is by connection.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says Gregory was consecrated first catholicos at Caesarea (Cappadocia) in 314 and that the church began as an eastern province of the see of Caesarea; it records an event there, not a seat of the church.
+    sources:
+      - key: eor-armenian-church
+        locator: preamble
+        stance: asserts
+        excerpt: Gregory traveled to Caesarea (Cappadocia) in the fall of 314 and was consecrated by Metropolitan Leontius as the first catholicos, or chief bishop, of the Armenian church.
+      - key: eor-armenian-church
+        locator: preamble
+        stance: asserts
+        excerpt: The Armenian church was originally formed as an eastern province connected with the see of Caesarea.
+  - id: armenian-apostolic.active-at.etchmiadzin
+    predicate: active-at
+    object: etchmiadzin
+    when: 0314~/0484
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Vagarshapat (Echmiadzin) became the catholicate after Gregory's return c. 314, and the see moved to Duin in 484.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: After his consecration (314) Gregory made Vagarshapat/Echmiadzin the catholicate, and the text says it moved to Duin in 484, though it also says the catholicate moved many times and does not state that it stayed at Echmiadzin without a break until then.
+    sources:
+      - key: eor-armenian-church
+        locator: preamble
+        stance: asserts
+        excerpt: he then proceeded to the royal city of Vagarshapat, which became the catholicate of the Armenian church. The city was renamed Echmiadzin
+      - key: eor-armenian-church
+        locator: preamble
+        stance: asserts
+        excerpt: In 484, it moved to Duin, where it remained until 901.
+  - id: armenian-apostolic.active-at.etchmiadzin-restored
+    predicate: active-at
+    object: etchmiadzin
+    when: 1441/..
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The see returned to Echmiadzin in 1441, and the catholicos residing there remains supreme head of the church.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The see returned to Echmiadzin in 1441, and the catholicos of all Armenians still resides there as supreme head.
+    sources:
+      - key: eor-armenian-church
+        locator: preamble
+        stance: asserts
+        excerpt: The see was returned to its original site at Echmiadzin in 1441.
+      - key: eor-armenian-church
+        locator: preamble
+        stance: asserts
+        excerpt: The catholicos of all Armenians, residing at Echmiadzin in Armenia, remains the supreme head of the Armenian church.
+  - id: armenian-apostolic.active-at.sis
+    predicate: active-at
+    object: sis
+    when: 1441/1918~
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The incumbent at Sis refused to comply with the 1441 return and the Cilician catholicate persisted there until its seat moved to Antelias after World War I.
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: From 1441 the incumbent at Sis refused to move and the Cilician catholicate stayed independent there until its seat moved to Antelias 'following World War I'; the text gives no exact year, so the circa-1918 end is only loosely supported.
+    sources:
+      - key: eor-armenian-church
+        locator: preamble
+        stance: asserts
+        excerpt: the incumbent of the see (in the city of Sis) refused to comply. The Cilician catholicate has retained its independent existence.
+      - key: eor-armenian-church
+        locator: preamble
+        stance: asserts
+        excerpt: Following World War I, its seat was moved from Sis to Antelias, Lebanon.

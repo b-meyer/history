@@ -1,0 +1,5 @@
+id: mount-athos
+type: place
+names: { en: Mount Athos }
+ids: { wikidata: 'Q130321' }
+coords: [24.33, 40.16]

@@ -105,3 +105,83 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: The see was returned to its original site at Echmiadzin in 1441.
+  - id: oriental-orthodoxy.splits-from.early-church
+    predicate: splits-from
+    object: early-church
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-eastern-christianity
+        note: "Graded A scholarly: Churches in Egypt, Syria and Armenia rejected Chalcedon's statement in the decades after 451."
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded A scholarly: These churches separated from other churches of the Roman Empire in the fifth century by refusing Chalcedon.'
+    sources:
+      - key: eor-christianity-middle-east
+        locator: preamble
+        stance: asserts
+        excerpt: These churches separated from other churches of the Roman Empire in the fifth century
+      - key: eor-eastern-christianity
+        locator: preamble
+        stance: asserts
+        excerpt: in the decades following Chalcedon, portions of the church in Egypt and in Syria as well as the church in Armenia rejected the statement of the council.
+  - id: oriental-orthodoxy.active-at.alexandria-anti-chalcedonian
+    predicate: active-at
+    object: alexandria
+    when: 0457/0537
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-coptic-church
+        note: Anti-Chalcedonian patriarchs ran from Timothy Aelurus (457) to Theodosius, who went into exile in 537.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Proterius was lynched in 457 and Timothy Ailuros was then consecrated by anti-Chalcedonians; Theodosius was ordered to Constantinople at the end of 537.
+    sources:
+      - key: eor-monophysitism
+        locator: preamble
+        stance: asserts
+        excerpt: Another former presbyter of Cyril, Timothy Ailuros (d. 477), was consecrated bishop by the anti-Chalcedonians.
+      - key: eor-monophysitism
+        locator: preamble
+        stance: asserts
+        excerpt: Though their patriarch, Theodosius, was ordered to Constantinople at the end of 537
+      - key: eor-coptic-church
+        locator: preamble
+        stance: asserts
+        excerpt: Timothy Aelurus ("the Cat") spent much of his tenure (457–477) in exile
+  - id: oriental-orthodoxy.active-at.antioch-severus
+    predicate: active-at
+    object: antioch
+    when: 0512-11/0518
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded A scholarly: Severus became patriarch of Antioch in November 512 and ruled six years until Justin I's accession in 518."
+      - on: 2026-12-01
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded A scholarly: Severus, the Monophysite spokesman, became patriarch of Antioch in November 512, ruled six years, and was exiled after Anastasius died in July 518.'
+    sources:
+      - key: eor-monophysitism
+        locator: preamble
+        stance: asserts
+        excerpt: The Monophysites found a spokesman in Severus, a monk from a noble ecclesiastical family in Pisidia who in November 512 was promoted to be patriarch of Antioch.
+      - key: eor-monophysitism
+        locator: preamble
+        stance: asserts
+        excerpt: During his six years of rule he evolved a theology based almost entirely on Cyril's teachings.

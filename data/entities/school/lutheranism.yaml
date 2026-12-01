@@ -85,3 +85,28 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: divided between Anglican, Lutheran, and Reformed or Calvinist forms of Christianity
+  - id: lutheranism.opened
+    predicate: opened
+    when: 1517-10-31
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text dates the start of the Reformation to Luther's Ninety-five Theses of October 31, 1517, though it does not say Lutheranism was founded then.
+      - on: 2026-12-01
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-luther-martin
+        note: The text dates the Ninety-five Theses to October 31, 1517 and says they catapulted Luther into the limelight, though it does not itself call that the founding of Lutheranism and notes the door-nailing is questioned.
+    sources:
+      - key: eor-reformation
+        locator: preamble
+        stance: asserts
+        excerpt: The Reformation originated in a controversy over indulgences precipitated by Martin Luther's Ninety-five Theses of October 31, 1517.
+      - key: eor-luther-martin
+        locator: preamble
+        stance: asserts
+        excerpt: The Ninety-five Theses of October 31, 1517
