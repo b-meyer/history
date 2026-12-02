@@ -12,15 +12,17 @@ The Syrian Orthodox Church is one of the [[oriental-orthodoxy|Oriental Orthodox]
 
 ## Rejection of Chalcedon
 
-It is one of the churches that rejected the Council of Chalcedon in 451, a dispute told on the [[oriental-orthodoxy|Oriental Orthodox]] page. [@eor-eastern-christianity, preamble] Those who rejected the council also repudiated the Monophysitism of Eutyches, though they were later accused of the heresy of Monophysitism, the name, from words meaning "one nature", that the Encyclopedia of Religion's article on Monophysitism gives these churches. [@eor-eastern-christianity, preamble] [@eor-monophysitism, preamble]
+It grew from the part of the church in Syria that rejected the Council of Chalcedon of 451 in the decades after it, a dispute told on the [[oriental-orthodoxy|Oriental Orthodox]] page. [@eor-eastern-christianity, preamble] Those who rejected the council also repudiated the Monophysitism of Eutyches, though they were later accused of that heresy, and other traditions know them as the Monophysite churches, from a word meaning "one nature". [@eor-eastern-christianity, preamble] [@eor-monophysitism, preamble]
 
 ## Severus at Antioch
 
+In November 512 Severus, a monk from Pisidia who spoke for the opponents of Chalcedon, became patriarch of [[antioch]], and in his six years there he built a theology drawn almost wholly from Cyril. [@eor-monophysitism, preamble]
+
 ## A Separate Hierarchy
 
-The start of the church can be put in the fifth century, at the ordinations of 529/30, or at Jacob Baradai's missions from 542, which the Encyclopedia of Religion says set the church on a permanent footing, so the date depends on what is counted as the start. [@eor-monophysitism, preamble] [@eor-christianity-middle-east, preamble]
+The Encyclopedia of Religion's article on Christianity in the Middle East puts the separation in the fifth century, [@eor-christianity-middle-east, preamble] while its article on Monophysitism says the schism may be dated from the ordinations of 529/30 and that Jacob Baradai's missions from 542 set the church on a permanent footing, so the date depends on what is counted as the start. [@eor-monophysitism, preamble]
 
-The same article credits the lasting church to Jacob Baradai, whom the patriarch Theodosius had consecrated bishop of [[edessa]]. [@eor-monophysitism, preamble] From 542 until his death in 578 Jacob travelled back and forth from the Bosporus to the Persian frontier, founding congregations and ordaining a hierarchy for them. [@eor-monophysitism, preamble] His contemporary John of Ephesus counted twenty-seven metropolitans and 100,000 clergy, a figure the article says may be exaggerated, though it holds that the missions put the church on a permanent footing. [@eor-monophysitism, preamble] The Syrian church took the name Jacobites after him and kept it. [@eor-monophysitism, preamble]
+The Monophysitism article credits the lasting church to Jacob Baradai, whom the patriarch Theodosius had consecrated bishop of [[edessa]]. [@eor-monophysitism, preamble] From 542 until his death in 578 Jacob travelled back and forth from the Bosporus to the Persian frontier, founding congregations and ordaining a hierarchy for them. [@eor-monophysitism, preamble] His contemporary John of Ephesus counted twenty-seven metropolitans and 100,000 clergy, a figure the article says may be exaggerated, though it holds that the missions put the church on a permanent footing. [@eor-monophysitism, preamble] The Syrian church took the name Jacobites after him and kept it. [@eor-monophysitism, preamble]
 
 ## Under Arab Rule
 

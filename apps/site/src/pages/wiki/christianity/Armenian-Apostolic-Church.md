@@ -26,7 +26,7 @@ Persia pressed the Armenians to break their ties with the Greeks, and Yazkert II
 
 ## Chalcedon
 
-The church in Armenia was among those that rejected the statement of Chalcedon, as told under [[oriental-orthodoxy|Oriental Orthodoxy]], and the Middle East article dates its separation to the start of the sixth century. [@eor-christianity-middle-east, preamble] The article on the Armenian church says the party against Chalcedon prevailed at a council in 607, but that the church stayed divided over the natures of Christ until the fourteenth century. [@eor-armenian-church, preamble] Since then the church has held that "one is the nature of the Word of God incarnate." [@eor-armenian-church, preamble] It accepts the first three councils, Nicaea, Constantinople and Ephesus, and does not accept Chalcedon. [@eor-armenian-church, preamble]
+The church in Armenia was among those that rejected the statement of Chalcedon, as told under [[oriental-orthodoxy|Oriental Orthodoxy]], and the Middle East article dates its separation to the start of the sixth century. [@eor-christianity-middle-east, preamble] The article on the Armenian church says the party against Chalcedon prevailed at a council in 607, but that ambivalence over the natures of Christ lasted in the church until the fourteenth century. [@eor-armenian-church, preamble] Since then the church has held that "one is the nature of the Word of God incarnate." [@eor-armenian-church, preamble] It accepts the first three councils, Nicaea, Constantinople and Ephesus, and does not accept Chalcedon. [@eor-armenian-church, preamble]
 
 ## The Seats of the Catholicos
 
