@@ -1,0 +1,12 @@
+- key: eor-eastern-christianity
+  locator: preamble
+  excerpt: 'the Patriarchate of Antioch (Syrian Orthodox)'
+  passage: abc7d06e4e2fc315
+- key: eor-christianity-middle-east
+  locator: preamble
+  excerpt: 'It includes the Coptic Orthodox Church (at least 3,200,000 members), the Syrian Orthodox Church'
+  passage: afbba6bf8d3b7f7a
+- key: eor-monophysitism
+  locator: preamble
+  excerpt: 'known to other traditions as the Monophysite churches'
+  passage: d47316158bbac286

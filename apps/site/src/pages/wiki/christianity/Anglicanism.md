@@ -1,0 +1,38 @@
+---
+title: 'Anglicanism'
+description: "The Church of England from Henry VIII's break with Rome to the Elizabethan settlement of 1559."
+group: 'Western Churches'
+order: 110
+audited: '2026-12-02'
+entity: anglicanism
+---
+
+# Anglicanism
+
+Anglicanism, or the Anglican Communion, is a federation of national and regional churches in full communion with one another through the archbishop of [[canterbury|Canterbury]]. [@eor-anglicanism, preamble] Their shared doctrine, polity and liturgy go back to the English Reformation of the sixteenth century, and although they are often counted as Protestant they also claim a Catholic inheritance from the undivided early church. [@eor-anglicanism, preamble] After the Reformation the mostly Protestant north of Europe was split between Anglican, Lutheran and [[reformed|Reformed]] forms of Christianity. [@eor-christianity-overview, preamble]
+
+## The Break With Rome
+
+England went through a period of lively agitation against the Roman Catholic Church in the 1520s, fed by anticlericalism, the Lollard heresy and Erasmian humanism as well as by events on the continent. [@eor-reformation, preamble] Henry VIII had himself defended the traditional Catholic teaching on the sacraments, and Pope Leo X gave him the title "Defender of the Faith" for it. [@eor-reformation, preamble] When Henry failed to obtain a papal annulment of his marriage to Catherine of Aragon, he turned to Parliament on the advice of Thomas Cromwell. [@eor-reformation, preamble] The Act in Restraint of Appeals to Rome, passed by Parliament in 1533, kept the case of the king's "divorce" in England, and with it Henry broke with the papal church of [[roman-catholicism|Roman Catholicism]]. [@eor-reformation, preamble] [@eor-christianity-western-europe, preamble] In 1534 he took the title "supreme head in earth of the Church of England." [@eor-anglicanism, preamble]
+
+The Six Articles of 1539 set out the doctrine of Henry's church, and they were Catholic in orientation, upholding transubstantiation and clerical celibacy. [@eor-reformation, preamble] Under his son Edward VI the regency council leaned toward Protestantism, and The Book of Common Prayer, prepared under Archbishop Thomas Cranmer, was issued in 1549, with a revision three years later. [@eor-reformation, preamble] The first book took a Lutheran view of Communion and the revision a Zwinglian one. [@eor-reformation, preamble]
+
+The Encyclopedia of Religion gives Cranmer's years as archbishop of Canterbury as 1533 to 1556. [@eor-anglicanism, preamble] Whether those years mark an Anglican presence at Canterbury is uncertain, because they are the dates of his office, and the same article says that Mary I, who reigned from 1553 to 1558, restored papal authority and had Cranmer burned as a heretic. [@eor-anglicanism, preamble] Mary tried to restore Catholicism and in the end persecuted all avowed Protestants, and John Foxe's Book of Martyrs, written after her reign, helped make Catholicism impossible in England. [@eor-reformation, preamble]
+
+## The Elizabethan Settlement
+
+Elizabeth I succeeded her half sister in 1558 and wanted only a limited return to Protestantism, beginning with the royal supremacy. [@eor-reformation, preamble] The Parliament that met in 1559 pushed further, and Elizabeth accepted a settlement that restored religion as it had stood at the end of Edward's reign. [@eor-reformation, preamble] Under the 1559 Act of Supremacy the monarch became "supreme governor" of the church in place of Henry's supreme head. [@eor-anglicanism, preamble] The article on Anglicanism calls Elizabeth's settlement "the foundation of Anglicanism," so it dates the church's settled form to 1559, a generation after Henry's break of 1533 and 1534. [@eor-anglicanism, preamble]
+
+Elizabeth set herself against papal authority and against calls for a presbyterian church government that would do away with the royal supremacy, the bishops and the liturgy. [@eor-anglicanism, preamble] The see of Canterbury was vacant at her accession, and she chose Matthew Parker, a moderate reformer who admired Cranmer, as archbishop. [@eor-anglicanism, preamble] Parker received consecration on December 17, 1559, at the hands of two bishops who served under Henry and two who served under Edward, because Elizabeth was careful to maintain the episcopal succession. [@eor-anglicanism, preamble] Most of Mary's bishops lost their sees for refusing the settlement. [@eor-anglicanism, preamble]
+
+The 1559 prayer book set language from the 1549 and 1552 editions side by side in the Communion service, leaving it uncertain whether Christ was bodily present in the bread and wine. [@eor-reformation, preamble] In 1563 Convocation adopted the Thirty-nine Articles, revised from Cranmer's Forty-two Articles of 1551, and the article on Anglicanism dates Parliament's approval of them to 1571. [@eor-reformation, preamble] [@eor-anglicanism, preamble] They are the only official confessional statement of Anglicanism, marking differences from Roman Catholicism and Anabaptism and a qualified agreement with Lutheran and Reformed positions. [@eor-anglicanism, preamble] The prayer book, the retained succession of bishops and the Thirty-nine Articles together defined a settlement that avoided placing the Church of England unambiguously in any one confessional camp. [@eor-christianity-western-europe, preamble] The effort to hold the tensions between its Protestant and Catholic elements together in a comprehensive middle way (via media) is characteristic of Anglicanism, and Elizabeth's long reign ensured that the tradition survived. [@eor-anglicanism, preamble]
+
+## Theology and Church Government
+
+Anglicanism has had no dominant theologian on the scale of Thomas Aquinas, Martin Luther or John Calvin. [@eor-anglicanism, preamble] Richard Hooker, who lived from 1554 to 1600, wrote Of the Laws of Ecclesiastical Polity, which appeals to scripture, church tradition, reason and experience. [@eor-anglicanism, preamble] Hooker wrote it against the separatists and presented Anglicanism as the perfect middle way, drawing on natural law and the early church. [@eor-reformation, preamble]
+
+Anglican polity is episcopal and keeps the three orders of bishops, priests and deacons. [@eor-anglicanism, preamble] The settlement treats the canonical scriptures as the final judge of doctrine, values the traditions of the ancient church and the Church Fathers where they do not contradict scripture, and accepts what the first four ecumenical councils decided about the Trinity and the Incarnation. [@eor-anglicanism, preamble]
+
+## Puritanism
+
+The settlement of 1559 soon drew opposition from those who thought it kept too many traces of Catholicism, and they wanted a "pure" church, from which they came to be called Puritans. [@eor-reformation, preamble] Clerical vestments and the rule of bishops became points of dispute. [@eor-reformation, preamble] By the 1580s some Puritans had given up on changing the church from within, and Robert Browne argued for separate congregations in A Treatise of Reformation without Tarrying for Any. [@eor-reformation, preamble] The rise of Puritanism brought Reformed patterns of church life and theology into a contest for control within Anglicanism. [@eor-christianity-western-europe, preamble] Separatists in England formed groups that became the Congregationalist, Baptist and Quaker traditions. [@eor-reformation, preamble] The Puritans remained a major force in English history until the second half of the seventeenth century, and during the Commonwealth, from 1645 to 1660, the prayer book was banned in public and private use. [@eor-reformation, preamble] [@eor-anglicanism, preamble]

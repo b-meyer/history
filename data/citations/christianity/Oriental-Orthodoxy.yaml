@@ -1,0 +1,20 @@
+- key: eor-christianity-middle-east
+  locator: preamble
+  excerpt: 'the Eastern churches have been divided into four great families'
+  passage: 21a958f410f74764
+- key: eor-monophysitism
+  locator: preamble
+  excerpt: 'is the name given to the rift that gradually developed in Eastern Christendom after the Council of Chalcedon in 451'
+  passage: 8963feb92ac10e91
+- key: eor-eastern-christianity
+  locator: preamble
+  excerpt: 'Today, these churches use the title "Oriental Orthodox Churches."'
+  passage: abc7d06e4e2fc315
+- key: eor-coptic-church
+  locator: preamble
+  excerpt: 'the miaphysite ("one nature") interpretation'
+  passage: c880182ad746978f
+- key: eor-armenian-church
+  locator: preamble
+  excerpt: 'The see was returned to its original site at Echmiadzin in 1441.'
+  passage: 5a5732788ee062ff

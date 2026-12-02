@@ -1,0 +1,32 @@
+- key: eor-christianity-overview
+  locator: preamble
+  excerpt: 'Paul was also responsible for the transformation of Christianity from a Jewish sect to a Gentile movement by the end of the first century'
+  passage: 3c1afafee91b2db3
+- key: eor-eastern-christianity
+  locator: preamble
+  excerpt: 'These issues led to serious and unresolved divisions primarily within Eastern Christianity following the Council of Ephesus in 431 and the Council of Chalcedon in 451'
+  passage: c51919355faf21bc
+- key: eor-christianity-middle-east
+  locator: preamble
+  excerpt: 'These churches separated from other churches of the Roman Empire in the fifth century'
+  passage: afbba6bf8d3b7f7a
+- key: eor-christianity-eastern-europe
+  locator: preamble
+  excerpt: 'it is traditionally marked by the mutual excommunications of Patriarch Michael Cerularios (c. 1000–1059) and Cardinal Humbert (c. 1000–1061) in 1054 and considered completed by the capture of Constantinople in 1204 by the Crusaders'
+  passage: 45a8687bdf14cc91
+- key: eor-lutheranism
+  locator: preamble
+  excerpt: 'German princes interested in liberating themselves from the domination of Rome established Lutheranism in their own territories'
+  passage: 09cfed430a5e9849
+- key: eor-papacy
+  locator: preamble
+  excerpt: 'Luther, Calvin, and Zwingli eventually repudiated all papal claims'
+  passage: 7d562738f73f6b22
+- key: eor-christianity-western-europe
+  locator: preamble
+  excerpt: 'the break with Rome occasioned by the divorce of Henry VIII'
+  passage: 24d97e8e941b115c
+- key: eor-reformation
+  locator: preamble
+  excerpt: 'The king had broken with the papal church.'
+  passage: 79b49647c8fd0d27

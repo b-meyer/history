@@ -1,0 +1,12 @@
+- key: eor-eastern-christianity
+  locator: preamble
+  excerpt: 'The Oriental Orthodox Churches include: the Patriarchate of Alexandria (Coptic Orthodox) (3,900,000), the Patriarchate of Antioch (Syrian Orthodox) (250,000), the Church of Armenia (Armenian Apostolic; 6,000,000)'
+  passage: abc7d06e4e2fc315
+- key: eor-armenian-church
+  locator: preamble
+  excerpt: 'According to legend, the apostles Thaddeus and Bartholomew were the original evangelizers of Armenia.'
+  passage: 200f959a20573c05
+- key: eor-christianity-middle-east
+  locator: preamble
+  excerpt: 'the beginning of the sixth century for the Armenian Church'
+  passage: afbba6bf8d3b7f7a

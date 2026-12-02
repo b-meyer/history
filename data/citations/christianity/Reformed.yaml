@@ -1,0 +1,20 @@
+- key: eor-christianity-overview
+  locator: preamble
+  excerpt: 'a predominantly Protestant north, with the latter in turn divided between Anglican, Lutheran, and Reformed or Calvinist forms of Christianity'
+  passage: b262a25d38878c60
+- key: eor-christianity-western-europe
+  locator: preamble
+  excerpt: 'The Calvinist tradition—or, as it has often preferred to identify itself, the Reformed tradition'
+  passage: bf3784c28ea33da1
+- key: eor-papacy
+  locator: preamble
+  excerpt: 'What began in the Reformation as a movement to restore genuine apostolic integrity to the church of Rome ended with the creation of a separate church.'
+  passage: 7d562738f73f6b22
+- key: eor-reformation
+  locator: preamble
+  excerpt: 'The major division within the ranks of the reformers is associated with the Swiss reformer Huldrych (Ulrich) Zwingli, of Zurich.'
+  passage: 3e88e42625596d72
+- key: eor-calvin-john
+  locator: preamble
+  excerpt: 'in early 1536 Calvin published at Basel the first edition of his epochal Institutes of the Christian Religion'
+  passage: 88e511117ad642ab

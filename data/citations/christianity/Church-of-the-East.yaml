@@ -1,0 +1,12 @@
+- key: eor-nestorian-church
+  locator: preamble
+  excerpt: 'lying east of the former Byzantine empire comprising modern-day Iraq, Persia, and the southeastern part of Turkey'
+  passage: 7ec549f6164d2ed2
+- key: eor-eastern-christianity
+  locator: preamble
+  excerpt: 'more properly known as the Assyrian Church or the Church of the East'
+  passage: d10ce77a18f93d15
+- key: eor-christianity-middle-east
+  locator: preamble
+  excerpt: 'also forms part of the Oriental Orthodox family'
+  passage: 18ab4fb89a5fe340

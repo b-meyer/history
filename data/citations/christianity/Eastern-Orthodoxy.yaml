@@ -1,0 +1,16 @@
+- key: eor-christianity-eastern-europe
+  locator: preamble
+  excerpt: 'schism between the Western (eventually Roman Catholic) Church and the Eastern (eventually Eastern or Orthodox) Church'
+  passage: 7b328bbecc7ce7f8
+- key: eor-eastern-christianity
+  locator: preamble
+  excerpt: 'a council of bishops met at Chalcedon, near Constantinople, in 451'
+  passage: f361b0ccf0116285
+- key: eor-christianity-middle-east
+  locator: preamble
+  excerpt: 'The Orthodox Patriarchates of Antioch, Jerusalem, and Alexandria were set up in the fifth century by Christians and clergy who accepted the ruling of the Council of Chalcedon.'
+  passage: b63354dca12c5fc9
+- key: eor-christianity-overview
+  locator: preamble
+  excerpt: 'from the creation of Constantinople as "New Rome" in 330 ce to its fall to the armies of the Turkish sultan Mehmed II'
+  passage: eb7c4ff0d48adb54
