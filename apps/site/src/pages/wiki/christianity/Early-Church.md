@@ -3,6 +3,7 @@ title: 'The Early Church'
 description: "The undivided church from Paul's missions to the Council of Chalcedon in 451, with its centres at Jerusalem, Rome, Alexandria and Constantinople."
 group: 'The Early Church'
 order: 10
+audited: '2026-12-02'
 entity: early-church
 ---
 
@@ -20,7 +21,7 @@ From late 52 Paul made [[ephesus]], the administrative and commercial centre of 
 
 ## Rome
 
-The Encyclopedia of Religion's article on Christianity in Western Europe calls Rome the most powerful Christian centre in Europe from the beginning. [@eor-christianity-western-europe, preamble] One tradition has Peter found the Roman church around 42, though critics of that tradition point out that Paul's letter to Rome, written fifteen years later, never mentions him. [@eor-christianity-western-europe, preamble] The church was prominent enough for Nero to persecute it, and Peter and Paul were said to have died as martyrs in that persecution. [@eor-christianity-western-europe, preamble] After the capture of Jerusalem in 70 and its decline as the mother city of Christianity, the Roman church became the first of the Christian centres of the Mediterranean world. [@eor-christianity-western-europe, preamble] The overview gives Jerusalem a unique place as the church that could claim all twelve apostles as its shepherds, and Rome a special one as "the apostolic see". [@eor-christianity-overview, preamble]
+The Encyclopedia of Religion's article on Christianity in Western Europe calls Rome the most powerful Christian centre in Europe from the beginning. [@eor-christianity-western-europe, preamble] One tradition has Peter found the Roman church around 42, though the article notes that critics of the tradition have often pointed out that Paul's letter to Rome, written fifteen years later, never mentions Peter. [@eor-christianity-western-europe, preamble] The church was prominent enough for Nero to persecute it, and Peter and Paul were said to have died as martyrs in that persecution. [@eor-christianity-western-europe, preamble] After the capture of Jerusalem in 70 and its decline as the mother city of Christianity, the Roman church became the first of the Christian centres of the Mediterranean world. [@eor-christianity-western-europe, preamble] The overview gives Jerusalem a unique place as the church that could claim all twelve apostles as its shepherds, and Rome a special one as "the apostolic see". [@eor-christianity-overview, preamble]
 
 The structure of the earliest Roman church is not known, but the article on the papacy judges that rule by a single bishop seems to have been well established there by the middle of the second century. [@eor-papacy, preamble] Its bishops took part in the affairs of other churches. [@eor-papacy, preamble] Clement I (c. 90 to c. 99) wrote on behalf of the Roman church to the Corinthians, who were quarrelling over the removal of some of their officials. [@eor-papacy, preamble]
 

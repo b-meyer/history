@@ -3,6 +3,7 @@ title: 'Syrian Orthodox Church'
 description: 'The non-Chalcedonian church of Syria, organized by Jacob Baradai from 542 and called Jacobite after him.'
 group: 'Eastern Churches'
 order: 60
+audited: '2026-12-02'
 entity: syrian-orthodoxy
 ---
 
@@ -20,7 +21,7 @@ In November 512 Severus, a monk from Pisidia who spoke for the opponents of Chal
 
 ## A Separate Hierarchy
 
-The Encyclopedia of Religion's article on Christianity in the Middle East puts the separation in the fifth century, [@eor-christianity-middle-east, preamble] while its article on Monophysitism says the schism may be dated from the ordinations of 529/30 and that Jacob Baradai's missions from 542 set the church on a permanent footing, so the date depends on what is counted as the start. [@eor-monophysitism, preamble]
+The Encyclopedia of Religion's article on Christianity in the Middle East puts the separation in the fifth century. [@eor-christianity-middle-east, preamble] The encyclopedia's article on Monophysitism says the schism may be dated from the ordinations of 529/30 and that Jacob Baradai's missions from 542 set the church on a permanent footing, so the date depends on what is counted as the start. [@eor-christianity-middle-east, preamble] [@eor-monophysitism, preamble]
 
 The Monophysitism article credits the lasting church to Jacob Baradai, whom the patriarch Theodosius had consecrated bishop of [[edessa]]. [@eor-monophysitism, preamble] From 542 until his death in 578 Jacob travelled back and forth from the Bosporus to the Persian frontier, founding congregations and ordaining a hierarchy for them. [@eor-monophysitism, preamble] His contemporary John of Ephesus counted twenty-seven metropolitans and 100,000 clergy, a figure the article says may be exaggerated, though it holds that the missions put the church on a permanent footing. [@eor-monophysitism, preamble] The Syrian church took the name Jacobites after him and kept it. [@eor-monophysitism, preamble]
 

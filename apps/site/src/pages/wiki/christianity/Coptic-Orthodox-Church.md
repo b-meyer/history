@@ -3,6 +3,7 @@ title: 'Coptic Orthodox Church'
 description: 'The church of Egypt, from the catechetical school of Alexandria through the break at Chalcedon and life under Arab rule.'
 group: 'Eastern Churches'
 order: 40
+audited: '2026-12-02'
 entity: coptic-orthodoxy
 ---
 

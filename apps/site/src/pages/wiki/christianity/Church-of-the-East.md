@@ -3,6 +3,7 @@ title: 'Church of the East'
 description: 'The church of the Persian empire, organized at Seleucia-Ctesiphon in 410 and seated at Baghdad from 762 to 1258.'
 group: 'Eastern Churches'
 order: 70
+audited: '2026-12-02'
 entity: church-of-the-east
 ---
 

@@ -3,6 +3,7 @@ title: 'Eastern Orthodoxy'
 description: 'The Chalcedonian churches of the East, from the old patriarchates and Constantinople to Kiev, Moscow and Mount Athos.'
 group: 'Eastern Churches'
 order: 20
+audited: '2026-12-02'
 entity: eastern-orthodoxy
 ---
 

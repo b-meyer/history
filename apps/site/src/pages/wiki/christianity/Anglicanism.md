@@ -3,6 +3,7 @@ title: 'Anglicanism'
 description: "The Church of England from Henry VIII's break with Rome to the Elizabethan settlement of 1559."
 group: 'Western Churches'
 order: 110
+audited: '2026-12-02'
 entity: anglicanism
 ---
 

@@ -3,6 +3,7 @@ title: 'Reformed Christianity'
 description: 'The Protestant tradition shaped by Zwingli at Zurich and Calvin at Geneva.'
 group: 'Western Churches'
 order: 100
+audited: '2026-12-02'
 entity: reformed
 ---
 

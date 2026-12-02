@@ -3,6 +3,7 @@ title: 'Roman Catholicism'
 description: 'The Latin church under the bishop of Rome, from the late antique papacy through Avignon and the Great Schism to the Catholic Reformation.'
 group: 'Western Churches'
 order: 80
+audited: '2026-12-02'
 entity: roman-catholicism
 ---
 

@@ -3,6 +3,7 @@ title: 'Lutheranism'
 description: "The church that grew from Martin Luther's protest of 1517 at Wittenberg."
 group: 'Western Churches'
 order: 90
+audited: '2026-12-02'
 entity: lutheranism
 ---
 

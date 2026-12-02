@@ -3,6 +3,7 @@ title: 'Christianity'
 description: 'A guide to the Christianity collection, from the early church through the divisions of 431, 451 and 1054 to the Reformation churches.'
 group: 'Overview'
 order: 0
+audited: '2026-12-02'
 entity: christianity
 ---
 

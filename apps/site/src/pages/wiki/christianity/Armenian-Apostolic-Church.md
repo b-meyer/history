@@ -3,6 +3,7 @@ title: 'Armenian Apostolic Church'
 description: "The church of Armenia from Gregory the Illuminator's consecration in 314, with its seats at Etchmiadzin and Sis."
 group: 'Eastern Churches'
 order: 50
+audited: '2026-12-02'
 entity: armenian-apostolic
 ---
 

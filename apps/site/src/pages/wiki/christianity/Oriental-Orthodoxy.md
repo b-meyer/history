@@ -3,12 +3,13 @@ title: 'Oriental Orthodoxy'
 description: 'The family of churches that rejected the Council of Chalcedon in 451, with its early centres at Alexandria and Antioch.'
 group: 'Eastern Churches'
 order: 30
+audited: '2026-12-02'
 entity: oriental-orthodoxy
 ---
 
 # Oriental Orthodoxy
 
-The Encyclopedia of Religion's article on Middle Eastern Christianity says the Eastern churches of [[christianity]] there have come to form four great families, and that Oriental Orthodoxy has more faithful in the Middle East than any of the other three. [@eor-christianity-middle-east, preamble] Its three non-Chalcedonian churches in the region are the [[coptic-orthodoxy|Coptic Orthodox Church]], the [[syrian-orthodoxy|Syrian Orthodox Church]] and the [[armenian-apostolic|Armenian Apostolic Church]], and the article also counts the [[church-of-the-east|Church of the East]] in the family. [@eor-christianity-middle-east, preamble] The Coptic, Syrian and Armenian churches broke from the other churches of the Roman Empire, and so from the [[early-church]], in the fifth century, when they would not accept the Christology set out at Chalcedon. [@eor-christianity-middle-east, preamble] The Church of the East had already separated at the Council of Ephesus in 431. [@eor-christianity-middle-east, preamble] The same article puts the Armenian church's break at the start of the sixth century. [@eor-christianity-middle-east, preamble]
+The Encyclopedia of Religion's article on Middle Eastern Christianity says the Eastern churches of [[christianity]] there have come to form four great families, and that Oriental Orthodoxy has more faithful in the Middle East than any of the other three. [@eor-christianity-middle-east, preamble] Its three non-Chalcedonian churches in the region are the [[coptic-orthodoxy|Coptic Orthodox Church]], the [[syrian-orthodoxy|Syrian Orthodox Church]] and the [[armenian-apostolic|Armenian Apostolic Church]], and the article also counts the [[church-of-the-east|Church of the East]] in the family. [@eor-christianity-middle-east, preamble] The Coptic and Syrian churches broke from the other churches of the Roman Empire, and so from the [[early-church]], in the fifth century, when they would not accept the Christology set out at Chalcedon, though the Armenian church did not break until the start of the sixth. [@eor-christianity-middle-east, preamble] The Church of the East had already separated at the Council of Ephesus in 431. [@eor-christianity-middle-east, preamble]
 
 ## The Names
 
