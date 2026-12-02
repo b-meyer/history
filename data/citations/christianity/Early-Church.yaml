@@ -1,0 +1,44 @@
+- key: eor-eastern-christianity
+  locator: preamble
+  excerpt: 'The early church professed that Jesus Christ was not only divine but also human.'
+  passage: c51919355faf21bc
+- key: eor-christianity-overview
+  locator: preamble
+  excerpt: 'His own immediate followers were all Jews'
+  passage: e1206a421dae06fe
+- key: eor-christianity-middle-east
+  locator: preamble
+  excerpt: 'rooted in the birth and first development of Christianity in the old cities of Jerusalem, Antioch, and Damascus'
+  passage: 0baa9b7949fc9a9c
+- key: eor-paul-apostle
+  locator: preamble
+  excerpt: 'his conversion in 34 ce'
+  passage: eb7cbca74db001fe
+- key: eor-christianity-eastern-europe
+  locator: preamble
+  excerpt: 'The Christian Scriptures indicate the first-century establishment of Christianity in cities'
+  passage: c7bcd7b7e6345fc6
+- key: eor-christianity-western-europe
+  locator: preamble
+  excerpt: 'the most powerful Christian center in Europe was, from the beginning, at the most powerful city in Europe: Rome'
+  passage: 11c9270514a35504
+- key: eor-papacy
+  locator: preamble
+  excerpt: 'by the middle of the second century monepiscopacy (the rule of one bishop) was well established'
+  passage: b6e989971f1227ea
+- key: eor-coptic-church
+  locator: preamble
+  excerpt: 'The catechetical school of Alexandria, which appears to have taken shape late in the second century'
+  passage: b0785fcf3ba95d13
+- key: eor-origen
+  locator: preamble
+  excerpt: 'Origen was probably born in Alexandria in 185'
+  passage: 85b58d7bdfa28d3f
+- key: eor-augustine-hippo
+  locator: preamble
+  excerpt: 'In Milan at Easter of 387, along with Adeodatus and Alypius, Augustine was baptized by Ambrose.'
+  passage: 427853325052f1fd
+- key: sep-augustine
+  locator: §1
+  excerpt: 'Augustine was baptized by Ambrose at Easter 387'
+  passage: 48225ce2ce03cb5c

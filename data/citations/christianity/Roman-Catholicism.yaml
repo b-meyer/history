@@ -1,0 +1,20 @@
+- key: eor-christianity-eastern-europe
+  locator: preamble
+  excerpt: 'schism between the Western (eventually Roman Catholic) Church and the Eastern (eventually Eastern or Orthodox) Church'
+  passage: 7b328bbecc7ce7f8
+- key: eor-papacy
+  locator: preamble
+  excerpt: 'The papacy is the central governing institution of the Roman Catholic church under the leadership of the pope, the bishop of Rome.'
+  passage: 919fee53136e4e2b
+- key: eor-christianity-overview
+  locator: preamble
+  excerpt: 'it was not principally the Christian emperor and the Christian empire, but the bishop of Rome and the papacy, that was to set the tone of the historical development of Christianity'
+  passage: 585fef5f027c213c
+- key: eor-christianity-western-europe
+  locator: preamble
+  excerpt: 'Thomas Becket, archbishop of Canterbury, defended those universal claims against the king of England, Henry II, and was murdered in 1170.'
+  passage: 73bc19008d21a691
+- key: eor-reformation
+  locator: preamble
+  excerpt: "Luther's understanding of the Christian faith was declared heretical and his notion of reform rejected"
+  passage: da3df64e614d7373

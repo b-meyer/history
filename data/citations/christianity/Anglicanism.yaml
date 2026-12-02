@@ -1,0 +1,16 @@
+- key: eor-anglicanism
+  locator: preamble
+  excerpt: 'a federation of autonomous national and regional churches that are in full intercommunion through the archbishop of Canterbury'
+  passage: fd2a455dba15035f
+- key: eor-christianity-overview
+  locator: preamble
+  excerpt: 'divided between Anglican, Lutheran, and Reformed or Calvinist forms of Christianity'
+  passage: b262a25d38878c60
+- key: eor-reformation
+  locator: preamble
+  excerpt: 'In the 1520s England underwent a period of lively agitation against the Roman Catholic Church.'
+  passage: dba9eba6da905728
+- key: eor-christianity-western-europe
+  locator: preamble
+  excerpt: 'the break with Rome occasioned by the divorce of Henry VIII'
+  passage: 24d97e8e941b115c

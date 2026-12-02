@@ -1,0 +1,12 @@
+- key: eor-coptic-church
+  locator: preamble
+  excerpt: 'The Coptic church is the ancient church of Egypt'
+  passage: e73d1cbe714db3fd
+- key: eor-christianity-middle-east
+  locator: preamble
+  excerpt: 'It includes the Coptic Orthodox Church (at least 3,200,000 members), the Syrian Orthodox Church (177,000), and the Apostolic Armenian Church'
+  passage: afbba6bf8d3b7f7a
+- key: eor-monophysitism
+  locator: preamble
+  excerpt: 'until 482 the Church of Alexandria was divided between an anti-Chalcedon majority and a Chalcedonian minority'
+  passage: 7d7793b41bf18f49

@@ -1,0 +1,16 @@
+- key: eor-christianity-overview
+  locator: preamble
+  excerpt: 'divided between Anglican, Lutheran, and Reformed or Calvinist forms of Christianity'
+  passage: b262a25d38878c60
+- key: eor-lutheranism
+  locator: preamble
+  excerpt: 'Roman Catholic opponents were the first to label the sixteenth-century reform movements "Lutheran."'
+  passage: 688e5054c9b1eeb0
+- key: eor-reformation
+  locator: preamble
+  excerpt: "The Reformation originated in a controversy over indulgences precipitated by Martin Luther's Ninety-five Theses of October 31, 1517."
+  passage: 7e10f2975511dc0e
+- key: eor-luther-martin
+  locator: preamble
+  excerpt: 'the traditional notion that Luther nailed them to the door of the Wittenberg castle church has recently been questioned'
+  passage: 9c01994d11a6ecac
