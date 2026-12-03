@@ -410,3 +410,42 @@ claims:
         locator: CG 10.32
         stance: asserts
         excerpt: either that the philosophy of which he was a disciple was not the truest, or that it did not comprehend such a way
+  - id: augustine.member-of.manichaean-church
+    predicate: member-of
+    object: manichaean-church
+    when: 0373~/0382~
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: SEP §1 says that around 373 Augustine became a "hearer" (auditor) of Manicheism and stayed for nine years (to about 382, before moving to Milan in 383), but never became one of the elect.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-manichaeism-roman-empire
+        note: The text says Augustine became a Manichaean hearer while at Carthage (c. 373-382) and converted to orthodox Christianity at Milan in 386.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: augustine-confessions-pusey
+        note: "Graded A primary: Augustine says that for almost all of nine years he had been a disciple of the Manichees. He is writing about his twenty-ninth year, so the span runs from about 373 to about 382, and 'almost all' makes the dates approximate."
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: §1 (Life) states that ca. 373 Augustine became a 'hearer' (auditor) of Manicheism and that his adherence lasted nine years, which gives ca. 382; it adds that he never became one of the 'elect'.
+    sources:
+      - key: sep-augustine
+        locator: §1
+        stance: asserts
+        excerpt: Ca. 373 Augustine became a “hearer” (auditor) of Manicheism
+      - key: eor-manichaeism-roman-empire
+        locator: preamble
+        stance: asserts
+        excerpt: Augustine of Thagaste in North Africa, who became a hearer while he was a university student and teacher at Carthage (c. 373–382)
+      - key: augustine-confessions-pusey
+        locator: bk. V
+        stance: asserts
+        excerpt: And for almost all those nine years, wherein with unsettled mind I had been their disciple

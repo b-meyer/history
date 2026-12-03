@@ -1,0 +1,5 @@
+id: kocho
+type: place
+names: { en: Kocho }
+ids: { wikidata: 'Q877381', pleiades: '999273476' }
+coords: [89.53, 42.85]

@@ -1,0 +1,297 @@
+id: manichaean-church
+type: school
+names:
+  en: Manichaean Church
+claims:
+  - id: manichaean-church.branch-of.manichaeism
+    predicate: branch-of
+    object: manichaeism
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says the founder's work established Manichaeism as a real church, so the church is the institutional form of the religion.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: In the History section the text says the founder's work established Manichaeism as a real church, and it quotes Mani calling his hope 'the Manichaean church'.
+    sources:
+      - key: eor-manichaeism
+        locator: preamble
+        stance: asserts
+        excerpt: Once the work of its founder had established it as a real church, Manichaeism soon spread beyond the borders of Persia
+  - id: manichaean-church.opened
+    predicate: opened
+    when: 0240
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded B scholarly: The text dates the religion's beginnings to Mani's second revelation on 12 April 240 CE and the start of his ministry, but only later calls it a real church, so 240 dates the ministry's start rather than the church's formal founding."
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-mani
+        note: "Graded B tradition: The text says Mani's angel twin ordained his missionary calling in his twenty-fourth year (240 ce), which began a 35-year mission; it does not say a church was founded then."
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded B scholarly: The text dates the beginnings of the religion and of Mani's apostolic ministry to his second revelation on 12 April 240 CE, while it says the church was established later through his work, so a 240 founding is a reasonable but inferred reading."
+    sources:
+      - key: eor-manichaeism
+        locator: preamble
+        stance: asserts
+        excerpt: We can trace the beginnings of the religion to the second revelation received by the prophet at the age of twenty-four, that is, on the first of Nisan of 551 of the Seleucid era, which corresponds to April 12, 240 ce
+      - key: eor-mani
+        locator: preamble
+        stance: asserts
+        excerpt: Once again it was his angel twin who ordained his missionary calling when he was in his twenty-fourth year (240 ce)
+  - id: manichaean-church.active-at.seleucia-ctesiphon
+    predicate: active-at
+    object: seleucia-ctesiphon
+    when: 0240~/07XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text calls Mesopotamian Seleucia (Ctesiphon) the seat of the Manichaean papacy, with communities persecuted there after 277, and says Manichaeism stayed alive in former Sassanid lands under the Umayyads, though it gives no exact end date.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text calls Mesopotamian Seleucia (Ctesiphon) the seat of the Manichaean papacy, says persecutions after about 277 hit communities there, and says Manichaeism stayed alive in former Sassanid lands under the Umayyads, but it does not name Seleucia for either end of the 240 to 700s span.
+    sources:
+      - key: eor-manichaeism
+        locator: preamble
+        stance: asserts
+        excerpt: from Khorasan to Mesopotamian Seleucia (Ctesiphon), the seat of the Manichaean papacy
+      - key: eor-manichaeism
+        locator: preamble
+        stance: asserts
+        excerpt: Under the caliphate of the Umayyads it remained alive in those territories that had been Sassanid, despite internal schisms and disciplinary controversy.
+  - id: manichaean-church.active-at.alexandria
+    predicate: active-at
+    object: alexandria
+    when: 0270~/05XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says Adda's mission later reached Egypt, especially Alexandria, where communities were established, and that the religion was probably extinguished under Justinian, but it never says Alexandria itself lasted to the 500s.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded C scholarly: The opening paragraph says that, according to Manichaean texts, Adda's mission, active around Palmyra in c. 262–266, 'later reached Egypt, especially Alexandria' and established communities there, which fits a start around 270. Nothing in the text places the sect in Alexandria specifically after that. The 05XX end rests only on the closing paragraph's empire-wide remark that the religion was 'probably extinguished by persecution under Justinian', so the span at Alexandria is an inference, not something the text states."
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says Adda's mission, active on the Syrian frontier c. 262–266, 'appears to have' later reached Egypt, especially Alexandria, where communities were established; it says the religion was 'probably extinguished by persecution under Justinian', but that end date covers the whole empire and is not tied to Alexandria.
+    sources:
+      - key: eor-manichaeism-roman-empire
+        locator: preamble
+        stance: asserts
+        excerpt: The mission appears to have spent some time in Palmyra and later reached Egypt, especially Alexandria; a number of communities were established
+      - key: eor-manichaeism-roman-empire
+        locator: preamble
+        stance: asserts
+        excerpt: The actual religion itself was probably extinguished by persecution under Justinian
+  - id: manichaean-church.active-at.rome
+    predicate: active-at
+    object: rome
+    when: 0300~/05XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says the sect had reached Italy, including Rome, by the end of the third century and was later persecuted until probably extinguished under Justinian, so the 0300~/05XX span is inferred and Rome-specific presence after the 300s is not stated.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-manichaeism
+        note: The text lists Rome among places Manichaeism reached in the third and fourth centuries and mentions Pope Leo's repressive measures in 445 and the law of 527, but it does not say the church was present in Rome itself in the 500s.
+    sources:
+      - key: eor-manichaeism-roman-empire
+        locator: preamble
+        stance: asserts
+        excerpt: The sect had reached Syria, North Africa, Asia Minor, the Balkans, and Italy, including Rome, by end of the third century ce.
+      - key: eor-manichaeism
+        locator: preamble
+        stance: asserts
+        excerpt: Repressive measures were repeatedly taken by Roman imperial and church authorities (notably Pope Leo the Great, in 445)
+  - id: manichaean-church.active-at.carthage
+    predicate: active-at
+    object: carthage
+    when: 0373~/0383
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says Augustine became a hearer while a student and teacher at Carthage (c. 373-382), which matches the claimed interval.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: augustine-confessions-pusey
+        note: "Graded B primary: Book V says a Manichaean bishop, Faustus, had come to Carthage in Augustine's twenty-ninth year (about 383), and that the sect's members there kept promising his coming. This covers the end of the span. The 373 start rests only on the nine years of discipleship, and this passage does not place all of those years at Carthage."
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded B scholarly: The text says Augustine became a Manichaean hearer while he was a student and teacher at Carthage (c. 373–382), which shows a Manichaean community there in those years. The text gives 382 as the end year, not the 383 in the claim, and the dates mark Augustine's time in the sect rather than how long the community lasted."
+    sources:
+      - key: eor-manichaeism-roman-empire
+        locator: preamble
+        stance: asserts
+        excerpt: Augustine of Thagaste in North Africa, who became a hearer while he was a university student and teacher at Carthage (c. 373–382)
+      - key: augustine-confessions-pusey
+        locator: bk. V
+        stance: asserts
+        excerpt: There had then come to Carthage a certain Bishop of the Manichees, Faustus by name
+  - id: manichaean-church.active-at.hippo
+    predicate: active-at
+    object: hippo
+    when: 0392
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says that in 392 Augustine publicly debated the Manichaean bishop Fortunatus, and that right after he became priest in Hippo he attacked the Manichaeans. It does not name Hippo as the debate's location, so a Manichaean bishop and community in Hippo that year is implied rather than stated.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Under 'Theological Controversies' the text says that right after Augustine took up his duties as priest in Hippo he attacked the Manichaeans, and that in 392 he publicly debated the Manichaean bishop Fortunatus; it does not name Hippo as the debate's location, so Manichaean presence there in 392 is a strong inference from context rather than a direct statement.
+    sources:
+      - key: eor-augustine-hippo
+        locator: preamble
+        stance: asserts
+        excerpt: In 392, Augustine engaged in public debate with the Manichaean bishop Fortunatus.
+  - id: manichaean-church.active-at.kocho
+    predicate: active-at
+    object: kocho
+    when: 07XX/10XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded A scholarly: The text says Manichaeism was established in the Turfan area before 762 and was the dominant state religion in the Uighur kingdom (Chotcho codices) in the 10th-11th centuries.'
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says archaeology suggests Manichaeism was in the Turfan area before 762, that the Chotcho codices were produced in the Uighur kingdom in the tenth and eleventh centuries when it was the state religion, and that after 840 the Uighurs resettled around Chotcho, where it kept flourishing; the eighth-century start is only 'suggested' and given for the Turfan area, not Chotcho by name.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The opening paragraphs say archaeology suggests Manichaeism was already established in the Turfan area before the Uighur Khaghan's conversion in 762, and that the fragments found at Chotcho came from codices made in the Uighur kingdom in the tenth and eleventh centuries, when Manichaeism was the dominant state religion; the 700s start rests on a hedged 'suggest' about the Turfan area generally, not Chotcho by name.
+    sources:
+      - key: eor-manichaeism-central-asia-china
+        locator: preamble
+        stance: asserts
+        excerpt: Recent archaeological discoveries suggest that Manichaeism was already established in the Turfan area prior to the conversion of the Uighur Khaghan in 762 ce.
+      - key: eor-manichaeism-central-asia-china
+        locator: preamble
+        stance: asserts
+        excerpt: they clearly once belonged to handsome codices produced in the Uighur kingdom in the tenth and eleventh centuries ce, when Manichaeism was the dominant state religion
+  - id: manichaean-church.active-at.chang-an
+    predicate: active-at
+    object: chang-an
+    when: 076X/0843
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded A scholarly: Under Uighur patronage after the 762 conversion, Manichaean temples were permitted in Chang'an and Luoyang; most closed after the Uighur collapse in 840 and the 843 proscription."
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text says only that Manichaeism was tolerated in China from 732 and banned by edict in 843, and never names Chang'an.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: In the section on the Uighur conversion of 762, the text says temples were allowed in both capitals (Chang'an and Luoyang) under Uighur patronage, that most closed after the Uighur collapse in 840, and that priests were executed after the 843 proscription; it gives no exact year for the founding, so the 760s start is inferred from that context.
+    sources:
+      - key: eor-manichaeism-central-asia-china
+        locator: preamble
+        stance: asserts
+        excerpt: Under the patronage of the Uighurs, Manichaean temples were permitted to be established in both the capitals of China (Chang'an and Luoyang)
+      - key: eor-manichaeism
+        locator: preamble
+        stance: asserts
+        excerpt: In China, where the Manichaeans were persecuted during the ninth century and banned by edict in 843
+  - id: manichaean-church.active-at.luoyang
+    predicate: active-at
+    object: luoyang
+    when: 076X/0843
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded A scholarly: Under Uighur patronage after the 762 conversion, Manichaean temples were permitted in Luoyang as well as Chang'an; most closed after 840 and the 843 proscription."
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text says only that Manichaeism was tolerated in China from 732 and banned by edict in 843, and never names Luoyang.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: In the section on the Uighur conversion of 762, the text says temples were allowed in both capitals (Chang'an and Luoyang) under Uighur patronage, that most closed after the Uighur collapse in 840, and that priests were executed after the 843 proscription; it gives no exact year for the founding, so the 760s start is inferred from that context.
+    sources:
+      - key: eor-manichaeism-central-asia-china
+        locator: preamble
+        stance: asserts
+        excerpt: Under the patronage of the Uighurs, Manichaean temples were permitted to be established in both the capitals of China (Chang'an and Luoyang)
+      - key: eor-manichaeism
+        locator: preamble
+        stance: asserts
+        excerpt: In China, where the Manichaeans were persecuted during the ninth century and banned by edict in 843
+  - id: manichaean-church.active-at.quanzhou
+    predicate: active-at
+    object: quanzhou
+    when: 09XX/19XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The religion was popular in and around Quanzhou from the Five Dynasties period (907-960) onward and under the Mongols, and 'probably finally died out' in South China in the early 20th century, though the text does not tie that last date to Quanzhou itself.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says the religion re-emerged in the Five Dynasties period (907-960) and was especially popular around Quanzhou, that under the Mongols there was a Manichaean temple at Huabiao Hill near Quanzhou and a bishop of the Manichaeans named on a Quanzhou inscription, that it was persecuted after 1368, and that it 'probably' died out in South China (not Quanzhou by name) in the early twentieth century.
+    sources:
+      - key: eor-manichaeism-central-asia-china
+        locator: preamble
+        stance: asserts
+        excerpt: The religion was particularly popular south of the Yangtze, especially in and around the cosmopolitan port city of Quanzhou (Zaitun in Western medieval sources).
+      - key: eor-manichaeism-central-asia-china
+        locator: preamble
+        stance: asserts
+        excerpt: The religion probably finally died out in the first decades of the twentieth century in South China.

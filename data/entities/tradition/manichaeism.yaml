@@ -1,0 +1,88 @@
+id: manichaeism
+type: tradition
+names:
+  en: Manichaeism
+ids:
+  wikidata: Q131165
+family: Iranian
+color: '#8E9A2B'
+claims:
+  - id: manichaeism.influenced-by.zoroastrianism
+    predicate: influenced-by
+    object: zoroastrianism
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says Manichaeism has its roots in the Iranian religious tradition, with Zoroastrian (Mazdaean) dualism as the key to its system, and compares its relation to Zoroastrianism with that of Christianity to Judaism.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-manichaeism-iran
+        note: The text says Mani strongly depended on and used Zoroastrian religious thought, including its terminology and dualistic mythology, as an Iranian framework for his myth.
+    sources:
+      - key: eor-manichaeism
+        locator: preamble
+        stance: asserts
+        excerpt: we can assert that Manichaeism has its roots in the Iranian religious tradition and that its relationship to Mazdaism, or Zoroastrianism, is more or less like that of Christianity to Judaism
+      - key: eor-manichaeism-iran
+        locator: preamble
+        stance: asserts
+        excerpt: Mani strongly depended on and made use of Zoroastrian religious thoughts combined with his own Gnostic teachings to provide an Iranian framework for his cosmogonical and eschatological myth.
+  - id: manichaeism.influenced-by.christianity
+    predicate: influenced-by
+    object: christianity
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text lists Christian or Judeo-Christian doctrine as one of three forms present in Manichaeism, and says Mani was raised in a Judeo-Christian baptist sect.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-manichaeism-roman-empire
+        note: The text says Mani was familiar with Christian literature and with Marcion's writings, styled himself 'Apostle of Jesus Christ', and presented the religion as a superior form of Christianity.
+    sources:
+      - key: eor-manichaeism
+        locator: preamble
+        stance: asserts
+        excerpt: 'We must, however, consider the presence of three different forms of religious doctrine: the Iranian, which is basically Zoroastrian; the Christian or Judeo-Christian; and the Mahāyāna Buddhist.'
+      - key: eor-manichaeism-roman-empire
+        locator: preamble
+        stance: asserts
+        excerpt: It is also clear that Mani was familiar with both Christian literature and the hyper-Pauline and anti-Judaic writings of Marcion.
+  - id: manichaeism.influenced-by.buddhism
+    predicate: influenced-by
+    object: buddhism
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says Manichaeism came into competition and synthesis with Buddhism, and its Parthian texts took on many Buddhist terms (vairocana, parinirvana, samsara), with Mani worshiped as the Buddha of Light.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-manichaeism-iran
+        note: 'Graded B scholarly: The text says Iranian Manichaeism came into intensive contact with Buddhism and Manichaean missionaries adapted Buddhist traditions and terms such as nirvana.'
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The opening paragraphs say that in the former Kushan lands Manichaeism came into competition and synthesis with Buddhism, that Parthian Manichaean texts took on many Buddhist terms (vairocana, parinirvana, samsara), and that Mani was worshipped as the Buddha of Light.
+    sources:
+      - key: eor-manichaeism-central-asia-china
+        locator: preamble
+        stance: asserts
+        excerpt: Manichaeism came into competition and synthesis with Buddhism, and Manichaean texts in Parthian in particular acquired a large number of Buddhist terms and concepts
+      - key: eor-manichaeism-iran
+        locator: preamble
+        stance: asserts
+        excerpt: Iranian Manichaeism came into intensive contact with Buddhism that spread westward from the Kushāna Empire, thus leading to the further adaptation of Buddhist traditions by Manichaean missionaries

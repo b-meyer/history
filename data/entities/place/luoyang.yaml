@@ -1,0 +1,5 @@
+id: luoyang
+type: place
+names: { en: Luoyang }
+ids: { wikidata: 'Q187136' }
+coords: [112.42, 34.66]
