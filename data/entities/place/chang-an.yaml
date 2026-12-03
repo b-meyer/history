@@ -1,0 +1,5 @@
+id: chang-an
+type: place
+names: { en: Chang'an }
+ids: { wikidata: 'Q6501000' }
+coords: [108.86, 34.31]

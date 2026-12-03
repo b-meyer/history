@@ -1,0 +1,107 @@
+id: mani
+type: person
+names:
+  en: Mani
+ids:
+  wikidata: Q203922
+claims:
+  - id: mani.born
+    predicate: born
+    when: 0216
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded B scholarly: The text gives the Seleucid year 527 (216-217 ce) from al-Biruni and says a comparison of Chinese and Coptic sources narrows it to April 14, 216.'
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-manichaeism-iran
+        note: The text gives 'Mani (216–277)' and says he was born into an Iranian family.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The opening paragraph dates Mani's birth to Seleucid year 527, which it equates with 216–217 CE on al-Biruni's evidence, then narrows it to the spring of 216 (April 14) by comparing Chinese and Coptic sources.
+    sources:
+      - key: eor-mani
+        locator: preamble
+        stance: asserts
+        excerpt: A comparison with Chinese and Coptic sources allows an even more accurate dating of his birth, in the spring of April 14, 216.
+      - key: eor-manichaeism-iran
+        locator: preamble
+        stance: asserts
+        excerpt: Mani (216–277) was born into an Iranian family
+  - id: mani.died
+    predicate: died
+    when: 0277
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says Mani died in prison on February 26, 277.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-mani
+        note: The text states his death on February 27, 277 ce at age sixty, after suffering in prison.
+    sources:
+      - key: eor-manichaeism-iran
+        locator: preamble
+        stance: asserts
+        excerpt: Mani died in prison on February 26, 277.
+      - key: eor-mani
+        locator: preamble
+        stance: asserts
+        excerpt: his death on February 27, 277 ce, when he was sixty (following his suffering in prison)
+  - id: mani.founder-of.manichaeism
+    predicate: founder-of
+    object: manichaeism
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The article opens by calling Mani 'the founder of Manichaeism'.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-manichaeism-iran
+        note: The opening sentence calls Manichaeism a basically Gnostic religion founded by Mani.
+    sources:
+      - key: eor-mani
+        locator: preamble
+        stance: asserts
+        excerpt: MANI , the founder of Manichaeism
+      - key: eor-manichaeism-iran
+        locator: preamble
+        stance: asserts
+        excerpt: Manichaeism, a basically Gnostic religion founded by Mani, was widespread in antiquity.
+  - id: mani.active-at.gundeshapur
+    predicate: active-at
+    object: gundeshapur
+    when: 0277
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says Wahram I (r. 274–277) summoned Mani to court at Bet Lapat (Gundeshabuhr) and interrogated him, and that Mani died in prison in 277; it does not say outright that the interrogation was in 277 or that he was imprisoned at Gundeshapur.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says Wahrām I (r. 274–277) summoned Mani to the court at Bēt Lāpāt (Gundēshābuhr), questioned him and sent him to prison, where he died on February 26, 277; the year 277 for the summons is inferred, not stated.
+    sources:
+      - key: eor-manichaeism-iran
+        locator: preamble
+        stance: asserts
+        excerpt: Mani was summoned to the court at Bēt Lāpāt (Gundēshābuhr) by Wahrām I and interrogated about his religion.

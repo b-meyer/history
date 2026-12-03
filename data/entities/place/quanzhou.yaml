@@ -1,0 +1,5 @@
+id: quanzhou
+type: place
+names: { en: Quanzhou }
+ids: { wikidata: 'Q68695' }
+coords: [118.59, 24.91]
