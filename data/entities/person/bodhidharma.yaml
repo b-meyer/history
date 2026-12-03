@@ -1,0 +1,35 @@
+id: bodhidharma
+type: person
+names:
+  en: Bodhidharma
+ids:
+  wikidata: Q187172
+claims:
+  - id: bodhidharma.founder-of.chan-zen
+    predicate: founder-of
+    object: chan-zen
+    confidence: C
+    basis: tradition
+    origin: ai-extracted
+    audits:
+      - on: 2026-11-20
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: '"Founder" is the tradition''s own account through its lineage.'
+      - on: 2026-11-20
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The source does not call him the founder; Chan has fifth-century Kashmir roots and emerged as a movement in 701.
+      - on: 2026-11-20
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: "Third pass: reported as founder by the tradition's own genealogy, not stated as fact."
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: A north China ascetic group recognized Bodhidharma (d. circa 530) as progenitor and Chan's lineage schema names him patriarch, which is the school's own account.
+    sources:
+      - key: eor-buddhism-schools-chinese
+        locator: preamble
+        stance: reports
+        excerpt: a north China group of ascetic practitioners who recognized the south Indian monk Bodhidharma (d. circa 530) as their progenitor

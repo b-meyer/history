@@ -1,0 +1,5 @@
+id: thaton
+type: place
+names: { en: Thaton }
+ids: { wikidata: 'Q1209391' }
+coords: [97.37, 16.93]

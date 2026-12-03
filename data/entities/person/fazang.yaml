@@ -1,0 +1,41 @@
+id: fazang
+type: person
+names:
+  en: Fazang
+ids:
+  wikidata: Q1349949
+claims:
+  - id: fazang.founder-of.huayan
+    predicate: founder-of
+    object: huayan
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Fazang is counted among the founders of the systematic schools, though the text says he built upon an earlier Huayan Sutra tradition.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-buddhism-korea
+        note: The text calls Fazang (643-712) the systematizer of the Chinese Huayan school, not its founder.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        source: eor-buddhism-korea
+        note: The text counts Fazang among the 'founders' of the systematic schools whom Empress Wu promoted, but it also says he built on an earlier Huayan tradition, and the Korea article calls him the school's 'systematizer'.
+    sources:
+      - key: eor-buddhism-schools-chinese
+        locator: preamble
+        stance: asserts
+        excerpt: the founders of these schools all received unique levels of attention from the imperial rulers of their day
+      - key: eor-buddhism-schools-chinese
+        locator: preamble
+        stance: asserts
+        excerpt: Fazang, for his part, was recognized as a precocious young monk and actively promoted by Empress Wu.
+      - key: eor-buddhism-korea
+        locator: preamble
+        stance: asserts
+        excerpt: the systematizer of the Chinese Huayan school, Fazang (643–712)

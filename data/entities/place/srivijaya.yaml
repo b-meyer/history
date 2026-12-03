@@ -1,0 +1,6 @@
+# Note: A region (the Sumatran kingdom); the coords are Wikidata's point for it.
+id: srivijaya
+type: place
+names: { en: Śrīvijaya }
+ids: { wikidata: 'Q234197' }
+coords: [102, 0]

@@ -1,0 +1,96 @@
+id: jodo-shinshu
+type: school
+names:
+  en: Jōdo Shinshū
+ids:
+  wikidata: Q912221
+claims:
+  - id: jodo-shinshu.branch-of.pure-land
+    predicate: branch-of
+    object: pure-land
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-buddhism-overview
+        note: 'Graded B scholarly: Shinran is named among founders of new Japanese Pure Land and related schools, though Jodo Shinshu itself is not named.'
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Shinran's lineage is presented as one of the Pure Land lineages developed by Honen's disciples.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        source: eor-buddhism-overview
+        note: Shinran was one of Hōnen's disciples who developed Pure Land lineages, and his lineage is called the True Pure Land lineage (Jōdo shinshū).
+    sources:
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: His numerous disciples developed multiple lineages of belief and practice, including that of Shinran (1173–1262)
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: a number of new, distinctively Japanese Pure Land and related schools were founded by charismatic leaders such as Hōnen, Shinran, and Nichiren
+  - id: jodo-shinshu.active-at.kyoto
+    predicate: active-at
+    object: kyoto
+    when: 1496/..
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded B scholarly: Rennyo established the Honganji in Kyoto in 1496 and True Pure Land lineages continued under the Tokugawa; the text does not state the present-day end explicitly.'
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded B scholarly: Rennyo established the Honganji in Kyōto in 1496 and its True Pure Land lineages kept special privileges under the Tokugawa; the open end to the present is implied by that continuity, not stated outright.'
+    sources:
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: Shinran's True Pure Land lineage (Jōdo shinshū, or Ikkō shū) became especially prominent from the fifteenth century, when the eighth patriarch Rennyo (1415–1499) led it.
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: Rennyo went on to take advantage of the new wealth, land, and military strength to establish the Honganji temple in the capital of Kyōto in 1496.
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: True Pure Land lineages, given the wealth of the Honganji, continued despite early subjugation efforts by the first shogun of the era, Tokugawa Ieyasu (1542–1616), to enjoy special privileges vis-à-vis the military government
+  - id: jodo-shinshu.active-at.kanto
+    predicate: active-at
+    object: kanto
+    when: 12XX/
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-buddhism-overview
+        note: The text only dates the Kamakura-period schools to 1185-1333 and names no Kanto and no continuation to the present.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Shinran's lineage had moved into rural Kanto as early as the late Kamakura era; the open end is not stated for Kanto specifically.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Shinran's lineage had moved to some degree into rural Kantō as early as the late Kamakura era, which fits a 1200s start; the claim's end date is blank and the text gives none.
+    sources:
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: Although lineages such as Shinran's and Nichiren's had moved to some degree into the rural areas of the eastern area (Kantō) of the main island as early as the late Kamakura era
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: During the Kamakura period (1185–1333) a number of new, distinctively Japanese Pure Land and related schools were founded by charismatic leaders such as Hōnen, Shinran, and Nichiren

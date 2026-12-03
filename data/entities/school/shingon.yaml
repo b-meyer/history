@@ -1,0 +1,115 @@
+id: shingon
+type: school
+names:
+  en: Shingon
+ids:
+  wikidata: Q550182
+claims:
+  - id: shingon.branch-of.vajrayana
+    predicate: branch-of
+    object: vajrayana
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded B scholarly: The text says the Vajrayana took a different form in Japan, where it became known as Shingon, and calls Tendai and Shingon esoteric schools.'
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-buddhism-japan
+        note: Kukai studied esoteric Buddhist (Tantric) discourse and practice and founded Shingon.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The overview says the Vajrayana (Esoteric Vehicle) took a distinct form in Japan where it became known as Shingon, and the Japan article has Kukai founding the Shingon lineage on esoteric (Tantric) teaching he studied in China.
+    sources:
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: the very different form that this tradition took in Tibet and in Japan, where it became known as Shingon
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: Kūkai studied esoteric Buddhist (Tantric) discourse and practice
+  - id: shingon.active-at.kyoto
+    predicate: active-at
+    object: kyoto
+    when: 0822/12XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Kukai was granted Toji in 822 and Eison trained at the Shingon temple Daigoji in Kyoto; no end is stated.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The court granted Kūkai the temple Tōji in 822 (the text does not place Tōji in Kyōto) and Eison (1201–1290) trained at the Shingon temple Daigoji in Kyōto.
+    sources:
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: His increasingly close relationship with the court culminated in its granting him the temple Tōji in 822.
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: Eison, trained originally at the Shingon temple Daigoji in Kyōto and at Mount Kōya
+  - id: shingon.active-at.mount-koya
+    predicate: active-at
+    object: mount-koya
+    when: 08XX/14XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Kukai retired to Mount Koya in later life (died 835) and Kongobuji/Koya printing of canons continued into the Muromachi period.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: 'Kūkai retired to his temple complex at Mount Kōya, and Kongōbuji (Mount Kōya: Shingon) printed canons in the Kamakura and into the Muromachi period; the 1400s end is only loosely bounded by the text.'
+    sources:
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: In his later years, Kūkai retired to his remote temple complex at Mount Kōya
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: Printing technology was appropriated to produce canons at Shingon's Mount Kōya
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: 'Kongōbuji (Mount Kōya: Shingon)'
+  - id: shingon.active-at.nara
+    predicate: active-at
+    object: nara
+    when: 08XX/14XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: 'Shingon ordinations were always conducted at Todaiji, and Todaiji (Nara: Kegon, Shingon) is listed among the later kenmitsu monasteries.'
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: "Shingon monks were always ordained at Tōdaiji in Nara from Kūkai's time, and Tōdaiji is listed as Nara: Kegon, Shingon in the Kamakura–Muromachi era; the 1400s end is only loosely bounded."
+    sources:
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: Shingon monks' ordinations would always be conducted only at Tōdaiji
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: 'Tōdaiji (Nara: Kegon, Shingon)'

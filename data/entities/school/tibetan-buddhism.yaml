@@ -103,3 +103,77 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: established Se ra Monastery near Lhasa in 1419
+  - id: tibetan-buddhism.active-at.khanbaliq
+    predicate: active-at
+    object: khanbaliq
+    when: 1260/1368
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Qubilai named 'Phags pa imperial preceptor in 1260 and Tibetan Buddhism became Yuan state religion (Yuan ends 1368), but the passage never names Khanbaliq/Beijing.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-buddhism-mongolia
+        note: Qubilai (r. 1260-1294) made the Sa skya pa 'Phags pa chief cleric of the empire, the White Pagoda in central Beijing survives, and the Mongol khans were expelled from China in 1368; the text never names Khanbaliq or dates 'Phags pa's appointment exactly to 1260, so the span is inferred.
+    sources:
+      - key: eor-buddhism-china
+        locator: preamble
+        stance: asserts
+        excerpt: named the Tibetan prelate Blo gros rgyal mtshan (Lodro Gyaltsen, the 'Phags pa bla ma, 1235–1280) the imperial preceptor in 1260
+      - key: eor-buddhism-mongolia
+        locator: preamble
+        stance: asserts
+        excerpt: Möngke's brother Qubilai Khan (r. 1260–1294) made 'Phags pa Lama, of the Tibetan Sa skya pa monastic order, the chief cleric of the empire.
+      - key: eor-buddhism-mongolia
+        locator: preamble
+        stance: asserts
+        excerpt: Surviving monuments of the era include the White Pagoda in central Beijing.
+      - key: eor-buddhism-mongolia
+        locator: preamble
+        stance: asserts
+        excerpt: Although the Mongol great khans were expelled from China in 1368
+  - id: tibetan-buddhism.active-at.dunhuang
+    predicate: active-at
+    object: dunhuang
+    when: 078X/08XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says Tibetan armies conquered Dunhuang in the 780s and that the numerous Tibetan manuscripts preserved there document the religious life of the late first millennium, though it gives no explicit end date.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-buddhism-central-asia
+        note: The text says the Tibetan manuscripts at Dunhuang date to the 8th and 9th centuries of Tibetan occupation, but it does not call them Buddhist or give a 780s start, and it says the occupation made little mark on Central Asian Buddhism.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: changed
+        source: eor-buddhism-central-asia
+        note: 'Graded A scholarly: The text says Tibetan armies conquered Dunhuang in the 780s, which broadened ties with Chinese Buddhism, and that the Tibetan manuscripts kept there document religious life; the central-asia article dates them to the eighth and ninth centuries of Tibetan occupation.'
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        source: eor-buddhism-central-asia
+        note: Tibetan armies took Dunhuang in the 780s, and eor-buddhism-central-asia dates the Tibetan manuscripts there to the eighth and ninth centuries of Tibetan occupation, which supports 078X-08XX; that these show Buddhist activity rests on the text calling them the richest record of Tibetan religious life.
+    sources:
+      - key: eor-buddhism-tibet
+        locator: preamble
+        stance: asserts
+        excerpt: During the 780s, Khri Srong lde'u btsan's armies conquered Dunhuang, a major center of Chinese Buddhism.
+      - key: eor-buddhism-tibet
+        locator: preamble
+        stance: asserts
+        excerpt: The preservation there of numerous Tibetan manuscripts
+      - key: eor-buddhism-central-asia
+        locator: preamble
+        stance: asserts
+        excerpt: most of them Chinese and Tibetan, the latter dating to the eighth and ninth centuries when the Tibetan empire occupied most of Eastern Turkestan

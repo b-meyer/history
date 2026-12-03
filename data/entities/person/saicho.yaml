@@ -1,0 +1,60 @@
+id: saicho
+type: person
+names:
+  en: Saichō
+ids:
+  wikidata: Q449943
+claims:
+  - id: saicho.member-of.tiantai
+    predicate: member-of
+    object: tiantai
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Saicho trained primarily in Tian-tai and founded the Tendai lineage.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Saichō trained primarily in Tian-tai Buddhism in China and founded the Tendai lineage.
+    sources:
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: Saichō (c. 767–822) and Kūkai (774–835), who respectively founded the lineages of Tendai and Shingon
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: Saichō, who trained primarily in Tian-tai Buddhism there
+  - id: saicho.active-at.mount-hiei
+    predicate: active-at
+    object: mount-hiei
+    when: 0805/0822
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Saicho returned in 805, established the Mount Hiei complex and precepts platform, and lived c. 767-822.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Saichō returned in 805, established the Mount Hiei temple complex and its precepts platform, and died in 822; the text does not explicitly date his arrival at Hiei or say he stayed there until death.
+    sources:
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: returned first in 805 and gained the patronage of Kanmu
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: Saichō established a precepts platform at the temple complex he had established at Mount Hiei
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: Saichō (c. 767–822)

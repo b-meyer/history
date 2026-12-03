@@ -108,3 +108,371 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: Jayavarman VII, the Khmer empire's greatest monarch and builder of Angkor Thom, patronized Buddhism of the Mahāyāna variety
+  - id: mahayana.active-at.luoyang
+    predicate: active-at
+    object: luoyang
+    when: 02XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-buddhism-overview
+        note: The text says the Prajnaparamita Sutras were the earliest Mahayana sutras but never mentions Luoyang or a 200s date there.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Zhu Shixing studied Prajnaparamita literature in Luoyang in the third century, which fits 02XX.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Zhu Shixing studied Prajñāpāramitā literature in Luoyang in the third century, and the overview names the Prajñāpāramitā Sūtras as the earliest Mahāyāna sūtras; Mahāyāna activity there is inferred from one scholar's study rather than stated outright.
+    sources:
+      - key: eor-buddhism-central-asia
+        locator: preamble
+        stance: asserts
+        excerpt: Zhu Shixing, who studied Prajñāpāramitā literature in the Chinese city of Luoyang in the third century
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: a new Buddhist orientation that came to be known as the Mahāyāna. The earliest of these were the Prajñāpāramitā Sūtras
+  - id: mahayana.active-at.chang-an
+    predicate: active-at
+    object: chang-an
+    when: 040X/041X
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-buddhism-overview
+        note: The text says Nagarjuna founded Madhyamika before the end of the second century CE and mentions neither Chang'an nor the 400s.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-buddhism-central-asia
+        note: Kumarajiva was brought to Chang'an at the beginning of the fifth century and is named as a key translator, so 040X to 041X fits, though the text does not say outright that his work there was Mahayana.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded A scholarly: Kumarajiva (350-409/413) ran a state-supported translation team at Chang'an rendering Madhyamika treatises, consistent with 040X-041X, though the passage gives no explicit dates for the Chang'an work."
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        source: eor-buddhism-central-asia
+        note: Kumārajīva (350–409/413) was brought to Chang'an at the beginning of the fifth century and there led a state-supported team translating Mādhyamika treatises, the first major Mahāyāna school; the end in the 410s rests only on the 413 alternative death date, since the 409 date would end it in 040X.
+    sources:
+      - key: eor-buddhism-china
+        locator: preamble
+        stance: asserts
+        excerpt: Kumārajīva assembled a translation team said to number one thousand in the capital of Chang'an, where he rendered many texts, including key treatises of the Mādhyamika school
+      - key: eor-buddhism-central-asia
+        locator: preamble
+        stance: asserts
+        excerpt: Kumārajīva was born in Kučā and brought to Chang'an at the beginning of the fifth century
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: established a basis for the first of the major Mahāyāna schools, known as Mādhyamika
+  - id: mahayana.active-at.kocho
+    predicate: active-at
+    object: kocho
+    when: 0850/1250
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The Uighur kingdom at Xocho lasted c. 850 to 1250, and the Uighurs translated mostly Mahayana texts from Chinese from the 8th or 9th century on; the text gives no explicit Mahayana end date at Kocho.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The Uighur kingdom at Xočo in Turfan existed from approximately 850 to 1250, and the Uighurs translated a growing number of mostly Mahāyāna texts from the eighth or ninth century onward; both ends follow the kingdom's approximate dates, not dates given for Mahāyāna at Xočo itself.
+    sources:
+      - key: eor-buddhism-central-asia
+        locator: preamble
+        stance: asserts
+        excerpt: In Xočo in the oasis of Turfan, a Uighur kingdom was established, which existed from approximately 850 to 1250.
+      - key: eor-buddhism-central-asia
+        locator: preamble
+        stance: asserts
+        excerpt: they translated a growing number of texts, mostly of Mahāyāna affiliation, from Chinese into Uighur
+  - id: mahayana.active-at.koguryo
+    predicate: active-at
+    object: koguryo
+    when: 0372/0668
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Buddhism reached Koguryŏ in 372 and was probably Mahāyāna in its scriptures; the 668 end is the unification, which the text does not tie to the end of Mahāyāna there.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Buddhism is 'presumed' to have reached Koguryŏ in 372 with Sundo, its early form 'probable[ly]' involved Mahāyāna scriptures, and the peninsula was unified under Silla in 668.
+    sources:
+      - key: eor-buddhism-korea
+        locator: preamble
+        stance: asserts
+        excerpt: sent a monk-envoy, Shundao (Kor., Sundo), to the Koguryŏ court with scriptures and images
+      - key: eor-buddhism-korea
+        locator: preamble
+        stance: asserts
+        excerpt: it is probable that it was characterized by thaumaturgic practices, a symbiotic relationship between the ecclesia and the state, Maitreya worship, and the study of scriptures affiliated with the Mahāyāna branch of Buddhism
+      - key: eor-buddhism-korea
+        locator: preamble
+        stance: asserts
+        excerpt: After the unification of the peninsula under the Silla banner in 668
+  - id: mahayana.active-at.paekche
+    predicate: active-at
+    object: paekche
+    when: 0384/
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-buddhism-overview
+        note: The text does not mention Paekche or Korea in connection with Madhyamika or Mahayana dates 0384-0668.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Maranant'a arrived in 384 and Mahāyāna-related schools flourished in Paekche and Koguryŏ; 668 is the unification date.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded C scholarly: Maranant'a arrived in Paekche in 384, and there is 'evidence' that Samnon (Mādhyamika, a Mahāyāna school per the overview) and Ch'ŏnt'ae flourished there; the 668 end, however, is only the date of Silla's unification, and the text never says when Paekche itself fell."
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: flagged
+        note: The text has Buddhism reach Paekche with Maranant'a in 384 and says Samnon (Madhyamika, a Mahayana school per eor-buddhism-overview) and other schools flourished in Paekche without dating them, but 668 is the end of the Three Kingdoms period at Silla's unification, not an end for Paekche, which the text says Silla had already conquered (it fell in 660), so the end date is not supported.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Maranant'a reached Paekche in 384 and was received by the court, and Madhyamika, Tiantai and similar schools are said to have flourished in Paekche; the Mahayana label comes from those schools and the general Mahayana character of early Korean Buddhism, with no end given.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Maranant'a reached Paekche in 384 and his reception began the rapid spread of Buddhism there, and the text says Samnon (Madhyamika) and Ch'ont'ae schools flourished in Paekche, though it gives no date for those Mahayana schools.
+    sources:
+      - key: eor-buddhism-korea
+        locator: preamble
+        stance: asserts
+        excerpt: In both Koguryŏ and Paekche, there is evidence that such schools as Samnon (Mādhyamika), Sarvāstivāda Abhidharma, Nirvāṇa, Satyasiddhi, and Ch'ŏnt'ae (Chin., Tiantai) flourished
+      - key: eor-buddhism-korea
+        locator: preamble
+        stance: asserts
+        excerpt: Sundo was followed in 384 by the Serindian monk Maranant'a
+      - key: eor-buddhism-korea
+        locator: preamble
+        stance: asserts
+        excerpt: After the unification of the peninsula under the Silla banner in 668
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: established a basis for the first of the major Mahāyāna schools, known as Mādhyamika
+  - id: mahayana.active-at.silla
+    predicate: active-at
+    object: silla
+    when: 0529/
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: Silla adopted Buddhism in 529 with Mahāyāna dragon-protector belief, but the text has Mahāyāna schools continuing through Unified Silla to 935, so an end at 681 (Munmu's death) is not supported.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: flagged
+        note: The 529 start (Silla's official acceptance after Ich'adon's martyrdom) is supported, but 681 is only the end of King Munmu's reign, and the text shows Mahāyāna schools (Hwaŏm, Yogācāra, Sŏn) flourishing in Silla through the eighth and ninth centuries, so nothing supports an end in 681.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Silla officially embraced Buddhism in 529, and Three Kingdoms Buddhism merged local cults with Mahayana belief; the text does not name a Silla Mahayana school at that date, so the Mahayana reading is inferred.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Silla officially embraced Buddhism in 529 after Ich'adon's martyrdom, and Three Kingdoms Buddhism is described as merging local cults with Mahayana belief, so the Mahayana character is stated in general terms rather than dated for Silla specifically.
+    sources:
+      - key: eor-buddhism-korea
+        locator: preamble
+        stance: asserts
+        excerpt: It was not until 529, following the martyrdom of Ich'adon (Pak Yŏmch'ŏk), that Silla, the last of the three kingdoms to consolidate its power, officially embraced Buddhism.
+      - key: eor-buddhism-korea
+        locator: preamble
+        stance: asserts
+        excerpt: merged with the Mahāyāna belief in dragons as protectors of the Dharma
+  - id: mahayana.active-at.koryo
+    predicate: active-at
+    object: koryo
+    when: 09XX/1392
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-buddhism-overview
+        note: The text lists Mahayana schools in India and China and does not mention Koryo or any 900s-1392 span.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Koryŏ is dated 937–1392 and Ch'ŏnt'ae and Sŏn scholastic Mahāyāna schools were active in it.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The Korean Ch'ŏnt'ae adept Ch'egwan (d. 971) and Ŭich'ŏn's revived Ch'ŏnt'ae school (Tiantai, a Mahāyāna school per the overview) place Mahāyāna in Koryŏ from the 900s, and the Chosŏn dynasty replaced Koryŏ in 1392.
+    sources:
+      - key: eor-buddhism-korea
+        locator: preamble
+        stance: asserts
+        excerpt: Ch'ŏnt'ae teachings are known to have been present on the peninsula prior to Ŭich'ŏn's time.
+      - key: eor-buddhism-korea
+        locator: preamble
+        stance: asserts
+        excerpt: It was Ŭich'ŏn (1055–1101) who made the first such attempt, by seeking to combine both the Nine Mountains and scholastic schools into a revived Ch'ŏnt'ae school.
+      - key: eor-buddhism-korea
+        locator: preamble
+        stance: asserts
+        excerpt: With the advent of the Chosŏn dynasty in 1392
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: various Mahāyāna groups such as the Mādhyamika and Yogācāra schools, which originated in India, and the Tiantai and Huayan schools, which originated in China
+  - id: mahayana.active-at.vietnam
+    predicate: active-at
+    object: vietnam
+    when: 05XX/..
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-buddhism-southeast-asia
+        note: The text says Mahayana was certainly part of the Chinese influence and Chan (allegedly from 580) was the major tradition, with Buddhism staying important among the masses; the present-day end is implied, not stated.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text says Theravada gave way to Mahayana from the sixth century and especially the seventh, and Mahayana still shaped educated Vietnamese before 1975 and in Hoa-hao; the open end is implied rather than stated.
+    sources:
+      - key: eor-vietnamese-religion
+        locator: preamble
+        stance: asserts
+        excerpt: From the sixth century, and especially the seventh century, Theravāda Buddhism in Vietnam gave way to Mahāyāna, which was also prevalent in China.
+      - key: eor-vietnamese-religion
+        locator: preamble
+        stance: asserts
+        excerpt: Even if Mahāyāna Buddhism had an effect on his relationship with the otherworld
+      - key: eor-buddhism-southeast-asia
+        locator: preamble
+        stance: asserts
+        excerpt: Mahāyāna Buddhism was certainly part of the Chinese cultural influence
+  - id: mahayana.active-at.srivijaya
+    predicate: active-at
+    object: srivijaya
+    when: 06XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded B scholarly: The text says Buddhism was apparently flourishing in Srivijaya by the seventh century and that a strong Mahayana presence is apparent there.'
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded B scholarly: The text says Buddhism was apparently flourishing in Srivijaya's Sumatra by the seventh century (with a 684 inscription naming a Buddhist monarch), and the Summary notes a strong Mahayana presence in Srivijaya, though the Mahayana label is not itself tied to the seventh century."
+    sources:
+      - key: eor-buddhism-southeast-asia
+        locator: preamble
+        stance: asserts
+        excerpt: by the seventh century Buddhism was apparently flourishing in the Sumatra of Śrīvijaya
+      - key: eor-buddhism-southeast-asia
+        locator: preamble
+        stance: asserts
+        excerpt: A strong Mahāyāna Buddhist presence is apparent not only in Śrīvijaya and Angkor
+  - id: mahayana.active-at.nara
+    predicate: active-at
+    object: nara
+    when: 0710/0784
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Buddhist institutions flourished in the Nara period (710-784) with six lineages at the large Nara temples; Mahayana is implied rather than named.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-buddhism-schools-early-doctrinal
+        note: The text shows the Sanlun/Sanron school in Japan and the Ritsu school welcomed at the Nara court in 753, but it never places Sanron at Nara or gives 0710 to 0784.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        source: eor-buddhism-schools-early-doctrinal
+        note: Buddhist institutions flourished in the Nara period (710–784) and the six Nara lineages included Mahāyāna ones such as Sanron and Kegon; 784 is only the period boundary, as the same article shows Kegon at Tōdaiji in Nara much later.
+    sources:
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: 'The well-known six lineages within the larger temples of Nara included: Sanron, Hossō, Ritsu'
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: It was during the Nara period (710–784 ce) that Buddhist institutions began to flourish on a much larger scale
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: asserts
+        excerpt: The leaders of the Chinese Mahāyānist Sanlun sect, who were faithful followers of the Mādhyamikas
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: asserts
+        excerpt: the rival school of Sanron, the Japanese form of San-lun
+  - id: mahayana.active-at.mount-hiei
+    predicate: active-at
+    object: mount-hiei
+    when: 0805/0822
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Saicho returned in 805, used Mahayana bodhisattva precepts at Mount Hiei, and is dated c. 767-822.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Saichō, back from China in 805, used Mahāyāna bodhisattva precepts for ordinations at his Mount Hiei complex and died in 822; the text does not date Hiei's founding to 805, and Tendai continued at Hiei after 822.
+    sources:
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: There, he used the Mahāyāna bodhisattva precepts based on the Fan wang ching scripture in clerical ordinations
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: returned first in 805 and gained the patronage of Kanmu
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: Saichō (c. 767–822)

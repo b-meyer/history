@@ -1,0 +1,6 @@
+# Note: A region; the coords are Hanoi in the Red River delta, the north the sources mean by Chinese-occupied Vietnam and Đại Việt, not Wikidata's central point.
+id: vietnam
+type: place
+names: { en: Vietnam }
+ids: { wikidata: 'Q881' }
+coords: [105.84, 21.04]

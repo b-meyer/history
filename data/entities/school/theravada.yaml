@@ -154,3 +154,153 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: convene a conference in the capital city (in 25 bce), in the by then old and famous Mahāvihāra. The prime function of the proceedings was to write down the scriptural texts of the Theravādin school
+  - id: theravada.active-at.thaton
+    predicate: active-at
+    object: thaton
+    when: 10XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded C tradition: Shin Arahan is described as a Mon Theravada monk from Thaton, but this comes from the Glass Palace Chronicle (begun 1829), a late account.'
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-buddhism-schools-early-doctrinal
+        note: Theravada monks had recently converted the ruler of the southern maritime region of Burma before Anoratha's conquest in the mid-eleventh century, though Thaton is not named.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Shin Arahan is called a Mon Theravada monk from Thaton who converted Aniruddha (ruling from 1044), and the schools article says Theravada monks had recently converted the southern ruler in the mid-eleventh century; the Thaton detail rests on the Glass Palace Chronicle (begun 1829).
+    sources:
+      - key: eor-buddhism-southeast-asia
+        locator: preamble
+        stance: reports
+        excerpt: Shin Arahan, a charismatic Mon Theravāda monk from Thaton
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: asserts
+        excerpt: conquered the southern, maritime region, where Theravāda monks had recently converted the ruler
+  - id: theravada.active-at.angkor
+    predicate: active-at
+    object: angkor
+    when: 1270/1299
+    confidence: B
+    basis: primary
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Chau Ta Kuan's late-thirteenth-century mission testifies that Theravada monks were present in the Khmer capital then; the exact 1270-1299 bounds are not given.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded B primary: Chau Ta Kuan's testimony from a late-thirteenth-century mission to Angkor indicates Theravada monks were present in the Khmer capital in that period; 1270/1299 is a reasonable rendering of that attestation window, which the text gives only as 'late thirteenth century'."
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded B primary: The article says Chau Ta Kuan's testimony from a late-thirteenth-century mission to Angkor shows Theravāda monks were present in the Khmer capital in that period, which fits a 1270-1299 window only loosely since the testimony is from one visit at the century's end."
+    sources:
+      - key: eor-buddhism-southeast-asia
+        locator: preamble
+        stance: asserts
+        excerpt: Testimony of Chau Ta Kuan, a member of a late-thirteenth-century mission to Angkor, indicates that Theravāda monks were present in the Khmer capital during that period.
+  - id: theravada.active-at.luang-prabang
+    predicate: active-at
+    object: luang-prabang
+    when: 13XX/..
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The Sinhala order spread to Luang Prabang about the time of Sukhothai's Sinhala Buddhism, a Wat Keo inscription records Sinhala Mahatheras sent there under Fa Ngum (Lan Chang, from 1353), and Theravada is described as continuing into the modern period in Laos.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-buddhism-schools-early-doctrinal
+        note: Laos followed Cambodia, which converted in the century after the Thai (themselves two centuries after the mid-eleventh), and Theravada still holds it today, though Luang Prabang is not named.
+    sources:
+      - key: eor-buddhism-southeast-asia
+        locator: preamble
+        stance: asserts
+        excerpt: it was also being spread to Tai states to the north and northeast, namely, Chiangmai and Luang Prabang
+      - key: eor-buddhism-southeast-asia
+        locator: preamble
+        stance: asserts
+        excerpt: An inscription at Wat Keo in Luang Prabang refers to three Sinhala Mahātheras
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: asserts
+        excerpt: followed a little later by the people of Thailand, Cambodia, and Laos, where they continue to exercise religious dominion today
+  - id: theravada.active-at.anuradhapura-buddhaghosa
+    predicate: active-at
+    object: anuradhapura
+    when: 0409/0431
+    confidence: B
+    basis: tradition
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded B tradition: According to tradition Buddhaghosa lived in Anuradhapura during the reign of Mahanama (409-431).'
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded B tradition: According to tradition the Theravāda scholar Buddhaghosa came to live in the Sri Lankan capital Anurādhapura during the reign of Mahānāma (409–431), which covers the whole claimed interval.'
+    sources:
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: asserts
+        excerpt: Among the most noteworthy figures of the Theravāda
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: reports
+        excerpt: afterward in the Sri Lankan capital, Anurādhapura, during the reign of Mahānāma (409–431)
+  - id: theravada.active-at.kanchipuram
+    predicate: active-at
+    object: kanchipuram
+    when: 0400/0450
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-buddhism-southeast-asia
+        note: The text only says the roots of Mon Theravada lay in the Kancipuram area from inscriptional evidence, and gives no dates, so 0400-0450 is unsupported.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded C scholarly: Dhammapala was probably born at Kancipuram in the late fourth century and lived mainly in his native land, and Tamil India was a Theravada seat in the early fifth century, but 0400 to 0450 is only loosely implied.'
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        source: eor-buddhism-southeast-asia
+        note: The article says Dhammapāla was probably born in Kāñcīpuram in the late fourth century and that in the early fifth century Tamil India was an important seat of Theravāda culture, hedged with 'probably' and 'it would seem'; the Southeast Asia article separately places the roots of Mon Theravāda in the Kāñcīpuram area without a date.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        source: eor-buddhism-southeast-asia
+        note: The article says Dhammapāla was probably born in Kāñcīpuram in the late fourth century and lived mainly there, and that 'it would seem' Tamil India was an important Theravāda seat in the early fifth century; both are hedged inferences, and the 0400/0450 window is an approximation of 'early fifth century' rather than stated dates.
+    sources:
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: asserts
+        excerpt: Dhammapāla was probably also a Tamil, born in Kāñcīpuram in the late fourth century
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: asserts
+        excerpt: in the early fifth century, Tamil India was an important seat of Buddhist—or, more precisely, Theravāda—culture
+      - key: eor-buddhism-southeast-asia
+        locator: preamble
+        stance: asserts
+        excerpt: the roots of Mon Theravāda lay in the Kāñcīpuram area along the east coast of India

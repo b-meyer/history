@@ -1,0 +1,6 @@
+# Note: A region; Wikidata has no point, so the coords are Pleiades' representative point for it, near Taxila.
+id: gandhara
+type: place
+names: { en: Gandhāra }
+ids: { wikidata: 'Q213651', pleiades: '59818' }
+coords: [72.51, 33.49]

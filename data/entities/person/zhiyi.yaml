@@ -1,0 +1,52 @@
+id: zhiyi
+type: person
+names:
+  en: Zhiyi
+ids:
+  wikidata: Q197778
+claims:
+  - id: zhiyi.founder-of.tiantai
+    predicate: founder-of
+    object: tiantai
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text states the tradition Zhiyi established became known as the Tiantai school.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says the tradition Zhiyi established came to be known as the Tiantai school, though it was his successor Zhanran who first used that name.
+    sources:
+      - key: eor-buddhism-schools-chinese
+        locator: preamble
+        stance: asserts
+        excerpt: The tradition he established came to be known as the Tiantai school
+  - id: zhiyi.active-at.mount-tiantai
+    predicate: active-at
+    object: mount-tiantai
+    when: 05XX/0597
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Zhiyi (538-597) chose Mount Tiantai as his major center, consistent with activity ending at his death in 597.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Zhiyi lived 538-597 and chose Mount Tiantai as his major center; the text does not say when he arrived or that he was still there when he died in 597.
+    sources:
+      - key: eor-buddhism-schools-chinese
+        locator: preamble
+        stance: asserts
+        excerpt: Tiantai Zhiyi (538–597)
+      - key: eor-buddhism-schools-chinese
+        locator: preamble
+        stance: asserts
+        excerpt: based on the name of the mountain in southeastern China (Zhejiang province) chosen as his major center

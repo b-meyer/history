@@ -1,0 +1,5 @@
+id: dunhuang
+type: place
+names: { en: Dunhuang }
+ids: { wikidata: 'Q319114' }
+coords: [94.66, 40.14]

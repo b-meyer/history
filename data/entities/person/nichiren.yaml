@@ -1,0 +1,37 @@
+id: nichiren
+type: person
+names:
+  en: Nichiren
+ids:
+  wikidata: Q311478
+claims:
+  - id: nichiren.founder-of.nichiren-buddhism
+    predicate: founder-of
+    object: nichiren-buddhism
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-buddhism-overview
+        note: 'Graded B scholarly: Nichiren is named among charismatic leaders who founded new Japanese schools in the Kamakura period, though Nichiren Buddhism is not named as such.'
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Nichiren lineages were based on the teachings and practices of the monk Nichiren (1222-1282).
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        source: eor-buddhism-overview
+        note: Nichiren or Lotus Buddhism lineages were based on the teachings of the monk Nichiren (1222–1282).
+    sources:
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: Another series of new lineages that developed were those of Nichiren or Lotus Buddhism, which were based on the teachings and practices associated with the monk Nichiren (1222–1282)
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: a number of new, distinctively Japanese Pure Land and related schools were founded by charismatic leaders such as Hōnen, Shinran, and Nichiren

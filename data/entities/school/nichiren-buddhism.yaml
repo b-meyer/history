@@ -1,0 +1,73 @@
+id: nichiren-buddhism
+type: school
+names:
+  en: Nichiren Buddhism
+ids:
+  wikidata: Q871371
+claims:
+  - id: nichiren-buddhism.branch-of.tiantai
+    predicate: branch-of
+    object: tiantai
+    confidence: C
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded C scholarly: Nichiren 'seems to have believed' he would reform Tendai lineages by returning them to Lotus Sutra devotion; the text treats it as a new lineage, not explicitly a Tendai branch."
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded C scholarly: Nichiren 'seems to have believed' he would reform Tendai lineages by returning them to exclusive Lotus Sūtra devotion, but the text treats his lineages as a new series rather than a branch of Tendai."
+    sources:
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: who seems to have believed that he would reform Tendai lineages through returning them to exclusive practice of devotion to the Lotus Sūtra
+  - id: nichiren-buddhism.active-at.kyoto
+    predicate: active-at
+    object: kyoto
+    when: 1530/1539
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The Nichiren lineage converted followers in urban areas, especially in Kyoto during the 1530s.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded A scholarly: The Nichiren lineage (Hokke shū) converted followers in urban areas, especially in Kyōto during the 1530s.'
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: changed
+        note: 'Graded A scholarly: The text says the Nichiren lineage (Hokke shū) became powerful through leagues and converted followers in urban areas, especially in Kyōto during the 1530s, which matches 1530 to 1539 (it describes a peak of activity, not the full span of Nichiren presence in Kyōto).'
+    sources:
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: The Nichiren lineage (Hokke shū) also became similarly powerful through the development of leagues, although in this case it converted its followers increasingly in urban areas, especially in Kyōto during the 1530s.
+  - id: nichiren-buddhism.active-at.kanto
+    predicate: active-at
+    object: kanto
+    when: 13XX/13XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Nichiren's lineages had moved into rural Kanto as early as the late Kamakura era, and Nichiren himself was from the Kanto region.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Nichiren's lineage moved into rural Kantō as early as the late Kamakura era (which ended 1333), and Nichiren himself came from Kantō; the text gives no closing date.
+    sources:
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: lineages such as Shinran's and Nichiren's had moved to some degree into the rural areas of the eastern area (Kantō) of the main island as early as the late Kamakura era
