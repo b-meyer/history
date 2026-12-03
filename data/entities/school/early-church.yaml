@@ -58,7 +58,7 @@ claims:
   - id: early-church.active-at.jerusalem
     predicate: active-at
     object: jerusalem
-    when: 00XX/03XX
+    when: 00XX/0451
     confidence: B
     basis: scholarly
     origin: ai-extracted
@@ -89,6 +89,20 @@ claims:
         by: claude-opus-5-5
         verdict: changed
         note: "Graded B scholarly: Christianity was born in Jerusalem, Alexander was bishop of Jerusalem in Origen's day (third century), and by the early fourth century Jerusalem was one of five patriarchal centers, which covers both ends of 00XX/03XX, though the second century is not directly attested."
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: "Middle Eastern Christian communities are rooted in the birth and first development of Christianity in Jerusalem, Antioch and Damascus; the text gives no dates, so the span to the school's close at 451 is inferred."
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-origen
+        note: 'Alexander of Jerusalem was a bishop who with Theoctistus let Origen preach and later ordained him, so an organised church stood at Jerusalem in the early-to-mid third century.'
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-eastern-christianity
+        note: 'The first missionaries set out from Jerusalem within a few years of Christ, and by the early fourth century Jerusalem was one of the five church centres; the text gives no continuous statement up to 451.'
     sources:
       - key: eor-christianity-middle-east
         locator: preamble
