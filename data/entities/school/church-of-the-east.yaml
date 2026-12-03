@@ -146,7 +146,7 @@ claims:
   - id: church-of-the-east.active-at.malabar
     predicate: active-at
     object: malabar
-    when: /1599
+    when: 15XX
     confidence: B
     basis: scholarly
     origin: ai-extracted
@@ -164,6 +164,19 @@ claims:
         by: claude-opus-5-5
         verdict: confirmed
         note: Nestorianism reached Malabar (undated) and the converts were reconverted to Roman Catholicism from 1599, though the text adds that many later returned to Nestorianism.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-eastern-christianity
+        note: 'The text has missions in India for a period, well into the fourteenth century, but never names Malabar and gives nothing for the 1500s.'
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: 'Nestorianism reached Malabar and made converts there, and from 1599 to 1663 they were reconverted to Catholicism by Jesuits, so a Nestorian presence before and into 1599 is implied though never stated for the 1500s.'
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: 'Nestorianism reached the Malabar coast and made converts who used the Syriac liturgy, and the reconversion to Rome from 1599 to 1663 puts a Nestorian community there up to 1599; the text gives no date for its arrival, so 15XX is inferred rather than stated.'
     sources:
       - key: eor-nestorian-church
         locator: preamble
