@@ -1,0 +1,28 @@
+- key: eor-buddhism-schools-chinese
+  locator: preamble
+  excerpt: 'The word Chan transcribes the Sanskrit dhyāna, meaning "concentration meditation."'
+  passage: 2d564c613d0a65d5
+- key: eor-buddhism-overview
+  locator: preamble
+  excerpt: 'In China and Japan, Chan and Zen, with their emphasis on firm discipline'
+  passage: fc1298c1d77eeb7d
+- key: eor-buddhism-tibet
+  locator: preamble
+  excerpt: 'The Chinese Chan master Moheyan was invited to central Tibet'
+  passage: 2a47f108c92fd4c5
+- key: eor-buddhism-korea
+  locator: preamble
+  excerpt: 'the introduction of the Chan teachings, known in Korea as Sŏn'
+  passage: e5f7922cfa08f8c5
+- key: eor-buddhism-southeast-asia
+  locator: preamble
+  excerpt: 'the Chan (Viet., Thien) school, allegedly first established in 580 ce by Ti-ni-da-luʾu-chi'
+  passage: 3f48ad3637cb9fee
+- key: eor-vietnamese-religion
+  locator: preamble
+  excerpt: 'Distinctly autochthonous dhyāna (thiên ; Chin., chan ) sects sprang up in the course of the centuries'
+  passage: ab3dc3334f8d59cc
+- key: eor-buddhism-japan
+  locator: preamble
+  excerpt: 'those focused on sitting meditation (Zen; Chinese, Chan), which particularly drew upon beliefs and practices of contemporary Buddhism in Song Dynasty China'
+  passage: b5dce12b9162af58

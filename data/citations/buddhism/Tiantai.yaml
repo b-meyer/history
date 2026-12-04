@@ -1,0 +1,20 @@
+- key: eor-buddhism-overview
+  locator: preamble
+  excerpt: 'the Tiantai and Huayan schools, which originated in China'
+  passage: 6a6515f4546221fc
+- key: eor-buddhism-schools-chinese
+  locator: preamble
+  excerpt: 'often referred to as Sui-Tang schools because of the timing of their emergence during those dynasties (sixth to eighth centuries)'
+  passage: cb0e69cda7357d3b
+- key: eor-buddhism-china
+  locator: preamble
+  excerpt: 'the Pure Land tradition, which received its first formal list of unbroken patriarch succession from Tiantai writers in the thirteenth century'
+  passage: 552395a634ee659a
+- key: eor-buddhism-korea
+  locator: preamble
+  excerpt: "Ch'ŏnt'ae teachings are known to have been present on the peninsula prior to Ŭich'ŏn's time"
+  passage: e30fd35b17e3b29c
+- key: eor-buddhism-japan
+  locator: preamble
+  excerpt: 'Saichō (c. 767–822) and Kūkai (774–835), who respectively founded the lineages of Tendai and Shingon'
+  passage: e4e522cb8d52f24b

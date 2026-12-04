@@ -1,0 +1,16 @@
+- key: eor-buddhism-schools-chinese
+  locator: preamble
+  excerpt: 'the Buddha Amitābha ("Infinite Light," also given as Amitāyus, "Infinite Lifespan") and his paradise, the "pure land" (jingtu ) or "land of bliss"'
+  passage: 7a0ac1748cb37d3e
+- key: eor-buddhism-overview
+  locator: preamble
+  excerpt: 'In the East Asian Mahāyāna areas the most important development was the increasing prominence of the Pure Land schools in the early centuries of the second millennium ce.'
+  passage: c784927926cfa846
+- key: eor-buddhism-india
+  locator: preamble
+  excerpt: 'can be seen as primarily a Buddhist development'
+  passage: dfcb129f31d24f67
+- key: eor-buddhism-japan
+  locator: preamble
+  excerpt: 'the practice of the nenbutsu, that is, of chanting the name of the Buddha Amida (Sanskrit, Amitābha) in hopes of birth in his Pure Land at the time of death'
+  passage: 7c287718131f1a0e

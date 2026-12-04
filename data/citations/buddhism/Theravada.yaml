@@ -1,0 +1,20 @@
+- key: eor-buddhism-schools-early-doctrinal
+  locator: preamble
+  excerpt: 'the only early Buddhist sect to thrive after spreading outside of India is the Theravāda'
+  passage: d02e74d3e264d339
+- key: eor-buddhism-india
+  locator: preamble
+  excerpt: 'It lives on in a school that refers to itself as the Theravāda, a Sinhala derivative of the Sthavira school. It spread throughout Southeast Asia'
+  passage: f874448adb0e155f
+- key: eor-councils-buddhist
+  locator: preamble
+  excerpt: "Aśoka's son Mahinda, a Buddhist monk, was sent to Sri Lanka"
+  passage: ac1e5bd5a35665f8
+- key: eor-buddhism-overview
+  locator: preamble
+  excerpt: "Buddhaghosa's Visuddhimagga (Path of Purification), written in the Theravādin context in Sri Lanka"
+  passage: bd3c31da609f883a
+- key: eor-buddhism-southeast-asia
+  locator: preamble
+  excerpt: 'the roots of Mon Theravāda lay in the Kāñcīpuram area'
+  passage: 765fee9d44a64483

@@ -1,0 +1,24 @@
+- key: eor-buddhism-tibet
+  locator: preamble
+  excerpt: 'the dominant, institutional religious system of Tibet is Buddhism'
+  passage: 8d8d14e6d9d0b39b
+- key: eor-buddhism-overview
+  locator: preamble
+  excerpt: 'In Tibet and Mongolia, as one would expect given their Vajrayāna ethos'
+  passage: 7f9b1e0f940195dd
+- key: eor-councils-buddhist
+  locator: preamble
+  excerpt: 'After the great monastery at Bsam yas was completed in 787'
+  passage: d8c04a9f279fb5f6
+- key: eor-buddhism-central-asia
+  locator: preamble
+  excerpt: 'the latter dating to the eighth and ninth centuries when the Tibetan empire occupied most of Eastern Turkestan'
+  passage: 35eff3bd03afec0a
+- key: eor-buddhism-mongolia
+  locator: preamble
+  excerpt: 'In 1247, the first Tibetan Buddhist lama came to the court of a Mongol prince.'
+  passage: 33e3f13a1ba11d50
+- key: eor-buddhism-china
+  locator: preamble
+  excerpt: "named the Tibetan prelate Blo gros rgyal mtshan (Lodro Gyaltsen, the 'Phags pa bla ma, 1235–1280) the imperial preceptor in 1260"
+  passage: 076402c5a0edcb82

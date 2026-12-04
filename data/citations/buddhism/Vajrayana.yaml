@@ -1,0 +1,20 @@
+- key: eor-buddhism-overview
+  locator: preamble
+  excerpt: 'The Vajrayāna (Diamond Vehicle), which is also known as Mantrayāna (Sacred Sounds Vehicle), Esoteric Buddhism, or Tantric Buddhism'
+  passage: 1a147c9e65ea4c4d
+- key: eor-buddhism-tibet
+  locator: preamble
+  excerpt: 'so-called because the primary symbol of this branch of Mahāyāna Buddhism is the vajra'
+  passage: c1418687b35e2dee
+- key: eor-buddhism-india
+  locator: preamble
+  excerpt: 'The word vajra means both "diamond" and "cudgel."'
+  passage: 48b35d5f730f9615
+- key: eor-buddhism-schools-chinese
+  locator: preamble
+  excerpt: 'Esoteric Buddhism (mijiao ) was introduced to China by three foreign missionaries in the eighth century'
+  passage: ed95e0e393de9b3d
+- key: eor-buddhism-southeast-asia
+  locator: preamble
+  excerpt: 'seems to have been dominated by an eclectic form of Mahāyāna Tantrism'
+  passage: ff504e9339a49cdc
