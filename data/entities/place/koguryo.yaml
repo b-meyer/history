@@ -1,0 +1,6 @@
+# Note: A region (the kingdom); the coords are Wikidata's point for it.
+id: koguryo
+type: place
+names: { en: Koguryŏ }
+ids: { wikidata: 'Q28370' }
+coords: [126.67, 41.04]

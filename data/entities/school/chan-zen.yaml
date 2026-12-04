@@ -74,3 +74,170 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: Zen lineages increasingly took unique positions among the newer lineages with their success at winning the patronage of the Ashikaga (Muromachi) shogunate, which came particularly to promote Rinzai Zen lineages and the Five Mountains system from the late fourteenth century on.
+  - id: chan-zen.active-at.fujian
+    predicate: active-at
+    object: fujian
+    when: 0907~/..
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: After the Tang fell, Chan's distinctive encounter-dialogue became public in the Min regime (Fujian), and Chan kept its dominance in monasteries from the Song on, though the text does not say Fujian specifically to the present.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-buddhism-overview
+        note: The text says Chan succeeded in China during Sui and Tang (598-907) but names no Fujian and gives no 0907~ start or continuation to the present.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says Chan's distinctive features became public after the fall of the Tang in the Min regime of what is now Fujian, and that Chan kept its dominance in monasteries throughout the country from the Song onward; it does not name Fujian for the open end, so that end is inferred from the nationwide dominance.
+    sources:
+      - key: eor-buddhism-schools-chinese
+        locator: preamble
+        stance: asserts
+        excerpt: in the Min regime of the far southeast (in what is now Fujian province), that the most distinctive features of the school
+      - key: eor-buddhism-schools-chinese
+        locator: preamble
+        stance: asserts
+        excerpt: various "houses" and other sublineages developed with Chan, which retained its dominance in monastic institutions throughout the country
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: Sui and Tang period (598–907)
+  - id: chan-zen.active-at.samye
+    predicate: active-at
+    object: samye
+    when: 078X/079X
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-buddhism-overview
+        note: The text places the Chan versus Indian debate at the Council of Lhasa under Khri srong lde btsan (755-797), naming no Samye and no 078X-079X dates.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded C scholarly: The text says Moheyan was invited to central Tibet and debated Kamalasila at Bsam yas after the 780s conquest of Dunhuang, but gives no explicit date for the debate and says nothing about how long Chan remained active there.'
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        source: eor-buddhism-overview
+        note: The text says the Chan master Moheyan was invited to central Tibet and debated Kamalasila at Bsam yas (founded c. 779) after the 780s conquest of Dunhuang under Khri Srong lde'u btsan (d. c. 797), so the 780s-790s span fits but is inferred, not stated as a date.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        source: eor-buddhism-overview
+        note: The text places the Chan master Moheyan's invitation and debate at Bsam yas (founded c. 779) right after the 780s conquest of Dunhuang, and eor-buddhism-overview puts the Chan-Indian debate in the reign of Khri srong lde btsan (755-797); neither source dates the debate itself, so 078X-079X is inferred from order and reign.
+    sources:
+      - key: eor-buddhism-tibet
+        locator: preamble
+        stance: asserts
+        excerpt: The Chinese Chan master Moheyan was invited to central Tibet and became involved in a debate or discussion at Bsam yas
+      - key: eor-buddhism-tibet
+        locator: preamble
+        stance: asserts
+        excerpt: During the 780s, Khri Srong lde'u btsan's armies conquered Dunhuang
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: in which a Chinese party representing a Chan "sudden enlightenment" point of view debated an Indian group
+  - id: chan-zen.active-at.silla
+    predicate: active-at
+    object: silla
+    when: 07XX/09XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Sŏn was introduced in Unified Silla and eight further mountain Sŏn sites were founded in the eighth and ninth centuries.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text dates the introduction of Sŏn to the Unified Silla period and says Korean adepts founded eight more mountain Sŏn sites in the eighth and ninth centuries (the earlier Pŏmnang transmission, fl. 632–646, is only attributed), so 07XX–09XX holds, with Silla ending in 935.
+    sources:
+      - key: eor-buddhism-korea
+        locator: preamble
+        stance: asserts
+        excerpt: 'One of the most momentous developments in the history of Korean Buddhism occurred during the Unified Silla period: the introduction of the Chan teachings, known in Korea as Sŏn.'
+      - key: eor-buddhism-korea
+        locator: preamble
+        stance: asserts
+        excerpt: During the eighth and ninth centuries, other Korean adepts returning from the mainland established eight other mountain Sŏn sites
+  - id: chan-zen.active-at.koryo
+    predicate: active-at
+    object: koryo
+    when: 10XX/..
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Koryŏ Sŏn is shown by Ŭich'ŏn combining the Nine Mountains schools and by the Chogye-chong, still predominant today, though no 10XX start is stated.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Ŭich'ŏn (1055–1101) tried to combine the Nine Mountains Sŏn schools, Chinul founded the Chogye-chong, and the text says it 'has retained' its predominance 'down to the present'; the 10XX start is conservative, since the Nine Mountains came over from Silla, and the open end runs past the Koryŏ dynasty (937–1392).
+    sources:
+      - key: eor-buddhism-korea
+        locator: preamble
+        stance: asserts
+        excerpt: by seeking to combine both the Nine Mountains and scholastic schools into a revived Ch'ŏnt'ae school
+      - key: eor-buddhism-korea
+        locator: preamble
+        stance: asserts
+        excerpt: the Chogye-chong would remain the predominant school of Korean Buddhism, a position it has retained down to the present
+  - id: chan-zen.active-at.vietnam
+    predicate: active-at
+    object: vietnam
+    when: 0580/
+    confidence: C
+    basis: tradition
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text says Chan was allegedly established in 580 and was the major Vietnamese tradition, but 1224 is only the end of the Ly dynasty, and nothing says Chan ended then.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-vietnamese-religion
+        note: The text says only that distinctly autochthonous thiên (dhyana) sects sprang up 'in the course of the centuries'; it gives no dates, so the 0580 start and 1224 end are not supported.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-vietnamese-religion
+        note: 'Graded C scholarly: The Chan (Thien) school was allegedly first established in Vietnam in 580 by Ti-ni-da-luu-chi and was the major Buddhist tradition there; the source hedges the founding date and gives no end.'
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded C tradition: The Southeast Asia article says the Chan (Thien) school was 'allegedly' first established in Vietnam in 580 by Ti-ni-da-lu'u-chi and became the major Buddhist tradition there, so the 580 start rests on a hedged traditional account."
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded C tradition: The source says Chan (Thien) was 'allegedly first established in 580 ce by Ti-ni-da-luʾu-chi' and became the major Buddhist tradition in Vietnam, so the 580 start rests on a traditional account the author flags as alleged."
+    sources:
+      - key: eor-buddhism-southeast-asia
+        locator: preamble
+        stance: reports
+        excerpt: the Chan (Viet., Thien) school, allegedly first established in 580 ce by Ti-ni-da-luʾu-chi, was the major Buddhist tradition in Vietnam
+      - key: eor-buddhism-southeast-asia
+        locator: preamble
+        stance: asserts
+        excerpt: they looked to China for cultural inspiration even after they achieved independence under the Ly dynasty (1009–1224)
+      - key: eor-vietnamese-religion
+        locator: preamble
+        stance: asserts
+        excerpt: Distinctly autochthonous dhyāna (thiên ; Chin., chan ) sects sprang up in the course of the centuries

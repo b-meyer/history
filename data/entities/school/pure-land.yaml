@@ -74,3 +74,36 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: Rennyo went on to take advantage of the new wealth, land, and military strength to establish the Honganji temple in the capital of Kyōto in 1496.
+  - id: pure-land.active-at.mount-wutai
+    predicate: active-at
+    object: mount-wutai
+    when: 08XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Melodic recitation of Amitabha's name was centered on Mount Wutai and transmitted to Japan by Ennin (794-864), within the seventh-and-eighth-century emergence of Pure Land practice; exact bounds are not given.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Under the Tang, melodic recitation of Amitabha's name developed most notably on Mount Wutai and was carried to Japan by Ennin (794-864), which supports the 800s; the 700s start comes only from the general 'seventh and eighth centuries' framing.
+      - on: 2026-12-04
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Pure Land recitation was practiced at Mount Wutai and transmitted to Japan by Ennin (794-864), placing it in the 800s, though no explicit date range is given.
+      - on: 2026-12-04
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says melodic recitation of Amitabha's name developed most notably on Mount Wutai and was carried to Japan by Ennin (794-864), which places Pure Land practice there in the 800s, though no year is stated.
+    sources:
+      - key: eor-buddhism-schools-chinese
+        locator: preamble
+        stance: asserts
+        excerpt: This occurred most notably on Mount Wutai in Shanxi, from which the melodic recitation of Amitābha's name was transmitted to Japan by the famous pilgrim Ennin (794–864) and others.
+      - key: eor-buddhism-schools-chinese
+        locator: preamble
+        stance: asserts
+        excerpt: 'In the seventh and eighth centuries, three modes of religious practice emerged that were to become enduring features of Chinese Buddhism: Pure Land devotionalism'

@@ -1,0 +1,89 @@
+id: huayan
+type: school
+names:
+  en: Huayan/Kegon
+ids:
+  wikidata: Q1198075
+claims:
+  - id: huayan.branch-of.mahayana
+    predicate: branch-of
+    object: mahayana
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text lists Huayan among Mahayana groups that originated in China.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The overview lists the Huayan school, originating in China, among the Mahayana groups that gave Mahayana teachings scholastic form.
+    sources:
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: These teachings were given scholastic forms in various Mahāyāna groups such as the Mādhyamika and Yogācāra schools, which originated in India, and the Tiantai and Huayan schools, which originated in China.
+  - id: huayan.active-at.silla
+    predicate: active-at
+    object: silla
+    when: 0668/
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The Wŏnyung-chong Hwaŏm school and Wŏnhyo and Ŭisang belong to Unified Silla from 668, but the text gives no end in the 700s and places the schools' consolidation across the whole period.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: flagged
+        note: The Wŏnyung-chong (the early Korean Hwaŏm/Huayan branch) is named as one of the five schools of Unified Silla (668–935), and Wŏnhyo and Ŭisang's approaches became hallmarks 'from that time onward', so nothing in the text supports an end in the 700s.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: After the 668 unification the Wonyung-chong, the early Korean Hwaom (Huayan) school, was one of five schools, with Wonhyo and Uisang as leading figures; the text ties Huayan to the Unified Silla period starting 668 and gives no end.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: In Unified Silla (from 668) the Wonyung-chong, the early Korean branch of Huayan, was one of five major schools, and Wonhyo and Uisang shaped Huayan thought, but 668 is the start of the period rather than a stated founding date for the school.
+    sources:
+      - key: eor-buddhism-korea
+        locator: preamble
+        stance: asserts
+        excerpt: After the unification of the peninsula under the Silla banner in 668, the fortunes of the new religion expanded on an unprecedented scale.
+      - key: eor-buddhism-korea
+        locator: preamble
+        stance: asserts
+        excerpt: the Wŏnyung-chong, which was the early Korean branch of the Flower Garland (Kor., Hwaŏm; Chin., Huayan) school
+      - key: eor-buddhism-korea
+        locator: preamble
+        stance: asserts
+        excerpt: such important scholiasts as Wŏnhyo (617–686) and Ŭisang (625–702) forged approaches to Buddhist philosophy
+  - id: huayan.active-at.nara
+    predicate: active-at
+    object: nara
+    when: 075X/13XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Kegon was added in the 750s with Todaiji and Todaiji (Kegon, Shingon) is listed among kenmitsu monasteries into the Kamakura-Muromachi era; the end bound is not stated.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: 'Kegon was added to the Nara lineages with the completion of Tōdaiji in the 750s, and Tōdaiji (Nara: Kegon) appears among kenmitsu monasteries in the Kamakura–Muromachi section covering the thirteenth and fourteenth centuries.'
+    sources:
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: Kegon (Skt. Avatamsaka), the last of which seems to have been added only with the ongoing completion of construction of the head temple of the provincial system, Tōdaiji, in the 750s
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: 'Tōdaiji (Nara: Kegon, Shingon)'

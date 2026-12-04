@@ -1,0 +1,148 @@
+id: tiantai
+type: school
+names:
+  en: Tiantai/Tendai
+ids:
+  wikidata: Q668188
+claims:
+  - id: tiantai.branch-of.mahayana
+    predicate: branch-of
+    object: mahayana
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text lists Tiantai among Mahayana groups that originated in China.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The overview lists the Tiantai school, originating in China, among the Mahayana groups that gave Mahayana teachings scholastic form.
+    sources:
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: These teachings were given scholastic forms in various Mahāyāna groups such as the Mādhyamika and Yogācāra schools, which originated in India, and the Tiantai and Huayan schools, which originated in China.
+  - id: tiantai.active-at.mount-tiantai
+    predicate: active-at
+    object: mount-tiantai
+    when: 05XX/12XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Mount Tiantai was Zhiyi's major center and 'home-mountain' monks were based there in the Song (to 1279), though the text gives no end date.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-buddhism-china
+        note: The text only says the Tiantai School is named for its monastic home Mount Tiantai in Zhejiang; it gives no dates, so the 05XX-12XX span is not supported by this passage.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Zhiyi (538-597) chose Mount Tiantai as his major center, and in the Song (960-1279) the home-mountain faction was based there; the text never says activity there stopped in the 1200s, so the end date is only the close of the Song.
+    sources:
+      - key: eor-buddhism-schools-chinese
+        locator: preamble
+        stance: asserts
+        excerpt: The tradition he established came to be known as the Tiantai school, based on the name of the mountain in southeastern China (Zhejiang province) chosen as his major center
+      - key: eor-buddhism-schools-chinese
+        locator: preamble
+        stance: asserts
+        excerpt: Later developments in Chinese Tiantai include the emergence of "home-mountain" and "off-mountain" factions in the Song dynasty, with monks based either on Mount Tiantai or elsewhere
+      - key: eor-buddhism-china
+        locator: preamble
+        stance: asserts
+        excerpt: Followers of the Tiantai School (named for its monastic home, Mount Tiantai, in Zhejiang)
+  - id: tiantai.active-at.mount-hiei
+    predicate: active-at
+    object: mount-hiei
+    when: 0805/..
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: Start of 805 is supported, but the text does not end Tendai at Hiei in 1868; the Meiji purge stormed the Hie Shrine of Enryakuji and the institutional presence 'perdures'.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: 'Saichō returned in 805 and founded his Tendai precepts platform at Mount Hiei, Enryakuji is listed as Mount Hiei: Tendai in the medieval era, and the complex was still there when the Hie Shrine was stormed in 1868; 1868 is a last mention, not an end.'
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: flagged
+        note: "The text has Saichō return in 805 and found Tendai at his Mount Hiei complex, and shows Enryakuji (Mount Hiei: Tendai) still standing when the Hie Shrine was stormed in 1868, but nothing marks 1868 as an end of Tendai at Hiei, so the closed end is unsupported (it should be open, `..`), and the 805 start comes from Saichō's return rather than a dated founding at Hiei."
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Saicho, trained in Tiantai, returned in 805 and set up a precepts platform at his Mount Hiei complex; Enryakuji (Tendai) is listed among major monasteries and was still there in 1868, though 805 is his return date rather than a stated founding date and the text never says the temple survives today.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Saicho returned from Tiantai training in 805 and founded his Tendai lineage at the temple complex he had established on Mount Hiei, and Enryakuji at Mount Hiei is still attested as a Tendai monastery in the medieval and Meiji sections, but the text never explicitly states that Tendai is there today, so the open end is inferred.
+    sources:
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: Saichō, who trained primarily in Tian-tai Buddhism there, with some studies of esoteric Buddhism as well, returned first in 805 and gained the patronage of Kanmu.
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: Saichō established a precepts platform at the temple complex he had established at Mount Hiei
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: 'Enryakuji (Mount Hiei: Tendai)'
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: stormed the Hie Shrine, part of the larger Enryakuji temple complex at Mount Hiei
+  - id: tiantai.active-at.koryo
+    predicate: active-at
+    object: koryo
+    when: 09XX/1392
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-buddhism-schools-chinese
+        note: The text only says Korean scholar-monks of the eleventh and twelfth centuries systematized Zhiyi's formulations; it gives nothing for the 900s or an end in 1424.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Ch'ŏnt'ae existed before Ŭich'ŏn (Ch'egwan d. 971) and was merged into the Sŏn school by Sejong's 1424 proclamation.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Ch'ŏnt'ae teachings were on the peninsula before Ŭich'ŏn, with Ch'egwan (d. 971) given as the example, and Sejong's 1424 proclamation folded the Ch'ŏnt'ae school into the single Sŏn school; that 1424 end falls in the Chosŏn era, after Koryŏ ended in 1392.
+      - on: 2026-12-04
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Ch'onťae adept Ch'egwan (d. 971) and Ŭich'ŏn's revival fall within Koryŏ (937-1392), though the school was only merged into Sŏn in 1424 under Chosŏn.
+      - on: 2026-12-04
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Ch'ont'ae teachings were on the peninsula before Uich'on, with Ch'egwan (d. 971) a Korean Ch'ont'ae adept, Uich'on revived the school in the 11th century, and the Koryo period ends with the Choson founding in 1392.
+    sources:
+      - key: eor-buddhism-korea
+        locator: preamble
+        stance: asserts
+        excerpt: Ch'egwan (d. 971), a renowned Korean Ch'ŏnt'ae adept
+      - key: eor-buddhism-korea
+        locator: preamble
+        stance: asserts
+        excerpt: With the advent of the Chosŏn dynasty in 1392
+      - key: eor-buddhism-schools-chinese
+        locator: preamble
+        stance: asserts
+        excerpt: Korean scholar-monks in the eleventh and twelfth centuries combined Zhiyi's various formulations into a neatly organized doctrinal system

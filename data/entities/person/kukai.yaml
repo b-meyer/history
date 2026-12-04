@@ -1,0 +1,62 @@
+id: kukai
+type: person
+names:
+  en: Kūkai
+ids:
+  wikidata: Q222227
+claims:
+  - id: kukai.founder-of.shingon
+    predicate: founder-of
+    object: shingon
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-buddhism-schools-chinese
+        note: "Graded B scholarly: Esoteric Buddhism became a systematic school in Japan through Kukai's creative efforts; the text does not use the name Shingon."
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Saicho and Kukai 'respectively founded the lineages of Tendai and Shingon'.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        source: eor-buddhism-schools-chinese
+        note: Kūkai (774–835) founded the Shingon lineage.
+    sources:
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: Saichō (c. 767–822) and Kūkai (774–835), who respectively founded the lineages of Tendai and Shingon
+      - key: eor-buddhism-schools-chinese
+        locator: preamble
+        stance: asserts
+        excerpt: as an incipient systematic school (which it became in Japan, through the creative efforts of Kūkai)
+  - id: kukai.active-at.chang-an
+    predicate: active-at
+    object: chang-an
+    when: 0804/0806
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Kukai went to China in 804, studied at Chang-an under Hui-kuo, and returned in 806.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Kūkai went to China in 804, studied in Chang-an under Hui-kuo, and returned in 806; the text does not say he spent the whole span in Chang-an.
+    sources:
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: Kūkai also went to China in 804 but returned a year later than Saichō, in 806.
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: in the Chinese imperial capital of Chang-an under the monk Hui-kuo

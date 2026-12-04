@@ -69,3 +69,160 @@ claims:
         locator: preamble
         stance: reports
         excerpt: According to Yijing, the dominant tradition in Champa was that of the Āryasammatīya nikāya, but the Sarvāstivādins were also present.
+  - id: sarvastivada.active-at.gandhara
+    predicate: active-at
+    object: gandhara
+    when: -02XX/
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The Sarvastivadins began converting Gandhara in the last three centuries bce, but the text gives no end around 100 ce for their presence there.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-councils-buddhist
+        note: The text places Kaniska's Sarvastivadin council about 100 ce probably in Gandhara (possibly Kashmir), which fits the end date, but it says nothing supporting a start in the 200s bce.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        source: eor-councils-buddhist
+        note: The Sarvastivadins, traditionally from Kashmir under Asoka, began converting Gandhara and Kapisa during the last three centuries BCE, and Kaniska sponsored a Sarvastivada council probably in Gandhara about 100 CE; the text says other sects there are unknown and gives no end.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: changed
+        note: "Graded C scholarly: The text says it is not known exactly which sects were in Gandhara in the last three centuries BCE, but 'it seems' the Sarvastivadins (traditionally from Kashmir under Asoka) began converting it, and Kaniska's Sarvastivadin council about 100 CE was probably held in Gandhara, so the 200s BCE start is hedged."
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says that during the last three centuries BCE, from Aśoka's mid-third-century expansion on, 'it seems' the Sarvāstivādins began converting Gandhara and Kapiśa, though it admits we do not know exactly which sects were there; Kaniṣka's council around 100 CE, probably in Gandhara, shows they were still present later.
+    sources:
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: asserts
+        excerpt: during the last three centuries bce—in the mountainous areas of the northwest, then called Gandhara and Kapiśa
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: asserts
+        excerpt: It seems, however, that the Sarvāstivādins, traditionally believed to have originated in nearby Kashmir during the reign of Aśoka, began the conversion of these lands to Buddhism
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: asserts
+        excerpt: Near the end of his reign, about 100 ce, Kaniṣka sponsored a council, probably in Gandhara (but possibly in Kashmir), to consider the doctrines of the Sarvāstivādin school.
+  - id: sarvastivada.active-at.kashmir-northwest
+    predicate: active-at
+    object: kashmir
+    when: -0249~/06XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The Sarvastivadins were clearly in a majority over all of northwest India to Kashmir from the mid-third century bce to at least the seventh century ce.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The article says the Sarvāstivādins were clearly in a majority over all of northwest India, from the upper Ganges Basin to Kashmir, from the mid-third century BCE to at least the seventh century CE, matching both ends of the date.
+    sources:
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: asserts
+        excerpt: The Sarvāstivādins were clearly in a majority over all of northwest India, from the upper Ganges Basin to Kashmir, from the mid-third century bce to at least the seventh century ce.
+  - id: sarvastivada.active-at.kucha
+    predicate: active-at
+    object: kucha
+    when: 06XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The cave monasteries of Kucha, Karashahr and Turfan became strongholds of the Sarvastivada, and Sanskrit texts stayed in use to the end of Buddhism there, but the text says the process is hard to date and gives no 6th-century statement.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-buddhism-schools-early-doctrinal
+        note: 'Graded C scholarly: Sarvastivadins and Mulasarvastivadins were extremely numerous and nearly alone in all of Central Asia in the seventh century, but Kucha is not named.'
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The Kučā cave monasteries became Sarvāstivāda strongholds (though the article says the process is hard to date), and Yijing's seventh-century report puts Sarvāstivādins/Mūlasarvāstivādins as nearly alone in all of Central Asia.
+    sources:
+      - key: eor-buddhism-central-asia
+        locator: preamble
+        stance: asserts
+        excerpt: the cave monasteries in the oases of Kučā, Karašahr and Turfan became strongholds of the Sarvāstivāda
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: reports
+        excerpt: Sects were found in Southeast Asia, Indonesia, Central Asia, and China in the first few centuries of the common era, especially in the seventh century.
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: reports
+        excerpt: These two groups were extremely numerous and nearly alone in all of Central Asia
+  - id: sarvastivada.active-at.kocho
+    predicate: active-at
+    object: kocho
+    when: 06XX
+    confidence: C
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded C scholarly: Tocharian texts found mostly at Kucha, Karashahr and Turfan belong to the Sarvastivadins, but the text names Turfan (not Kocho specifically) and gives no date, so 06XX is not directly supported.'
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-buddhism-schools-early-doctrinal
+        note: 'Graded C scholarly: Sarvastivadins and Mulasarvastivadins were extremely numerous and nearly alone in all of Central Asia in the seventh century, but Kocho is not named.'
+    sources:
+      - key: eor-buddhism-central-asia
+        locator: preamble
+        stance: asserts
+        excerpt: Texts in Tocharian, the easternmost Indo-European language, which have been found mostly in Kučā, Karašahr, and Turfan, belong to the literature of the Sarvāstivādins
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: reports
+        excerpt: Sects were found in Southeast Asia, Indonesia, Central Asia, and China in the first few centuries of the common era, especially in the seventh century.
+      - key: eor-buddhism-schools-early-doctrinal
+        locator: preamble
+        stance: reports
+        excerpt: These two groups were extremely numerous and nearly alone in all of Central Asia
+  - id: sarvastivada.active-at.srikshetra
+    predicate: active-at
+    object: srikshetra
+    when: 06XX
+    confidence: B
+    basis: primary
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: 'Graded B scholarly: Yijing in the seventh century reports the Aryamulasarvastivada among the schools at Srikshetra (Prome), and the text calls the Mulasarvastivada a branch of the Sarvastivadin tradition.'
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Yijing, who visited Srikshetra in the seventh century, reports the Aryamulasarvastivada there, and the text calls the Mulasarvastivada a branch of the Sarvastivadin tradition 'according to one tradition'.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The article says Yijing in the seventh century reported the Āryamūlasarvāstivāda at Śrīkṣetra (Prome), and that the Mūlasarvāstivāda was, by one tradition, a branch of the Sarvāstivādin tradition.
+    sources:
+      - key: eor-buddhism-southeast-asia
+        locator: preamble
+        stance: reports
+        excerpt: mentions the presence of not only Theravādins (Āryasthaviras) but also the Āryamahāsāṃghika, Āryamūl-asarvāstivāda, and Āryasammatīya schools
+      - key: eor-buddhism-southeast-asia
+        locator: preamble
+        stance: reports
+        excerpt: The Mūlasarvāstivāda, according to one tradition, was one of the seven branches of the Sarvāstivādin tradition

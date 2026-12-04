@@ -1,0 +1,77 @@
+id: shinran
+type: person
+names:
+  en: Shinran
+ids:
+  wikidata: Q512934
+claims:
+  - id: shinran.founder-of.jodo-shinshu
+    predicate: founder-of
+    object: jodo-shinshu
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        source: eor-buddhism-overview
+        note: 'Graded B scholarly: Shinran is listed among charismatic leaders who founded new Japanese Pure Land schools, without naming Jodo Shinshu.'
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: The text refers to 'Shinran and the True Pure Land lineages he founded'.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        source: eor-buddhism-overview
+        note: The text speaks of Shinran and the True Pure Land lineages he founded.
+    sources:
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: it was only with Shinran and the True Pure Land lineages he founded that Buddhist clerics began to openly marry
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: a number of new, distinctively Japanese Pure Land and related schools were founded by charismatic leaders such as Hōnen, Shinran, and Nichiren
+  - id: shinran.born
+    predicate: born
+    when: 1173
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Shinran is given as (1173-1262).
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Shinran's dates are given as 1173–1262.
+    sources:
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: including that of Shinran (1173–1262)
+  - id: shinran.died
+    predicate: died
+    when: 1262
+    confidence: A
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Shinran is given as (1173-1262).
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Shinran's dates are given as 1173–1262.
+    sources:
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: including that of Shinran (1173–1262)

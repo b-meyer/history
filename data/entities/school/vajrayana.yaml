@@ -68,3 +68,124 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: the construction of the University of Vikramaśīla under Dharmapāla about the year 800 marks the beginning of the Tantric period
+  - id: vajrayana.active-at.odantapuri
+    predicate: active-at
+    object: odantapuri
+    when: 0760~/10XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-buddhism-overview
+        note: The cited passage only defines the Vajrayana and its alternate names; Odantapuri is never mentioned.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Odantapuri is dated c. 760, Tantra played a central role in Pala-era universities, and Atisa (1042 departure) was head master of Odantapuri under Bheyapala, covering the 0760~ to 10XX span.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text dates Odantapuri's Pala founding to c. 760, says Tantra played a central role in Buddhist universities especially under the Palas, and makes Atisa (982-1054), who studied Tantra, head master of Odantapuri before 1042; Vajrayana at Odantapuri itself and both ends of the range are inferred from this, not stated outright.
+    sources:
+      - key: eor-buddhism-india
+        locator: preamble
+        stance: asserts
+        excerpt: who soon favored the institutions they had founded—Vikramaśīla (c. 800), Odantapurī (c. 760)
+      - key: eor-buddhism-india
+        locator: preamble
+        stance: asserts
+        excerpt: Especially during the Pāla dynasty, Tantric practices and speculation played a central role in Buddhist universities.
+      - key: eor-buddhism-india
+        locator: preamble
+        stance: asserts
+        excerpt: was head master (upādhyāya ) of Vikramaśīla and Odantapurī at the time of King Bheyapāla
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: The Vajrayāna (Diamond Vehicle), which is also known as Mantrayāna (Sacred Sounds Vehicle), Esoteric Buddhism, or Tantric Buddhism
+  - id: vajrayana.active-at.pagan
+    predicate: active-at
+    object: pagan
+    when: 09XX/10XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-buddhism-overview
+        note: The cited passage only defines the Vajrayana and its alternate names; Pagan is never mentioned.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: In the tenth and eleventh centuries Pagan Buddhism seems to have been dominated by an eclectic form of Mahayana Tantrism (the Ari), which fits the 09XX-10XX span though the text hedges with 'seems'.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says Buddhism in the Pagan-Irrawaddy basin in the tenth and eleventh centuries 'seems to have been' dominated by an eclectic Mahayana Tantrism (the Ari, plus murals of deities with consorts), and the overview equates Tantric Buddhism with the Vajrayana.
+    sources:
+      - key: eor-buddhism-southeast-asia
+        locator: preamble
+        stance: asserts
+        excerpt: During the tenth and eleventh centuries, the Buddhism present among people of the Pagan-Irrawaddy River basin seems to have been dominated by an eclectic form of Mahāyāna Tantrism
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: The Vajrayāna (Diamond Vehicle), which is also known as Mantrayāna (Sacred Sounds Vehicle), Esoteric Buddhism, or Tantric Buddhism
+  - id: vajrayana.active-at.chang-an
+    predicate: active-at
+    object: chang-an
+    when: 0716/08XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Subhakarasimha arrived in Chang'an in 716 and the esoteric initiation lineages seem not to have been transmitted after the ninth century.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-buddhism-overview
+        note: The text says only that the Zhenyan (Vajrayana) school introduced masses for the dead into China, with no Chang'an and no 0716-08XX dates.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-buddhism-japan
+        note: The text only has Kukai studying esoteric Buddhism at Chang-an under Hui-kuo around 804-806; nothing supports the 716 start.
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: flagged
+        source: eor-buddhism-india
+        note: The text supports only Subhakarasimha arriving in Ch'ang-an in 716; it says nothing about Vajrayana activity there continuing to the 800s, so the 08XX end is unsupported.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        source: eor-buddhism-india
+        note: Subhakarasimha brought esoteric Buddhism to Chang'an in 716, and Kukai studied it there in 804-806; the text says its initiation lineages 'seem not' to have been passed on after the ninth century, so that end is hedged.
+    sources:
+      - key: eor-buddhism-schools-chinese
+        locator: preamble
+        stance: asserts
+        excerpt: "Esoteric Buddhism (mijiao ) was introduced to China by three foreign missionaries in the eighth century: Śubhākarasiṃha (637–735), who arrived in Chang'an in 716"
+      - key: eor-buddhism-schools-chinese
+        locator: preamble
+        stance: asserts
+        excerpt: even its two separate initiation lineages seem not to have been transmitted after the ninth century
+      - key: eor-buddhism-india
+        locator: preamble
+        stance: asserts
+        excerpt: the transmission of Tantra to China is marked by the arrival in the Chinese capitals of Tantric masters like Śubhākarasiṃha (arrives in Ch'ang-an 716)
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: Kūkai studied esoteric Buddhist (Tantric) discourse and practice in the Chinese imperial capital of Chang-an under the monk Hui-kuo
+      - key: eor-buddhism-overview
+        locator: preamble
+        stance: asserts
+        excerpt: Originally introduced into China by the now defunct Zhenyan (Vajrayāna) school

@@ -120,3 +120,36 @@ claims:
         locator: preamble
         stance: reports
         excerpt: Tradition speaks of a first, but major, schism occurring at (or shortly after) the Second Council in Vaiśālī, one hundred years after the death of the founder.
+  - id: early-buddhist-sangha.active-at.patna
+    predicate: active-at
+    object: patna
+    when: -03XX
+    confidence: B
+    basis: scholarly
+    origin: ai-extracted
+    audits:
+      - on: 2026-12-03
+        by: claude-sonnet-5-5
+        verdict: changed
+        note: "Graded C scholarly: All texts agree the council was at Pataliputra, dated 100-160 an, which on the 'most popular' 483 bce reckoning gives roughly 383-323 bce (all in the 300s bce), though the dating and cause are disputed (Bareau vs Nattier and Prebish)."
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: All texts agree the noncanonical council (Bareau's reconstruction) met at Pataliputra, and its four candidate dates (100-160 AN) all fall between about 383 and 323 BCE on the 483 BCE nirvana reckoning, though the article calls that only the most popular reckoning and says the council's date and cause are disputed.
+      - on: 2026-12-03
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: All texts agree the noncanonical council of the Saṃgha was held at Pāṭaliputra, dated variously 100-160 years after the nirvāṇa, which under the popular 483 BCE reckoning gives c. 383-323 BCE, all inside the 300s BCE, though the exact date and the nirvāṇa reckoning itself are disputed.
+    sources:
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: asserts
+        excerpt: 'only one issue can be found about which all the texts concur: that it was held in Pāṭaliputra'
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: reports
+        excerpt: 'Four possible dates appear in the various texts: 100 an (i.e., after the nirvāṇa of the Buddha), 116 an, 137 an, and 160 an.'
+      - key: eor-councils-buddhist
+        locator: preamble
+        stance: reports
+        excerpt: according to the most popular reckoning, 483 bce

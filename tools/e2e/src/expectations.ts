@@ -1,5 +1,6 @@
 // What the map must show, by year. Coverage is read from map.json, not from pixels: a tradition is
 // coloured at a year when a stay drawn in its colour is inside the time window there.
+import { BUDDHISM_CHECKS, BUDDHISM_PLACES, BUDDHISM_RECORDS } from './buddhism.ts';
 import { CHRISTIANITY_CHECKS, CHRISTIANITY_PLACES, CHRISTIANITY_RECORDS } from './christianity.ts';
 import { MANICHAEISM_CHECKS, MANICHAEISM_PLACES, MANICHAEISM_RECORDS } from './manichaeism.ts';
 
@@ -136,6 +137,7 @@ export const CHECKS: Check[] = [
   },
   ...CHRISTIANITY_CHECKS,
   ...MANICHAEISM_CHECKS,
+  ...BUDDHISM_CHECKS,
 ];
 
 /**
@@ -201,6 +203,7 @@ export const RECORDS: string[] = [
   'saadia-gaon',
   ...CHRISTIANITY_RECORDS,
   ...MANICHAEISM_RECORDS,
+  ...BUDDHISM_RECORDS,
   // Islam and Sufism
   'islam',
   'sunni',
@@ -238,6 +241,7 @@ export const RECORDS: string[] = [
 export const PLACES: string[] = [
   ...CHRISTIANITY_PLACES,
   ...MANICHAEISM_PLACES,
+  ...BUDDHISM_PLACES,
   'metapontum',
   'anuradhapura',
   'babylon',
