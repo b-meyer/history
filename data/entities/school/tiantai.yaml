@@ -107,7 +107,7 @@ claims:
   - id: tiantai.active-at.koryo
     predicate: active-at
     object: koryo
-    when: 09XX/1424
+    when: 09XX/1392
     confidence: B
     basis: scholarly
     origin: ai-extracted
@@ -125,6 +125,14 @@ claims:
         by: claude-opus-5-5
         verdict: confirmed
         note: Ch'ŏnt'ae teachings were on the peninsula before Ŭich'ŏn, with Ch'egwan (d. 971) given as the example, and Sejong's 1424 proclamation folded the Ch'ŏnt'ae school into the single Sŏn school; that 1424 end falls in the Chosŏn era, after Koryŏ ended in 1392.
+      - on: 2026-12-04
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Ch'onťae adept Ch'egwan (d. 971) and Ŭich'ŏn's revival fall within Koryŏ (937-1392), though the school was only merged into Sŏn in 1424 under Chosŏn.
+      - on: 2026-12-04
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Ch'ont'ae teachings were on the peninsula before Uich'on, with Ch'egwan (d. 971) a Korean Ch'ont'ae adept, Uich'on revived the school in the 11th century, and the Koryo period ends with the Choson founding in 1392.
     sources:
       - key: eor-buddhism-korea
         locator: preamble
@@ -133,7 +141,7 @@ claims:
       - key: eor-buddhism-korea
         locator: preamble
         stance: asserts
-        excerpt: In Sejong's proclamation of 1424, the Chogye, Ch'ŏnt'ae, and Vinaya schools were amalgamated into a single Sŏn (Meditative) school
+        excerpt: With the advent of the Chosŏn dynasty in 1392
       - key: eor-buddhism-schools-chinese
         locator: preamble
         stance: asserts

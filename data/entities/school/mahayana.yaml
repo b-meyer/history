@@ -411,7 +411,7 @@ claims:
   - id: mahayana.active-at.nara
     predicate: active-at
     object: nara
-    when: 0710/0784
+    when: 0710/
     confidence: B
     basis: scholarly
     origin: ai-extracted
@@ -430,6 +430,22 @@ claims:
         verdict: confirmed
         source: eor-buddhism-schools-early-doctrinal
         note: Buddhist institutions flourished in the Nara period (710–784) and the six Nara lineages included Mahāyāna ones such as Sanron and Kegon; 784 is only the period boundary, as the same article shows Kegon at Tōdaiji in Nara much later.
+      - on: 2026-12-04
+        by: claude-sonnet-5-5
+        verdict: flagged
+        note: The text supports Nara Mahayana schools (Sanron, Hosso, Kegon) from the Nara period (710-784) and continuing into the Muromachi period, but states no end in the 1400s.
+      - on: 2026-12-04
+        by: claude-opus-5-5
+        verdict: flagged
+        note: The text supports the 710 start (Nara period, Sanron/Mahayana lineages in the Nara temples) and Nara temples such as Todaiji and Kofukuji continuing into the Muromachi period, but nothing marks an end in the 1400s, and Ritsu is said to be still active in Japan today.
+      - on: 2026-12-04
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Nara-period (710-784) temples housed Sanron (Japanese Sanlun, called a Mahayanist sect), Hosso and Kegon lineages, so Mahayana at Nara from 710 is supported; the end is left open and the text gives no later bound.
+      - on: 2026-12-04
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text dates the Nara period to 710-784, when Buddhist institutions began to flourish. It names Nara's six lineages, among them Sanron, which it calls the Japanese form of the Mahayanist Sanlun, plus Hosso and Kegon. Todaiji is still listed as Nara Kegon/Shingon in the Kamakura-Muromachi period. The 710 start is inferred from the period's opening, not stated for Mahayana specifically.
     sources:
       - key: eor-buddhism-japan
         locator: preamble
@@ -439,6 +455,10 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: It was during the Nara period (710–784 ce) that Buddhist institutions began to flourish on a much larger scale
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: 'Tōdaiji (Nara: Kegon, Shingon)'
       - key: eor-buddhism-schools-early-doctrinal
         locator: preamble
         stance: asserts
@@ -450,7 +470,7 @@ claims:
   - id: mahayana.active-at.mount-hiei
     predicate: active-at
     object: mount-hiei
-    when: 0805/0822
+    when: 0805/..
     confidence: B
     basis: scholarly
     origin: ai-extracted
@@ -463,6 +483,14 @@ claims:
         by: claude-opus-5-5
         verdict: confirmed
         note: Saichō, back from China in 805, used Mahāyāna bodhisattva precepts for ordinations at his Mount Hiei complex and died in 822; the text does not date Hiei's founding to 805, and Tendai continued at Hiei after 822.
+      - on: 2026-12-04
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Saicho returned in 805, founded the Tendai complex and Mahayana precepts platform at Mount Hiei, and Enryakuji was still there in 1868 with institutional presence persisting, though 805 is the return date rather than a stated founding date.
+      - on: 2026-12-04
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: Saicho returned in 805 and used Mahayana bodhisattva precepts at his Mount Hiei complex, and Enryakuji at Mount Hiei is still standing in the Meiji period and described in the present tense; the complex he 'had established' may predate 805, which the text leaves undated.
     sources:
       - key: eor-buddhism-japan
         locator: preamble
@@ -476,3 +504,11 @@ claims:
         locator: preamble
         stance: asserts
         excerpt: Saichō (c. 767–822)
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: 'Enryakuji (Mount Hiei: Tendai)'
+      - key: eor-buddhism-japan
+        locator: preamble
+        stance: asserts
+        excerpt: stormed the Hie Shrine, part of the larger Enryakuji temple complex at Mount Hiei

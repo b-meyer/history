@@ -77,7 +77,7 @@ claims:
   - id: pure-land.active-at.mount-wutai
     predicate: active-at
     object: mount-wutai
-    when: 07XX/08XX
+    when: 08XX
     confidence: B
     basis: scholarly
     origin: ai-extracted
@@ -90,6 +90,14 @@ claims:
         by: claude-opus-5-5
         verdict: confirmed
         note: Under the Tang, melodic recitation of Amitabha's name developed most notably on Mount Wutai and was carried to Japan by Ennin (794-864), which supports the 800s; the 700s start comes only from the general 'seventh and eighth centuries' framing.
+      - on: 2026-12-04
+        by: claude-sonnet-5-5
+        verdict: confirmed
+        note: Pure Land recitation was practiced at Mount Wutai and transmitted to Japan by Ennin (794-864), placing it in the 800s, though no explicit date range is given.
+      - on: 2026-12-04
+        by: claude-opus-5-5
+        verdict: confirmed
+        note: The text says melodic recitation of Amitabha's name developed most notably on Mount Wutai and was carried to Japan by Ennin (794-864), which places Pure Land practice there in the 800s, though no year is stated.
     sources:
       - key: eor-buddhism-schools-chinese
         locator: preamble
