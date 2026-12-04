@@ -1,0 +1,12 @@
+- key: eor-buddhism-india
+  locator: preamble
+  excerpt: 'he established a religious order—perhaps only a mendicant order in its beginnings'
+  passage: 2be900b4ba47f657
+- key: eor-buddhism-overview
+  locator: preamble
+  excerpt: 'Buddhism began around the fifth or fourth century bce as a small community'
+  passage: 0ef0d5cc20b54b08
+- key: eor-councils-buddhist
+  locator: preamble
+  excerpt: 'the Buddha also enjoined the community to appoint no successor in his stead'
+  passage: 14c949123006575e

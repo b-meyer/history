@@ -1,0 +1,24 @@
+- key: eor-buddhism-overview
+  locator: preamble
+  excerpt: 'The Theravāda and Sarvāstivāda schools mentioned above are two of the major schools that are included under the Hīnayāna rubric.'
+  passage: 89f5a1ffb75efde5
+- key: eor-buddhism-schools-early-doctrinal
+  locator: preamble
+  excerpt: 'probably during the reign of Aśoka (consecrated c. 268 bce), the Sarvāstivādins also separated from the non-Vātsīputrīya Sthaviravādins and settled in northwest India'
+  passage: 9a6e46a1544084c8
+- key: eor-buddhism-india
+  locator: preamble
+  excerpt: 'Of the Sanskrit canon of the Sarvāstivāda school we only possess a few isolated texts and fragments in the original, mostly from Central Asia. However, extensive sections survive in Chinese translation.'
+  passage: c021d31b5e537c22
+- key: eor-councils-buddhist
+  locator: preamble
+  excerpt: 'Kaniṣka sponsored a council, probably in Gandhara (but possibly in Kashmir), to consider the doctrines of the Sarvāstivādin school'
+  passage: 95653cfaea263f01
+- key: eor-buddhism-central-asia
+  locator: preamble
+  excerpt: 'Another school of mainstream Buddhism apparently flourishing in the Kushan Empire was that of the Sarvāstivādins.'
+  passage: 68564bee27f797d5
+- key: eor-buddhism-southeast-asia
+  locator: preamble
+  excerpt: 'According to Yijing, the dominant tradition in Champa was that of the Āryasammatīya nikāya, but the Sarvāstivādins were also present.'
+  passage: 3ab90eb24984a0ae

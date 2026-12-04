@@ -1,0 +1,12 @@
+- key: eor-buddhism-overview
+  locator: preamble
+  excerpt: 'the very different form that this tradition took in Tibet and in Japan, where it became known as Shingon'
+  passage: 30a8956bce914ae6
+- key: eor-buddhism-schools-chinese
+  locator: preamble
+  excerpt: 'Esoteric Buddhism (mijiao ) was introduced to China by three foreign missionaries in the eighth century'
+  passage: ed95e0e393de9b3d
+- key: eor-buddhism-japan
+  locator: preamble
+  excerpt: 'Saichō (c. 767–822) and Kūkai (774–835), who respectively founded the lineages of Tendai and Shingon'
+  passage: e4e522cb8d52f24b

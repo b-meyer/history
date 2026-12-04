@@ -1,0 +1,32 @@
+- key: eor-buddhism-overview
+  locator: preamble
+  excerpt: 'a new movement, self-designated as the Mahāyāna, or Great Vehicle'
+  passage: 89f5a1ffb75efde5
+- key: eor-buddhism-india
+  locator: preamble
+  excerpt: 'The new movement referred to itself as the "Great Vehicle" (Mahāyāna)'
+  passage: 27149a466428b1c9
+- key: eor-buddhism-central-asia
+  locator: preamble
+  excerpt: 'Khotan, on the contrary, must have been an a leading center of Mahāyāna Buddhism'
+  passage: cde64b2a77a503c5
+- key: eor-buddhism-china
+  locator: preamble
+  excerpt: 'a Yuezhi monk who propagated early Mahāyāna texts'
+  passage: d6f9a15b21ba37be
+- key: eor-buddhism-korea
+  locator: preamble
+  excerpt: 'The introduction of Buddhism into Korea is presumed to have occurred in 372 ce'
+  passage: 7d27f50674f8d5f1
+- key: eor-vietnamese-religion
+  locator: preamble
+  excerpt: 'From the sixth century, and especially the seventh century, Theravāda Buddhism in Vietnam gave way to Mahāyāna'
+  passage: ab3dc3334f8d59cc
+- key: eor-buddhism-southeast-asia
+  locator: preamble
+  excerpt: 'the Chan (Viet., Thien) school, allegedly first established in 580 ce'
+  passage: 3f48ad3637cb9fee
+- key: eor-buddhism-japan
+  locator: preamble
+  excerpt: 'It was during the Nara period (710–784 ce) that Buddhist institutions began to flourish on a much larger scale'
+  passage: e4e522cb8d52f24b

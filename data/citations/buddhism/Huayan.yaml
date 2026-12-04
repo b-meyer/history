@@ -1,0 +1,20 @@
+- key: eor-buddhism-overview
+  locator: preamble
+  excerpt: 'the Tiantai and Huayan schools, which originated in China'
+  passage: 6a6515f4546221fc
+- key: eor-buddhism-china
+  locator: preamble
+  excerpt: 'proponents of Huayan ("Flower Adornment") Buddhism (named after the text, the Avataṃsaka [Chinese, Huayan ] Sūtra ) believed that their text was the most subtle and profound'
+  passage: 78c27c4715ba77a0
+- key: eor-buddhism-schools-chinese
+  locator: preamble
+  excerpt: 'the systematic schools, often referred to as Sui-Tang schools because of the timing of their emergence during those dynasties (sixth to eighth centuries); primary examples are the Tiantai and Huayan (Flower Garland) traditions'
+  passage: cb0e69cda7357d3b
+- key: eor-buddhism-korea
+  locator: preamble
+  excerpt: 'the systematizer of the Chinese Huayan school, Fazang (643–712)'
+  passage: d53502e9659c35a0
+- key: eor-buddhism-japan
+  locator: preamble
+  excerpt: 'Kegon (Skt. Avatamsaka), the last of which seems to have been added only with the ongoing completion of construction of the head temple of the provincial system, Tōdaiji, in the 750s'
+  passage: a114d0b376899f5d

@@ -1,0 +1,12 @@
+- key: eor-buddhism-india
+  locator: preamble
+  excerpt: 'the founder of the Buddhist religion was born into the Śākya tribe'
+  passage: 74e8667d522f869d
+- key: eor-buddhism-overview
+  locator: preamble
+  excerpt: 'some scholars, dating the death of the Buddha around 486 bce, maintain'
+  passage: f52e0a66701d123e
+- key: iep-buddha
+  locator: §1
+  excerpt: 'the original consensus on these dates no longer exists'
+  passage: 457a323d8bdcc731
